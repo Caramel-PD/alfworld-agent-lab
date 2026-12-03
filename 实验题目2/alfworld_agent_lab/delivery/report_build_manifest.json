@@ -1,0 +1,42 @@
+{
+  "report": "delivery\\实验报告.docx",
+  "frozen_protocol_sha256": "e58d42d7dd9eb0345240b7316ec82b8719684297c311a8b97ffc750f68c381ab",
+  "reviewed_cases_sha256": "5aa5f57af88206551d7dc42f2276b8a8da85de672dce853deba5dcf03ff7c3d7",
+  "data_fingerprints_sha256": "e07781f2f8f19c6363b88c222430c8112fba602891dbdc0492dc843cf07b432f",
+  "figure_sha256": {
+    "method": "6477ab0f4c178eb2f23deb9daf916ec4f1d8c02c66610e71e89981b5b1438daa",
+    "seen_main": "4104d5c13396cddc0cd52588d8db941093a1f99469953ecbb619726976fed1c2",
+    "seen_tradeoff": "e038511d9b63cb4662e50b88d5d5cf5c6d279e52d01e27ff431ccffc49e5b4bf",
+    "seen_resources": "7da691928c93cc0ad6bb0cdf4006d1da8d290471d38dabe87f1cc06a4eebbc1f",
+    "seen_types": "aea3567d309cb0dae99bd6f95e160f4d9c68768af3ccfc5d5e5d098df24bf707",
+    "seen_triggers": "6c6cef86a9edfe762cfc43ad34c1365bc338033d034f77ec5252cf65f7a578b5",
+    "case_timeline": "acaef060b2b7be84de2e2efe3ed8efc473f698877d89f17ae8521d2476d945ca",
+    "generalization": "ef315c2a30b861b1a8e6d99f582f684a8e83e07433d06a98fd43d53be768d200",
+    "ablation": "5453766c48fdeb53edd895fff2d088bf9c4f7d636baa379bfe3debad1bb3d551",
+    "sensitivity": "ca6d9923a64a067196e3504b542d0790d561ad274bb50aa65156d089f9aea05c"
+  },
+  "scope": {
+    "seen": {
+      "episodes_per_condition": 60,
+      "suite": "final_seen"
+    },
+    "unseen": {
+      "episodes_per_condition": 30,
+      "suite": "final_unseen"
+    },
+    "ablation": {
+      "episodes_per_condition": 30,
+      "suite": "final_ablation"
+    },
+    "sensitivity": {
+      "episodes_per_condition": 12,
+      "suite": "sensitivity_dev"
+    }
+  },
+  "input_statistics_sha256": {
+    "seen": "7f9f37aa9659756628c789dc09e0e7f673e1b5b41faec05a57e6865cc2f227ae",
+    "unseen": "d106a777def456eb759f2705b0b29b7ec1d320bd6e42edf9ed2b1cc3230228b7",
+    "ablation": "45cc8d2f834ccb6b227cfe4cb0991008b95e8fbc68e5136b874293b30b67f6e5",
+    "sensitivity": "fe5168042a71ac49ba0e93a5546fe3f446befd4c8a4f346c9dbf90be1a51b385"
+  }
+}

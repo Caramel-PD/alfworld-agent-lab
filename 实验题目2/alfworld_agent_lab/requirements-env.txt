@@ -1,0 +1,8 @@
+# Text interface only; no 3D renderer or model training is needed.
+alfworld==0.4.2
+textworld[pddl]==1.7.0
+numpy<2
+openai>=1.0,<3
+PyYAML>=6.0,<7
+pytest>=8,<10
+requests>=2.31,<3

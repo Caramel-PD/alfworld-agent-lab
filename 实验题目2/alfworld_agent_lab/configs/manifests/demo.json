@@ -1,0 +1,8 @@
+{
+  "name": "selected_development_showcase",
+  "split": "eval_in_distribution",
+  "game_files": [
+    "/data/alfworld/json_2.1.1/valid_seen/pick_heat_then_place_in_recep-Mug-None-Cabinet-3/trial_T20190909_014639_335717/game.tw-pddl"
+  ],
+  "note": "Selected development task, not an evaluation sample."
+}

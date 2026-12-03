@@ -1,0 +1,71 @@
+{
+  "sha256": {
+    "新版实验报告.docx": "588f8d9072045d7bbf774ea6b47b3bd5916779e0c3b9c1bf12f7ca1494d388a3",
+    "新版实验报告.pdf": "283a4ef1810dace3f1bc710c0c2c2bdb098b63defed6bd0d79d597556d716811",
+    "新版结果浏览器.html": "3d97be146868fd6641037014c6a539ed70841bb30a5f8ae10dc1981fc9afbc74"
+  },
+  "page_count": 13,
+  "pages": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13
+  ],
+  "all_pages_visually_inspected": true,
+  "official_games": 768,
+  "official_steps": 15708,
+  "new_model_requests_in_replay": 0,
+  "ui": {
+    "local_edge_file_loaded": true,
+    "playwright_scopes": [
+      "已见",
+      "未见",
+      "消融"
+    ],
+    "exported_pair": "同任务消融与执行器对照",
+    "left": "no_list",
+    "right": "learn_balanced",
+    "steps": [
+      18,
+      23
+    ]
+  },
+  "unit_tests_passed": 82,
+  "live_menu_demo": {
+    "rule": {
+      "game": "/data/alfworld/json_2.1.1/valid_seen/pick_heat_then_place_in_recep-Mug-None-Cabinet-3/trial_T20190909_014639_335717/game.tw-pddl",
+      "steps": 7,
+      "calls": 2,
+      "success": true
+    },
+    "react": {
+      "game": "/data/alfworld/json_2.1.1/valid_seen/pick_heat_then_place_in_recep-Mug-None-Cabinet-3/trial_T20190909_014639_335717/game.tw-pddl",
+      "steps": 7,
+      "calls": 7,
+      "success": true
+    },
+    "learn_balanced": {
+      "game": "/data/alfworld/json_2.1.1/valid_seen/pick_heat_then_place_in_recep-Mug-None-Cabinet-3/trial_T20190909_014639_335717/game.tw-pddl",
+      "steps": 7,
+      "calls": 6,
+      "success": true
+    }
+  },
+  "launcher_tests": [
+    "menu exit from another working directory",
+    "nonzero failure exit",
+    "in-flight batch replacement",
+    "real Qwen demo after Docker restart"
+  ],
+  "cpu_refit_windows_verified": true,
+  "cpu_refit_linux_verified": true
+}

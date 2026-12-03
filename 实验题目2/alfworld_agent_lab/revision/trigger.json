@@ -1,0 +1,71 @@
+{
+  "tree": {
+    "feature": "plan_left",
+    "threshold": 0.5,
+    "left": {
+      "risk": 0.0,
+      "rows": 748,
+      "weight": 834.3333333333334
+    },
+    "right": {
+      "feature": "deviation",
+      "threshold": 0.5,
+      "left": {
+        "feature": "plan_left",
+        "threshold": 2.5,
+        "left": {
+          "feature": "since_call",
+          "threshold": 1.5,
+          "left": {
+            "risk": 0.2788461538461539,
+            "rows": 30,
+            "weight": 34.66666666666667
+          },
+          "right": {
+            "risk": 0.0,
+            "rows": 45,
+            "weight": 45.0
+          }
+        },
+        "right": {
+          "feature": "plan_left",
+          "threshold": 4.5,
+          "left": {
+            "risk": 0.5,
+            "rows": 70,
+            "weight": 70.0
+          },
+          "right": {
+            "risk": 0.0,
+            "rows": 16,
+            "weight": 16.0
+          }
+        }
+      },
+      "right": {
+        "risk": 0.7413793103448276,
+        "rows": 10,
+        "weight": 19.333333333333332
+      }
+    }
+  },
+  "training_trace_sha256": "7a955a1972a6f1e5cf1e2acce703c8561451df54ef1c6b8943fa38e20ddc98f0",
+  "sklearn": "1.6.1",
+  "gates": {
+    "economy": {
+      "threshold": 0.0,
+      "tie_fraction": 0.0954954954954955,
+      "target": 0.2
+    },
+    "balanced": {
+      "threshold": 0.0,
+      "tie_fraction": 0.32162162162162167,
+      "target": 0.4
+    },
+    "safe": {
+      "threshold": 0.0,
+      "tie_fraction": 0.5477477477477477,
+      "target": 0.6
+    }
+  }
+}

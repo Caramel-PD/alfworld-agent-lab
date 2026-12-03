@@ -1,0 +1,22 @@
+{
+  "out_dir": "results/final_unseen",
+  "manifest": "configs/manifests/unseen_test.json",
+  "model": "qwen2.5:7b-instruct",
+  "conditions": [
+    {
+      "name": "react",
+      "strategy": "react"
+    },
+    {
+      "name": "fixed_k3",
+      "strategy": "fixed",
+      "args": {
+        "k": 3
+      }
+    },
+    {
+      "name": "event",
+      "strategy": "event"
+    }
+  ]
+}

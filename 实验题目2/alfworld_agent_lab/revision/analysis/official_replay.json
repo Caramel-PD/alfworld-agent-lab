@@ -1,0 +1,115 @@
+{
+  "runs": {
+    "pilot2/dev/react": {
+      "games": 12,
+      "steps": 272,
+      "recorded_requests": 272,
+      "trace_sha256": "b4d35d412e45f251969391bfa1a654d4d895d1df78dd99837842cf0073d42f05"
+    },
+    "pilot2/dev/rule": {
+      "games": 12,
+      "steps": 143,
+      "recorded_requests": 45,
+      "trace_sha256": "e40ec35ace0422e6452faa48ecf3e03be1139ffe934a052a9ea1c04476e05479"
+    },
+    "collected_v6/train/collect": {
+      "games": 102,
+      "steps": 2196,
+      "recorded_requests": 773,
+      "trace_sha256": "7a955a1972a6f1e5cf1e2acce703c8561451df54ef1c6b8943fa38e20ddc98f0"
+    },
+    "dev_model_v6/dev/learn_balanced": {
+      "games": 12,
+      "steps": 292,
+      "recorded_requests": 215,
+      "trace_sha256": "6efa916498923e7ae4bb19ccd4b7ea14421547eb7dda27ec80f229241d9ae705"
+    },
+    "formal_v6/seen/react": {
+      "games": 60,
+      "steps": 1205,
+      "recorded_requests": 1205,
+      "trace_sha256": "6a792c70c5d5b52ebc289347cca7ba5d1cc293effd7db055e34c9c89e3cd0751"
+    },
+    "formal_v6/seen/fixed3": {
+      "games": 60,
+      "steps": 1265,
+      "recorded_requests": 1060,
+      "trace_sha256": "5d61281d3a939b13786d940c2dad762d60d976cd993a9e1027da0a29dd3a55ab"
+    },
+    "formal_v6/seen/fixed5": {
+      "games": 60,
+      "steps": 1233,
+      "recorded_requests": 998,
+      "trace_sha256": "4415b8f26d2e9d7cc97602a8160987ffb6046c75eb07b92543bde354968f3e39"
+    },
+    "formal_v6/seen/rule": {
+      "games": 60,
+      "steps": 1184,
+      "recorded_requests": 389,
+      "trace_sha256": "49198004dd8e7cfa53e0fdca2261ccdea22fe88db624fffd9d5b00cc30cdf179"
+    },
+    "formal_v6/seen/learn_economy": {
+      "games": 60,
+      "steps": 1565,
+      "recorded_requests": 729,
+      "trace_sha256": "b8540405e431534b8f4e07bf34e50163eecdd559732f2a3cb48df7f5b19af822"
+    },
+    "formal_v6/seen/learn_balanced": {
+      "games": 60,
+      "steps": 1372,
+      "recorded_requests": 749,
+      "trace_sha256": "0cc55e5e4e93bac61efcd7e306eaeae1730b7cf22d6582640402e8721814e06b"
+    },
+    "formal_v6/seen/learn_safe": {
+      "games": 60,
+      "steps": 1358,
+      "recorded_requests": 927,
+      "trace_sha256": "811f8c93800b91b0b45b1045bc0d4f7f0394c32c045611ed837e41a9dbb30bf2"
+    },
+    "formal_v6/unseen/react": {
+      "games": 30,
+      "steps": 433,
+      "recorded_requests": 433,
+      "trace_sha256": "ebc8c413e64eaef88cdfb53e66659db865b59bcfae90e5f1f6e582c9e0bbe95f"
+    },
+    "formal_v6/unseen/fixed5": {
+      "games": 30,
+      "steps": 372,
+      "recorded_requests": 258,
+      "trace_sha256": "6989905be64ab026d61ce7eaaa526222d4cf77e5d71479b515c6746661364c1a"
+    },
+    "formal_v6/unseen/rule": {
+      "games": 30,
+      "steps": 354,
+      "recorded_requests": 112,
+      "trace_sha256": "d8f58ab503e6b8757a1e9a3e0861d1885336b571a1c6285d1d09725b413f5ac4"
+    },
+    "formal_v6/unseen/learn_balanced": {
+      "games": 30,
+      "steps": 574,
+      "recorded_requests": 375,
+      "trace_sha256": "1a07bbb2720fb6f37bbc7b2b94e2e4008550f9923f08f9fc80fee4b8334ec5dd"
+    },
+    "formal_v6/ablation/no_list": {
+      "games": 30,
+      "steps": 585,
+      "recorded_requests": 353,
+      "trace_sha256": "65a75742bb0612f2b20dcb9f26339d91cffb309799f2b670b2da5b263a101280"
+    },
+    "formal_v6/ablation/fixed5_repair": {
+      "games": 30,
+      "steps": 697,
+      "recorded_requests": 233,
+      "trace_sha256": "981c9e4a137c61146839ad098a6fe384a40065c4c6c81bbdbd6228249c64b010"
+    },
+    "random40_v6/ablation/learn_balanced": {
+      "games": 30,
+      "steps": 608,
+      "recorded_requests": 306,
+      "trace_sha256": "1e62f153c941dacbf7528569c48101f0486f32c43f730555294b6c66534041cc"
+    }
+  },
+  "games": 768,
+  "steps": 15708,
+  "new_model_requests": 0
+}

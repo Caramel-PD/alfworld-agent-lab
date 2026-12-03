@@ -1,0 +1,551 @@
+{
+  "parts": {
+    "fit": {
+      "games": 66,
+      "eligible": 1119,
+      "observed": 919,
+      "positives": 45,
+      "label_reasons": {
+        "two_steps_observed": 808,
+        "replanned": 198,
+        "next_inadmissible": 40,
+        "win": 66,
+        "rejected": 5,
+        "timeout": 2
+      },
+      "weighted": {
+        "tree": {
+          "brier": 0.02764360732296728,
+          "average_risk": 0.0578809679529104,
+          "fraction_positive": 0.057880967952910395,
+          "ap": 0.5856653789178952,
+          "roc_auc": 0.976511804399367
+        },
+        "rule": {
+          "brier": 0.11020274689339438,
+          "average_risk": 0.07848266841072597,
+          "fraction_positive": 0.057880967952910395,
+          "ap": 0.08246530664528469,
+          "roc_auc": 0.5782841802026524
+        },
+        "always": {
+          "brier": 0.9421190320470897,
+          "average_risk": 1.0,
+          "fraction_positive": 0.057880967952910395,
+          "ap": 0.05788096795291041,
+          "roc_auc": 0.5
+        },
+        "never": {
+          "brier": 0.057880967952910395,
+          "average_risk": 0.0,
+          "fraction_positive": 0.057880967952910395,
+          "ap": 0.05788096795291041,
+          "roc_auc": 0.5
+        },
+        "prevalence": {
+          "brier": 0.05453076150174454,
+          "average_risk": 0.05788096795291041,
+          "fraction_positive": 0.057880967952910395,
+          "ap": 0.05788096795291041,
+          "roc_auc": 0.5
+        },
+        "logistic": {
+          "brier": 0.027453236098190958,
+          "average_risk": 0.057871405762425256,
+          "fraction_positive": 0.057880967952910395,
+          "ap": 0.7131363878158373,
+          "roc_auc": 0.9697933274110331
+        }
+      },
+      "unweighted": {
+        "tree": {
+          "brier": 0.027341494561052983,
+          "average_risk": 0.05525481797479097,
+          "fraction_positive": 0.04896626768226333,
+          "ap": 0.48989898989898983,
+          "roc_auc": 0.9729849987287058
+        },
+        "rule": {
+          "brier": 0.051142546245919476,
+          "average_risk": 0.01088139281828074,
+          "fraction_positive": 0.04896626768226333,
+          "ap": 0.08016926611050659,
+          "roc_auc": 0.5410119501652682
+        },
+        "always": {
+          "brier": 0.9510337323177367,
+          "average_risk": 1.0,
+          "fraction_positive": 0.04896626768226333,
+          "ap": 0.04896626768226333,
+          "roc_auc": 0.5
+        },
+        "never": {
+          "brier": 0.04896626768226333,
+          "average_risk": 0.0,
+          "fraction_positive": 0.04896626768226333,
+          "ap": 0.04896626768226333,
+          "roc_auc": 0.5
+        },
+        "prevalence": {
+          "brier": 0.04664804419244773,
+          "average_risk": 0.05788096795291041,
+          "fraction_positive": 0.04896626768226333,
+          "ap": 0.04896626768226333,
+          "roc_auc": 0.5
+        },
+        "logistic": {
+          "brier": 0.028617334972202858,
+          "average_risk": 0.05190012114529058,
+          "fraction_positive": 0.04896626768226333,
+          "ap": 0.5915949708966597,
+          "roc_auc": 0.9601322145944572
+        }
+      },
+      "shadow_count": 94,
+      "shadow_observed": 83,
+      "shadow_cross": {
+        "label0_disagree0": 62,
+        "label0_disagree1": 19,
+        "label1_disagree0": 2
+      },
+      "rules": {
+        "any": {
+          "eligible_fires": 109,
+          "observed_fires": 10,
+          "observed_bad_fires": 4,
+          "positive_precision": 0.16666666666666669,
+          "missed_fraction": 0.7740112994350281,
+          "bad_among_quiet": 0.04861603974449965
+        },
+        "discovery": {
+          "eligible_fires": 72,
+          "observed_fires": 2,
+          "observed_bad_fires": 0,
+          "positive_precision": 0.0,
+          "missed_fraction": 1.0,
+          "bad_among_quiet": 0.05917093826610209
+        },
+        "no_progress": {
+          "eligible_fires": 6,
+          "observed_fires": 1,
+          "observed_bad_fires": 1,
+          "positive_precision": 1.0,
+          "missed_fraction": 0.943502824858757,
+          "bad_among_quiet": 0.054790026246719165
+        },
+        "contract": {
+          "eligible_fires": 12,
+          "observed_fires": 3,
+          "observed_bad_fires": 3,
+          "positive_precision": 1.0,
+          "missed_fraction": 0.8305084745762711,
+          "bad_among_quiet": 0.04854689564068692
+        },
+        "effect_mismatch": {
+          "eligible_fires": 0,
+          "observed_fires": 0,
+          "observed_bad_fires": 0,
+          "positive_precision": null,
+          "missed_fraction": 1.0,
+          "bad_among_quiet": 0.05788096795291041
+        },
+        "stale_route": {
+          "eligible_fires": 22,
+          "observed_fires": 4,
+          "observed_bad_fires": 0,
+          "positive_precision": 0.0,
+          "missed_fraction": 1.0,
+          "bad_among_quiet": 0.06051971734670619
+        }
+      }
+    },
+    "cal": {
+      "games": 18,
+      "eligible": 251,
+      "observed": 202,
+      "positives": 10,
+      "label_reasons": {
+        "two_steps_observed": 177,
+        "replanned": 47,
+        "win": 15,
+        "timeout": 2,
+        "next_inadmissible": 10
+      },
+      "weighted": {
+        "tree": {
+          "brier": 0.026173248053100895,
+          "average_risk": 0.0534870179804997,
+          "fraction_positive": 0.04407443682664054,
+          "ap": 0.47619047619047616,
+          "roc_auc": 0.9723360655737705
+        },
+        "rule": {
+          "brier": 0.14201762977473067,
+          "average_risk": 0.0979431929480901,
+          "fraction_positive": 0.04407443682664054,
+          "ap": 0.04407443682664055,
+          "roc_auc": 0.44877049180327866
+        },
+        "always": {
+          "brier": 0.9559255631733594,
+          "average_risk": 1.0,
+          "fraction_positive": 0.04407443682664054,
+          "ap": 0.04407443682664055,
+          "roc_auc": 0.5
+        },
+        "never": {
+          "brier": 0.04407443682664054,
+          "average_risk": 0.0,
+          "fraction_positive": 0.04407443682664054,
+          "ap": 0.04407443682664055,
+          "roc_auc": 0.5
+        },
+        "prevalence": {
+          "brier": 0.04232250114679566,
+          "average_risk": 0.05788096795291041,
+          "fraction_positive": 0.04407443682664054,
+          "ap": 0.04407443682664055,
+          "roc_auc": 0.5
+        },
+        "logistic": {
+          "brier": 0.03621451707206536,
+          "average_risk": 0.05135009656819012,
+          "fraction_positive": 0.04407443682664054,
+          "ap": 0.2725327812284334,
+          "roc_auc": 0.9336065573770491
+        }
+      },
+      "unweighted": {
+        "tree": {
+          "brier": 0.02939811469990761,
+          "average_risk": 0.06007727762166138,
+          "fraction_positive": 0.04950495049504951,
+          "ap": 0.47619047619047616,
+          "roc_auc": 0.96875
+        },
+        "rule": {
+          "brier": 0.0594059405940594,
+          "average_risk": 0.009900990099009901,
+          "fraction_positive": 0.04950495049504951,
+          "ap": 0.04950495049504951,
+          "roc_auc": 0.4947916666666667
+        },
+        "always": {
+          "brier": 0.9504950495049505,
+          "average_risk": 1.0,
+          "fraction_positive": 0.04950495049504951,
+          "ap": 0.04950495049504951,
+          "roc_auc": 0.5
+        },
+        "never": {
+          "brier": 0.04950495049504951,
+          "average_risk": 0.0,
+          "fraction_positive": 0.04950495049504951,
+          "ap": 0.04950495049504951,
+          "roc_auc": 0.5
+        },
+        "prevalence": {
+          "brier": 0.047124368039986576,
+          "average_risk": 0.057880967952910416,
+          "fraction_positive": 0.04950495049504951,
+          "ap": 0.04950495049504951,
+          "roc_auc": 0.5
+        },
+        "logistic": {
+          "brier": 0.04067638685778224,
+          "average_risk": 0.057589944307019456,
+          "fraction_positive": 0.04950495049504951,
+          "ap": 0.2725327812284334,
+          "roc_auc": 0.925
+        }
+      },
+      "shadow_count": 23,
+      "shadow_observed": 21,
+      "shadow_cross": {
+        "label0_disagree0": 14,
+        "label0_disagree1": 6,
+        "label1_disagree0": 1
+      },
+      "rules": {
+        "any": {
+          "eligible_fires": 24,
+          "observed_fires": 2,
+          "observed_bad_fires": 0,
+          "positive_precision": 0.0,
+          "missed_fraction": 1.0,
+          "bad_among_quiet": 0.04885993485342019
+        },
+        "discovery": {
+          "eligible_fires": 21,
+          "observed_fires": 2,
+          "observed_bad_fires": 0,
+          "positive_precision": 0.0,
+          "missed_fraction": 1.0,
+          "bad_among_quiet": 0.04885993485342019
+        },
+        "no_progress": {
+          "eligible_fires": 0,
+          "observed_fires": 0,
+          "observed_bad_fires": 0,
+          "positive_precision": null,
+          "missed_fraction": 1.0,
+          "bad_among_quiet": 0.04407443682664054
+        },
+        "contract": {
+          "eligible_fires": 0,
+          "observed_fires": 0,
+          "observed_bad_fires": 0,
+          "positive_precision": null,
+          "missed_fraction": 1.0,
+          "bad_among_quiet": 0.04407443682664054
+        },
+        "effect_mismatch": {
+          "eligible_fires": 0,
+          "observed_fires": 0,
+          "observed_bad_fires": 0,
+          "positive_precision": null,
+          "missed_fraction": 1.0,
+          "bad_among_quiet": 0.04407443682664054
+        },
+        "stale_route": {
+          "eligible_fires": 3,
+          "observed_fires": 0,
+          "observed_bad_fires": 0,
+          "positive_precision": null,
+          "missed_fraction": 1.0,
+          "bad_among_quiet": 0.04407443682664054
+        }
+      }
+    },
+    "test": {
+      "games": 18,
+      "eligible": 307,
+      "observed": 248,
+      "positives": 14,
+      "label_reasons": {
+        "replanned": 57,
+        "two_steps_observed": 222,
+        "win": 12,
+        "next_inadmissible": 14,
+        "timeout": 2
+      },
+      "weighted": {
+        "tree": {
+          "brier": 0.026079332228343674,
+          "average_risk": 0.04901546590228459,
+          "fraction_positive": 0.056451612903225805,
+          "ap": 0.5840659340659341,
+          "roc_auc": 0.9786324786324786
+        },
+        "rule": {
+          "brier": 0.056451612903225805,
+          "average_risk": 0.0,
+          "fraction_positive": 0.056451612903225805,
+          "ap": 0.056451612903225805,
+          "roc_auc": 0.5
+        },
+        "always": {
+          "brier": 0.9435483870967742,
+          "average_risk": 1.0,
+          "fraction_positive": 0.056451612903225805,
+          "ap": 0.056451612903225805,
+          "roc_auc": 0.5
+        },
+        "never": {
+          "brier": 0.056451612903225805,
+          "average_risk": 0.0,
+          "fraction_positive": 0.056451612903225805,
+          "ap": 0.056451612903225805,
+          "roc_auc": 0.5
+        },
+        "prevalence": {
+          "brier": 0.0532668713597082,
+          "average_risk": 0.057880967952910416,
+          "fraction_positive": 0.056451612903225805,
+          "ap": 0.056451612903225805,
+          "roc_auc": 0.5
+        },
+        "logistic": {
+          "brier": 0.03772925658045893,
+          "average_risk": 0.05114190460901884,
+          "fraction_positive": 0.056451612903225805,
+          "ap": 0.47965596495008256,
+          "roc_auc": 0.9505494505494506
+        }
+      },
+      "unweighted": {
+        "tree": {
+          "brier": 0.026079332228343674,
+          "average_risk": 0.04901546590228459,
+          "fraction_positive": 0.056451612903225805,
+          "ap": 0.5840659340659341,
+          "roc_auc": 0.9786324786324786
+        },
+        "rule": {
+          "brier": 0.056451612903225805,
+          "average_risk": 0.0,
+          "fraction_positive": 0.056451612903225805,
+          "ap": 0.056451612903225805,
+          "roc_auc": 0.5
+        },
+        "always": {
+          "brier": 0.9435483870967742,
+          "average_risk": 1.0,
+          "fraction_positive": 0.056451612903225805,
+          "ap": 0.056451612903225805,
+          "roc_auc": 0.5
+        },
+        "never": {
+          "brier": 0.056451612903225805,
+          "average_risk": 0.0,
+          "fraction_positive": 0.056451612903225805,
+          "ap": 0.056451612903225805,
+          "roc_auc": 0.5
+        },
+        "prevalence": {
+          "brier": 0.0532668713597082,
+          "average_risk": 0.057880967952910416,
+          "fraction_positive": 0.056451612903225805,
+          "ap": 0.056451612903225805,
+          "roc_auc": 0.5
+        },
+        "logistic": {
+          "brier": 0.03772925658045893,
+          "average_risk": 0.05114190460901884,
+          "fraction_positive": 0.056451612903225805,
+          "ap": 0.47965596495008256,
+          "roc_auc": 0.9505494505494506
+        }
+      },
+      "shadow_count": 22,
+      "shadow_observed": 19,
+      "shadow_cross": {
+        "label1_disagree0": 1,
+        "label0_disagree0": 13,
+        "label1_disagree1": 1,
+        "label0_disagree1": 4
+      },
+      "rules": {
+        "any": {
+          "eligible_fires": 23,
+          "observed_fires": 0,
+          "observed_bad_fires": 0,
+          "positive_precision": null,
+          "missed_fraction": 1.0,
+          "bad_among_quiet": 0.056451612903225805,
+          "missed_fraction_ci95": [
+            1.0,
+            1.0
+          ],
+          "bad_among_quiet_ci95": [
+            0.025074685534591197,
+            0.1133311492913997
+          ]
+        },
+        "discovery": {
+          "eligible_fires": 19,
+          "observed_fires": 0,
+          "observed_bad_fires": 0,
+          "positive_precision": null,
+          "missed_fraction": 1.0,
+          "bad_among_quiet": 0.056451612903225805,
+          "missed_fraction_ci95": [
+            1.0,
+            1.0
+          ],
+          "bad_among_quiet_ci95": [
+            0.025074685534591197,
+            0.1133311492913997
+          ]
+        },
+        "no_progress": {
+          "eligible_fires": 0,
+          "observed_fires": 0,
+          "observed_bad_fires": 0,
+          "positive_precision": null,
+          "missed_fraction": 1.0,
+          "bad_among_quiet": 0.056451612903225805,
+          "missed_fraction_ci95": [
+            1.0,
+            1.0
+          ],
+          "bad_among_quiet_ci95": [
+            0.025074685534591197,
+            0.1133311492913997
+          ]
+        },
+        "contract": {
+          "eligible_fires": 0,
+          "observed_fires": 0,
+          "observed_bad_fires": 0,
+          "positive_precision": null,
+          "missed_fraction": 1.0,
+          "bad_among_quiet": 0.056451612903225805,
+          "missed_fraction_ci95": [
+            1.0,
+            1.0
+          ],
+          "bad_among_quiet_ci95": [
+            0.025074685534591197,
+            0.1133311492913997
+          ]
+        },
+        "effect_mismatch": {
+          "eligible_fires": 0,
+          "observed_fires": 0,
+          "observed_bad_fires": 0,
+          "positive_precision": null,
+          "missed_fraction": 1.0,
+          "bad_among_quiet": 0.056451612903225805,
+          "missed_fraction_ci95": [
+            1.0,
+            1.0
+          ],
+          "bad_among_quiet_ci95": [
+            0.025074685534591197,
+            0.1133311492913997
+          ]
+        },
+        "stale_route": {
+          "eligible_fires": 4,
+          "observed_fires": 0,
+          "observed_bad_fires": 0,
+          "positive_precision": null,
+          "missed_fraction": 1.0,
+          "bad_among_quiet": 0.056451612903225805,
+          "missed_fraction_ci95": [
+            1.0,
+            1.0
+          ],
+          "bad_among_quiet_ci95": [
+            0.025074685534591197,
+            0.1133311492913997
+          ]
+        }
+      }
+    }
+  },
+  "training_calls": 634,
+  "shadow_calls": 139,
+  "gates": {
+    "economy": {
+      "threshold": 0.0,
+      "tie_fraction": 0.0954954954954955,
+      "target": 0.2
+    },
+    "balanced": {
+      "threshold": 0.0,
+      "tie_fraction": 0.32162162162162167,
+      "target": 0.4
+    },
+    "safe": {
+      "threshold": 0.0,
+      "tie_fraction": 0.5477477477477477,
+      "target": 0.6
+    }
+  },
+  "sklearn": "1.6.1",
+  "source_sha": "7a955a1972a6f1e5cf1e2acce703c8561451df54ef1c6b8943fa38e20ddc98f0",
+  "exploration_eligible": 156,
+  "exploration_continued": 41
+}

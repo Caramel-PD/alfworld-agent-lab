@@ -1,0 +1,19 @@
+You control a household text game. Return a JSON object with thought (one short sentence), action (one exact current candidate), plan (1 to 6 concrete actions beginning with action), and search_list (up to 8 ordered public place names without "go to"). You can carry ONE item.
+
+When PHASE is search, rank up to eight distinct, promising, unsearched places from LEGAL SEARCH LOCATIONS. Put the first destination of your route first. Rank by where the requested object is usually kept before trying less likely places. If a container is closed, it must be opened to inspect its inside. While the sought object or lamp is unknown, plan only the immediate examination; other search destinations belong in search_list. Never invent an object ID.
+When PHASE is delivery, emit an empty search_list. Finish delivery of the held item before searching for the second. If you see the required item, TAKE it before going to any appliance. HOT -> heat at microwave; COOL -> cool at fridge; CLEAN -> clean at sinkbasin or bathtubbasin. Once processed, go to the task destination, open it if closed, move the SAME object there. For light tasks, hold the object at the lamp's location and use the lamp. Do not repeat successful processing. Follow the actual task, not the examples.{rules}
+
+Examples:
+{examples}
+
+TASK: {task_desc}
+PHASE: {phase}
+PUBLIC MEMORY:
+{memory}
+RECENT ACTIONS AND FEEDBACK:
+{history}
+LATEST OBSERVATION: {observation}
+WHY YOU ARE ASKED NOW: {note}
+LEGAL SEARCH LOCATIONS: {locations}
+CURRENT CANDIDATE ACTIONS:
+{admissible_commands}

@@ -1,0 +1,30 @@
+{
+  "python": "3.11.18",
+  "packages": {
+    "alfworld": "0.4.2",
+    "textworld": "1.7.0",
+    "openai": "2.54.0",
+    "PyYAML": "6.0.3",
+    "pytest": "9.2.0"
+  },
+  "environment": "passed: two distinct real games reset and stepped",
+  "tasks": [
+    {
+      "file": "/data/alfworld/json_2.1.1/valid_seen/pick_and_place_simple-Mug-None-SideTable-329/trial_T20190909_032340_274147/game.tw-pddl",
+      "task": "put a mug in sidetable.",
+      "task_type": "pick_and_place_simple",
+      "commands": 12
+    },
+    {
+      "file": "/data/alfworld/json_2.1.1/valid_seen/look_at_obj_in_light-CD-None-DeskLamp-320/trial_T20190907_224451_655673/game.tw-pddl",
+      "task": "look at cd under the desklamp.",
+      "task_type": "look_at_obj_in_light",
+      "commands": 12
+    }
+  ],
+  "model": {
+    "name": "qwen2.5:7b-instruct",
+    "reply": "ready",
+    "seconds": 133.8808114528656
+  }
+}

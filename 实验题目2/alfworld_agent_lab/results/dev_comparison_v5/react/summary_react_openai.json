@@ -1,0 +1,85 @@
+{
+  "episodes": 12,
+  "successes": 10,
+  "success_rate": 0.8333333333333334,
+  "success_rate_ci95": [
+    0.5519691377470349,
+    0.9530348578161448
+  ],
+  "technical_errors": 0,
+  "llm_calls_total": 246,
+  "llm_calls_avg": 20.5,
+  "steps_avg": 20.5,
+  "latency_total": 391.01945148199593,
+  "latency_avg_per_episode": 32.58495429016633,
+  "prompt_tokens_total": 388381,
+  "completion_tokens_total": 10033,
+  "trigger_counts": {},
+  "event_counts": {},
+  "validation_counts": {},
+  "rejected_action_rate": 0.0,
+  "by_task_type": {
+    "look_at_obj_in_light": {
+      "n": 2,
+      "successes": 2,
+      "success_rate": 1.0
+    },
+    "pick_and_place_simple": {
+      "n": 2,
+      "successes": 2,
+      "success_rate": 1.0
+    },
+    "pick_clean_then_place_in_recep": {
+      "n": 2,
+      "successes": 2,
+      "success_rate": 1.0
+    },
+    "pick_cool_then_place_in_recep": {
+      "n": 2,
+      "successes": 2,
+      "success_rate": 1.0
+    },
+    "pick_heat_then_place_in_recep": {
+      "n": 2,
+      "successes": 2,
+      "success_rate": 1.0
+    },
+    "pick_two_obj_and_place": {
+      "n": 2,
+      "successes": 0,
+      "success_rate": 0.0
+    }
+  },
+  "strategy": "react",
+  "backend": "openai",
+  "model": "qwen2.5:7b-instruct",
+  "k": null,
+  "seed": 42,
+  "split": "eval_in_distribution",
+  "requested_n_games": 12,
+  "config": "configs/base_config.yaml",
+  "max_steps": 50,
+  "game_files": [
+    "/data/alfworld/json_2.1.1/valid_seen/pick_two_obj_and_place-Book-None-Desk-302/trial_T20190906_181233_363875/game.tw-pddl",
+    "/data/alfworld/json_2.1.1/valid_seen/pick_clean_then_place_in_recep-DishSponge-None-Cart-401/trial_T20190907_024634_972453/game.tw-pddl",
+    "/data/alfworld/json_2.1.1/valid_seen/pick_cool_then_place_in_recep-Tomato-None-GarbageCan-6/trial_T20190909_082934_483899/game.tw-pddl",
+    "/data/alfworld/json_2.1.1/valid_seen/look_at_obj_in_light-CD-None-DeskLamp-320/trial_T20190907_224451_655673/game.tw-pddl",
+    "/data/alfworld/json_2.1.1/valid_seen/pick_heat_then_place_in_recep-Mug-None-Cabinet-3/trial_T20190909_014639_335717/game.tw-pddl",
+    "/data/alfworld/json_2.1.1/valid_seen/pick_cool_then_place_in_recep-Lettuce-None-CounterTop-1/trial_T20190908_042713_075616/game.tw-pddl",
+    "/data/alfworld/json_2.1.1/valid_seen/pick_and_place_simple-Candle-None-Toilet-407/trial_T20190909_055248_059513/game.tw-pddl",
+    "/data/alfworld/json_2.1.1/valid_seen/pick_two_obj_and_place-SprayBottle-None-Toilet-402/trial_T20190910_222914_814642/game.tw-pddl",
+    "/data/alfworld/json_2.1.1/valid_seen/pick_heat_then_place_in_recep-Potato-None-Fridge-11/trial_T20190909_011341_436523/game.tw-pddl",
+    "/data/alfworld/json_2.1.1/valid_seen/pick_clean_then_place_in_recep-Spatula-None-DiningTable-4/trial_T20190909_002804_564168/game.tw-pddl",
+    "/data/alfworld/json_2.1.1/valid_seen/pick_and_place_simple-WineBottle-None-Shelf-7/trial_T20190907_200154_378982/game.tw-pddl",
+    "/data/alfworld/json_2.1.1/valid_seen/look_at_obj_in_light-KeyChain-None-DeskLamp-327/trial_T20190906_202601_548273/game.tw-pddl"
+  ],
+  "llm_stats_this_process": {
+    "call_count": 246,
+    "total_latency": 391.01965564798957,
+    "avg_latency": 1.5895107953170307,
+    "failed_attempts": 0,
+    "prompt_tokens": 388381,
+    "completion_tokens": 10033
+  },
+  "complete": true
+}

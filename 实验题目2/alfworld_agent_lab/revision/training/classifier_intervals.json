@@ -1,0 +1,26 @@
+{
+  "games": 18,
+  "states": 248,
+  "positives": 14,
+  "unit": "whole held-out train episode",
+  "seed": 20261130,
+  "draws": 2000,
+  "paired": {
+    "ap": {
+      "tree_minus_logistic": 0.10440996911585154,
+      "ci95": [
+        -0.20460696187870103,
+        0.40425997985401035
+      ],
+      "valid_draws": 2000
+    },
+    "brier": {
+      "tree_minus_logistic": -0.011649924352115253,
+      "ci95": [
+        -0.02580569892763306,
+        0.0046832511941194074
+      ],
+      "valid_draws": 2000
+    }
+  }
+}

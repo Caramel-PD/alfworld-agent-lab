@@ -1,0 +1,46 @@
+{
+  "identity": {
+    "args": {
+      "strategy": "event",
+      "k": 3,
+      "no_progress_limit": 6,
+      "disable_events": "",
+      "backend": "openai",
+      "base_url": "http://ollama:11434/v1",
+      "model": "qwen2.5:7b-instruct",
+      "config": "configs/base_config.yaml",
+      "split": "eval_in_distribution",
+      "n_games": 10,
+      "seed": 42,
+      "out_dir": "results/dev_v1/event",
+      "manifest": "configs/manifests/dev.json"
+    },
+    "split": "eval_in_distribution",
+    "source_hashes": {
+      "action_parser.py": "fe0a1a0f3772bdd4f714edc470d717110ad0ba920156a3fc56a947acbf377e54",
+      "agent_base.py": "2fd86b7a8d7145c8116d83a051b667deaf97f2dcce4d238fe16ec71b5bd8160a",
+      "agent_loop.py": "456b543fccac04ef763708f13a92f243f0f38aca308d5a9d4f921bf0ac36507f",
+      "evaluate.py": "0d94f9c1361f4bc0a260c4079f76dff7e25b8957f6cbbf8cda25b844fb486076",
+      "llm.py": "03471f83734206347850e9132c380a200e3380638d6b290eba4fe80b81fc3d42",
+      "memory.py": "3c9289f20ac4dcaafa2477bbf2e34b643031dcf398e7e9258b6df1dbb4b4e05c",
+      "metrics.py": "a140d5aed15d5469afea0b4c3c47cc1e5c152f72978707255ddeb23f0d9a9d0a",
+      "prompts/plan.txt": "2975ea067a24662f503deb179b8f4181d05c18c8e95568519556f4b0d275efda",
+      "prompts/react_step.txt": "b2bc8e52469661b1586ebd813a3583c660041d4c8b05884ebf2fad5d9706cb8d",
+      "prompts/unified.txt": "01c0c7cb005ca67a8ce365d876ccf7b5a582cbf93ca9e919ee61cbb1d9635b2b",
+      "run_experiment.py": "56483152fb41a38b36ba6d32bdcc4d932a6c36a109d87e12d44984ca07714c3f",
+      "strategies/__init__.py": "f04e7845c7ef2bf62d1a097b2f2fa4af7460e51faf8970ad55e548e3dad17b7a",
+      "strategies/base.py": "36a7f8e638953f8eb4beab3128e7f5ff5ed68ece5d95be43764dbb176a67baf3",
+      "strategies/event_triggered.py": "bb96d19fb77819a28909022af7953e39062040d8d4a88d9905061e80f58ee8b1",
+      "strategies/fixed_interval.py": "c358b5f7c691d13d0994bd1ab3e94e2d04b2c510cb7d1c6a23be13785b2abda9",
+      "strategies/react.py": "2aafd1d6f4aaabf410684b12737eda19e68530c3b9a331f16fb859cab6a02d2a"
+    },
+    "config_sha256": "446a7e577929978c38ce8f444052e9cb2421f43c4a596480ede21e86bffce8df",
+    "manifest_sha256": "92c9759fd41bf8b817164ca3e3c1832bad98c0c20ac94004f84326d012cb3333",
+    "temperature": 0,
+    "max_tokens": 256,
+    "model_seed": 42,
+    "protocol": "unified-plan-v1"
+  },
+  "started_at": 1794954883.9668207,
+  "python": "3.11.18"
+}

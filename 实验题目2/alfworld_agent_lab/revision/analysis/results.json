@@ -1,0 +1,1848 @@
+{
+  "summaries": {
+    "seen": {
+      "react": {
+        "n": 60,
+        "wins": 56,
+        "ci": [
+          0.8407464268680283,
+          0.9737713012754938
+        ],
+        "mean": {
+          "success": 0.9333333333333333,
+          "calls": 20.083333333333332,
+          "steps": 20.083333333333332,
+          "inference": 50.19753493877021,
+          "wall": 51.378453557499355,
+          "tokens_in": 26650.083333333332,
+          "tokens_out": 1682.7833333333333,
+          "search_calls": 13.633333333333333,
+          "search_steps": 13.633333333333333,
+          "delivery_calls": 6.45,
+          "local_open": 0.0,
+          "route_actions": 0.0,
+          "retries": 0.0
+        },
+        "eligible": 192,
+        "eligible_rate": 1.0,
+        "triggers": {
+          "each_step": 1205
+        },
+        "events": {
+          "initial": 60,
+          "empty": 978,
+          "discovery": 66,
+          "inadmissible": 35,
+          "contract": 11,
+          "no_progress": 61
+        },
+        "task": {
+          "pick_and_place_simple": [
+            10,
+            10
+          ],
+          "pick_two_obj_and_place": [
+            10,
+            10
+          ],
+          "look_at_obj_in_light": [
+            9,
+            10
+          ],
+          "pick_clean_then_place_in_recep": [
+            8,
+            10
+          ],
+          "pick_heat_then_place_in_recep": [
+            10,
+            10
+          ],
+          "pick_cool_then_place_in_recep": [
+            9,
+            10
+          ]
+        }
+      },
+      "fixed3": {
+        "n": 60,
+        "wins": 54,
+        "ci": [
+          0.7985053527602123,
+          0.9533571655261158
+        ],
+        "mean": {
+          "success": 0.9,
+          "calls": 17.666666666666668,
+          "steps": 21.083333333333332,
+          "inference": 45.319882762497095,
+          "wall": 46.52131765865197,
+          "tokens_in": 23272.1,
+          "tokens_out": 1524.8833333333334,
+          "search_calls": 13.583333333333334,
+          "search_steps": 13.733333333333333,
+          "delivery_calls": 4.083333333333333,
+          "local_open": 0.0,
+          "route_actions": 0.0,
+          "retries": 0.0
+        },
+        "eligible": 162,
+        "eligible_rate": 0.17901234567901234,
+        "triggers": {
+          "empty": 1007,
+          "interval": 53
+        },
+        "events": {
+          "initial": 60,
+          "empty": 1007,
+          "discovery": 66,
+          "contract": 13,
+          "inadmissible": 62,
+          "previous_rejection": 66,
+          "no_progress": 88
+        },
+        "task": {
+          "pick_and_place_simple": [
+            10,
+            10
+          ],
+          "pick_two_obj_and_place": [
+            9,
+            10
+          ],
+          "look_at_obj_in_light": [
+            9,
+            10
+          ],
+          "pick_clean_then_place_in_recep": [
+            7,
+            10
+          ],
+          "pick_heat_then_place_in_recep": [
+            10,
+            10
+          ],
+          "pick_cool_then_place_in_recep": [
+            9,
+            10
+          ]
+        }
+      },
+      "fixed5": {
+        "n": 60,
+        "wins": 55,
+        "ci": [
+          0.8193105798166558,
+          0.9638795433982692
+        ],
+        "mean": {
+          "success": 0.9166666666666666,
+          "calls": 16.633333333333333,
+          "steps": 20.55,
+          "inference": 69.50427580594308,
+          "wall": 70.70530148336887,
+          "tokens_in": 21870.433333333334,
+          "tokens_out": 1467.9666666666667,
+          "search_calls": 13.583333333333334,
+          "search_steps": 13.733333333333333,
+          "delivery_calls": 3.05,
+          "local_open": 0.0,
+          "route_actions": 0.0,
+          "retries": 0.0
+        },
+        "eligible": 154,
+        "eligible_rate": 0.025974025974025976,
+        "triggers": {
+          "empty": 983,
+          "interval": 15
+        },
+        "events": {
+          "initial": 60,
+          "empty": 983,
+          "discovery": 66,
+          "contract": 10,
+          "previous_rejection": 67,
+          "inadmissible": 59,
+          "no_progress": 77
+        },
+        "task": {
+          "pick_and_place_simple": [
+            10,
+            10
+          ],
+          "pick_two_obj_and_place": [
+            10,
+            10
+          ],
+          "look_at_obj_in_light": [
+            9,
+            10
+          ],
+          "pick_clean_then_place_in_recep": [
+            7,
+            10
+          ],
+          "pick_heat_then_place_in_recep": [
+            10,
+            10
+          ],
+          "pick_cool_then_place_in_recep": [
+            9,
+            10
+          ]
+        }
+      },
+      "rule": {
+        "n": 60,
+        "wins": 50,
+        "ci": [
+          0.7196838683638547,
+          0.9068682302080855
+        ],
+        "mean": {
+          "success": 0.8333333333333334,
+          "calls": 6.483333333333333,
+          "steps": 19.733333333333334,
+          "inference": 22.414652054617182,
+          "wall": 23.533958071185527,
+          "tokens_in": 8128.766666666666,
+          "tokens_out": 456.48333333333335,
+          "search_calls": 2.033333333333333,
+          "search_steps": 12.733333333333333,
+          "delivery_calls": 4.45,
+          "local_open": 4.416666666666667,
+          "route_actions": 6.333333333333333,
+          "retries": 0.0
+        },
+        "eligible": 891,
+        "eligible_rate": 0.10774410774410774,
+        "triggers": {
+          "initial": 60,
+          "discovery": 66,
+          "contract": 15,
+          "inadmissible": 44,
+          "empty": 189,
+          "no_progress": 15
+        },
+        "events": {
+          "initial": 60,
+          "empty": 249,
+          "discovery": 68,
+          "contract": 24,
+          "inadmissible": 44,
+          "no_progress": 109
+        },
+        "task": {
+          "pick_and_place_simple": [
+            10,
+            10
+          ],
+          "pick_two_obj_and_place": [
+            8,
+            10
+          ],
+          "look_at_obj_in_light": [
+            8,
+            10
+          ],
+          "pick_clean_then_place_in_recep": [
+            6,
+            10
+          ],
+          "pick_heat_then_place_in_recep": [
+            10,
+            10
+          ],
+          "pick_cool_then_place_in_recep": [
+            8,
+            10
+          ]
+        }
+      },
+      "learn_economy": {
+        "n": 60,
+        "wins": 49,
+        "ci": [
+          0.7008024625353194,
+          0.8944220311080237
+        ],
+        "mean": {
+          "success": 0.8166666666666667,
+          "calls": 12.15,
+          "steps": 26.083333333333332,
+          "inference": 41.350615846047006,
+          "wall": 42.74412638241677,
+          "tokens_in": 16143.033333333333,
+          "tokens_out": 810.7,
+          "search_calls": 2.35,
+          "search_steps": 11.916666666666666,
+          "delivery_calls": 9.8,
+          "local_open": 3.85,
+          "route_actions": 9.783333333333333,
+          "retries": 0.0
+        },
+        "eligible": 1123,
+        "eligible_rate": 0.25556544968833483,
+        "triggers": {
+          "initial": 60,
+          "learned_risk": 287,
+          "inadmissible": 86,
+          "empty": 296
+        },
+        "events": {
+          "initial": 60,
+          "empty": 356,
+          "discovery": 79,
+          "stale_route": 191,
+          "inadmissible": 86,
+          "no_progress": 185,
+          "contract": 26
+        },
+        "task": {
+          "pick_and_place_simple": [
+            9,
+            10
+          ],
+          "pick_two_obj_and_place": [
+            9,
+            10
+          ],
+          "look_at_obj_in_light": [
+            7,
+            10
+          ],
+          "pick_clean_then_place_in_recep": [
+            6,
+            10
+          ],
+          "pick_heat_then_place_in_recep": [
+            10,
+            10
+          ],
+          "pick_cool_then_place_in_recep": [
+            8,
+            10
+          ]
+        }
+      },
+      "learn_balanced": {
+        "n": 60,
+        "wins": 53,
+        "ci": [
+          0.7782121197582914,
+          0.9423227935994396
+        ],
+        "mean": {
+          "success": 0.8833333333333333,
+          "calls": 12.483333333333333,
+          "steps": 22.866666666666667,
+          "inference": 45.77220688270269,
+          "wall": 47.05203226109734,
+          "tokens_in": 16473.25,
+          "tokens_out": 907.9166666666666,
+          "search_calls": 4.316666666666666,
+          "search_steps": 12.55,
+          "delivery_calls": 8.166666666666666,
+          "local_open": 3.0833333333333335,
+          "route_actions": 7.166666666666667,
+          "retries": 0.0
+        },
+        "eligible": 1071,
+        "eligible_rate": 0.41830065359477125,
+        "triggers": {
+          "initial": 60,
+          "learned_risk": 448,
+          "empty": 181,
+          "inadmissible": 60
+        },
+        "events": {
+          "initial": 60,
+          "empty": 241,
+          "discovery": 74,
+          "stale_route": 104,
+          "inadmissible": 60,
+          "contract": 30,
+          "no_progress": 99
+        },
+        "task": {
+          "pick_and_place_simple": [
+            9,
+            10
+          ],
+          "pick_two_obj_and_place": [
+            10,
+            10
+          ],
+          "look_at_obj_in_light": [
+            9,
+            10
+          ],
+          "pick_clean_then_place_in_recep": [
+            7,
+            10
+          ],
+          "pick_heat_then_place_in_recep": [
+            10,
+            10
+          ],
+          "pick_cool_then_place_in_recep": [
+            8,
+            10
+          ]
+        }
+      },
+      "learn_safe": {
+        "n": 60,
+        "wins": 53,
+        "ci": [
+          0.7782121197582914,
+          0.9423227935994396
+        ],
+        "mean": {
+          "success": 0.8833333333333333,
+          "calls": 15.45,
+          "steps": 22.633333333333333,
+          "inference": 59.806554496811195,
+          "wall": 61.09552136639929,
+          "tokens_in": 20417.566666666666,
+          "tokens_out": 1198.5166666666667,
+          "search_calls": 7.766666666666667,
+          "search_steps": 13.833333333333334,
+          "delivery_calls": 7.683333333333334,
+          "local_open": 2.3666666666666667,
+          "route_actions": 4.633333333333334,
+          "retries": 0.0
+        },
+        "eligible": 1081,
+        "eligible_rate": 0.6012950971322849,
+        "triggers": {
+          "initial": 60,
+          "learned_risk": 650,
+          "empty": 149,
+          "inadmissible": 68
+        },
+        "events": {
+          "initial": 60,
+          "empty": 209,
+          "discovery": 73,
+          "stale_route": 48,
+          "inadmissible": 68,
+          "no_progress": 108,
+          "contract": 24
+        },
+        "task": {
+          "pick_and_place_simple": [
+            10,
+            10
+          ],
+          "pick_two_obj_and_place": [
+            9,
+            10
+          ],
+          "look_at_obj_in_light": [
+            9,
+            10
+          ],
+          "pick_clean_then_place_in_recep": [
+            7,
+            10
+          ],
+          "pick_heat_then_place_in_recep": [
+            10,
+            10
+          ],
+          "pick_cool_then_place_in_recep": [
+            8,
+            10
+          ]
+        }
+      }
+    },
+    "unseen": {
+      "react": {
+        "n": 30,
+        "wins": 29,
+        "ci": [
+          0.8332960900859082,
+          0.9940914096183874
+        ],
+        "mean": {
+          "success": 0.9666666666666667,
+          "calls": 14.433333333333334,
+          "steps": 14.433333333333334,
+          "inference": 54.96531064006267,
+          "wall": 55.66451643443143,
+          "tokens_in": 17724.233333333334,
+          "tokens_out": 1115.9,
+          "search_calls": 6.9,
+          "search_steps": 6.9,
+          "delivery_calls": 7.533333333333333,
+          "local_open": 0.0,
+          "route_actions": 0.0,
+          "retries": 0.0
+        },
+        "eligible": 104,
+        "eligible_rate": 1.0,
+        "triggers": {
+          "each_step": 433
+        },
+        "events": {
+          "initial": 30,
+          "empty": 280,
+          "discovery": 34,
+          "no_progress": 54,
+          "inadmissible": 49,
+          "contract": 1
+        },
+        "task": {
+          "pick_and_place_simple": [
+            5,
+            5
+          ],
+          "pick_two_obj_and_place": [
+            4,
+            5
+          ],
+          "look_at_obj_in_light": [
+            5,
+            5
+          ],
+          "pick_clean_then_place_in_recep": [
+            5,
+            5
+          ],
+          "pick_heat_then_place_in_recep": [
+            5,
+            5
+          ],
+          "pick_cool_then_place_in_recep": [
+            5,
+            5
+          ]
+        }
+      },
+      "fixed5": {
+        "n": 30,
+        "wins": 30,
+        "ci": [
+          0.8864866068260312,
+          0.9999999999999999
+        ],
+        "mean": {
+          "success": 1.0,
+          "calls": 8.6,
+          "steps": 12.4,
+          "inference": 35.78950749724172,
+          "wall": 36.39640259826556,
+          "tokens_in": 10324.633333333333,
+          "tokens_out": 755.1333333333333,
+          "search_calls": 6.666666666666667,
+          "search_steps": 6.8,
+          "delivery_calls": 1.9333333333333333,
+          "local_open": 0.0,
+          "route_actions": 0.0,
+          "retries": 0.0
+        },
+        "eligible": 82,
+        "eligible_rate": 0.024390243902439025,
+        "triggers": {
+          "empty": 249,
+          "interval": 9
+        },
+        "events": {
+          "initial": 30,
+          "empty": 249,
+          "discovery": 34,
+          "inadmissible": 26,
+          "previous_rejection": 28,
+          "contract": 2,
+          "no_progress": 1
+        },
+        "task": {
+          "pick_and_place_simple": [
+            5,
+            5
+          ],
+          "pick_two_obj_and_place": [
+            5,
+            5
+          ],
+          "look_at_obj_in_light": [
+            5,
+            5
+          ],
+          "pick_clean_then_place_in_recep": [
+            5,
+            5
+          ],
+          "pick_heat_then_place_in_recep": [
+            5,
+            5
+          ],
+          "pick_cool_then_place_in_recep": [
+            5,
+            5
+          ]
+        }
+      },
+      "rule": {
+        "n": 30,
+        "wins": 30,
+        "ci": [
+          0.8864866068260312,
+          0.9999999999999999
+        ],
+        "mean": {
+          "success": 1.0,
+          "calls": 3.7333333333333334,
+          "steps": 11.8,
+          "inference": 14.536791407496397,
+          "wall": 15.089148148465513,
+          "tokens_in": 4482.533333333334,
+          "tokens_out": 302.1,
+          "search_calls": 1.5666666666666667,
+          "search_steps": 7.0,
+          "delivery_calls": 2.1666666666666665,
+          "local_open": 1.5666666666666667,
+          "route_actions": 3.8666666666666667,
+          "retries": 0.0
+        },
+        "eligible": 278,
+        "eligible_rate": 0.12949640287769784,
+        "triggers": {
+          "initial": 30,
+          "discovery": 35,
+          "empty": 26,
+          "inadmissible": 20,
+          "contract": 1
+        },
+        "events": {
+          "initial": 30,
+          "empty": 56,
+          "discovery": 36,
+          "inadmissible": 20,
+          "contract": 1
+        },
+        "task": {
+          "pick_and_place_simple": [
+            5,
+            5
+          ],
+          "pick_two_obj_and_place": [
+            5,
+            5
+          ],
+          "look_at_obj_in_light": [
+            5,
+            5
+          ],
+          "pick_clean_then_place_in_recep": [
+            5,
+            5
+          ],
+          "pick_heat_then_place_in_recep": [
+            5,
+            5
+          ],
+          "pick_cool_then_place_in_recep": [
+            5,
+            5
+          ]
+        }
+      },
+      "learn_balanced": {
+        "n": 30,
+        "wins": 28,
+        "ci": [
+          0.7867654163738308,
+          0.9815229762087295
+        ],
+        "mean": {
+          "success": 0.9333333333333333,
+          "calls": 12.5,
+          "steps": 19.133333333333333,
+          "inference": 42.7346129899049,
+          "wall": 43.79654460263361,
+          "tokens_in": 15640.2,
+          "tokens_out": 908.3333333333334,
+          "search_calls": 2.9,
+          "search_steps": 6.6,
+          "delivery_calls": 9.6,
+          "local_open": 0.9666666666666667,
+          "route_actions": 5.433333333333334,
+          "retries": 0.0
+        },
+        "eligible": 407,
+        "eligible_rate": 0.5110565110565111,
+        "triggers": {
+          "initial": 30,
+          "learned_risk": 208,
+          "empty": 99,
+          "inadmissible": 38
+        },
+        "events": {
+          "initial": 30,
+          "empty": 129,
+          "discovery": 39,
+          "stale_route": 71,
+          "inadmissible": 38,
+          "no_progress": 89
+        },
+        "task": {
+          "pick_and_place_simple": [
+            5,
+            5
+          ],
+          "pick_two_obj_and_place": [
+            5,
+            5
+          ],
+          "look_at_obj_in_light": [
+            4,
+            5
+          ],
+          "pick_clean_then_place_in_recep": [
+            5,
+            5
+          ],
+          "pick_heat_then_place_in_recep": [
+            5,
+            5
+          ],
+          "pick_cool_then_place_in_recep": [
+            4,
+            5
+          ]
+        }
+      }
+    },
+    "ablation": {
+      "no_list": {
+        "n": 30,
+        "wins": 28,
+        "ci": [
+          0.7867654163738308,
+          0.9815229762087295
+        ],
+        "mean": {
+          "success": 0.9333333333333333,
+          "calls": 11.766666666666667,
+          "steps": 19.5,
+          "inference": 42.78104428072499,
+          "wall": 44.695175001698466,
+          "tokens_in": 15884.566666666668,
+          "tokens_out": 1024.7333333333333,
+          "search_calls": 9.033333333333333,
+          "search_steps": 14.466666666666667,
+          "delivery_calls": 2.7333333333333334,
+          "local_open": 5.433333333333334,
+          "route_actions": 0.0,
+          "retries": 0.0
+        },
+        "eligible": 236,
+        "eligible_rate": 0.01694915254237288,
+        "triggers": {
+          "initial": 30,
+          "empty": 297,
+          "contract": 4,
+          "inadmissible": 22
+        },
+        "events": {
+          "initial": 30,
+          "empty": 327,
+          "discovery": 34,
+          "contract": 4,
+          "inadmissible": 22,
+          "no_progress": 4
+        },
+        "task": {
+          "pick_and_place_simple": [
+            5,
+            5
+          ],
+          "pick_two_obj_and_place": [
+            4,
+            5
+          ],
+          "look_at_obj_in_light": [
+            5,
+            5
+          ],
+          "pick_clean_then_place_in_recep": [
+            4,
+            5
+          ],
+          "pick_heat_then_place_in_recep": [
+            5,
+            5
+          ],
+          "pick_cool_then_place_in_recep": [
+            5,
+            5
+          ]
+        }
+      },
+      "fixed5_repair": {
+        "n": 30,
+        "wins": 26,
+        "ci": [
+          0.703186733179637,
+          0.9469034451594526
+        ],
+        "mean": {
+          "success": 0.8666666666666667,
+          "calls": 7.766666666666667,
+          "steps": 23.233333333333334,
+          "inference": 23.50770799816431,
+          "wall": 25.51521172823268,
+          "tokens_in": 9775.366666666667,
+          "tokens_out": 556.5333333333333,
+          "search_calls": 2.9,
+          "search_steps": 11.733333333333333,
+          "delivery_calls": 4.866666666666666,
+          "local_open": 3.2666666666666666,
+          "route_actions": 8.033333333333333,
+          "retries": 0.0
+        },
+        "eligible": 503,
+        "eligible_rate": 0.16302186878727634,
+        "triggers": {
+          "empty": 150,
+          "interval": 83
+        },
+        "events": {
+          "initial": 30,
+          "empty": 150,
+          "discovery": 43,
+          "stale_route": 64,
+          "contract": 8,
+          "previous_rejection": 34,
+          "inadmissible": 27,
+          "no_progress": 64
+        },
+        "task": {
+          "pick_and_place_simple": [
+            5,
+            5
+          ],
+          "pick_two_obj_and_place": [
+            4,
+            5
+          ],
+          "look_at_obj_in_light": [
+            4,
+            5
+          ],
+          "pick_clean_then_place_in_recep": [
+            3,
+            5
+          ],
+          "pick_heat_then_place_in_recep": [
+            5,
+            5
+          ],
+          "pick_cool_then_place_in_recep": [
+            5,
+            5
+          ]
+        }
+      },
+      "rule": {
+        "n": 30,
+        "wins": 25,
+        "ci": [
+          0.6643564949358398,
+          0.9266345762815145
+        ],
+        "mean": {
+          "success": 0.8333333333333334,
+          "calls": 6.666666666666667,
+          "steps": 19.633333333333333,
+          "inference": 22.76170940156444,
+          "wall": 23.823512409034688,
+          "tokens_in": 8375.4,
+          "tokens_out": 464.5,
+          "search_calls": 1.9,
+          "search_steps": 12.433333333333334,
+          "delivery_calls": 4.766666666666667,
+          "local_open": 4.366666666666666,
+          "route_actions": 6.2,
+          "retries": 0.0
+        },
+        "eligible": 446,
+        "eligible_rate": 0.12780269058295965,
+        "triggers": {
+          "initial": 30,
+          "discovery": 32,
+          "contract": 10,
+          "inadmissible": 23,
+          "empty": 90,
+          "no_progress": 15
+        },
+        "events": {
+          "initial": 30,
+          "empty": 120,
+          "discovery": 34,
+          "contract": 19,
+          "inadmissible": 23,
+          "no_progress": 59
+        },
+        "task": {
+          "pick_and_place_simple": [
+            5,
+            5
+          ],
+          "pick_two_obj_and_place": [
+            4,
+            5
+          ],
+          "look_at_obj_in_light": [
+            4,
+            5
+          ],
+          "pick_clean_then_place_in_recep": [
+            3,
+            5
+          ],
+          "pick_heat_then_place_in_recep": [
+            5,
+            5
+          ],
+          "pick_cool_then_place_in_recep": [
+            4,
+            5
+          ]
+        }
+      },
+      "learn_balanced": {
+        "n": 30,
+        "wins": 29,
+        "ci": [
+          0.8332960900859082,
+          0.9940914096183874
+        ],
+        "mean": {
+          "success": 0.9666666666666667,
+          "calls": 11.566666666666666,
+          "steps": 20.766666666666666,
+          "inference": 42.79460891666919,
+          "wall": 43.97591309076136,
+          "tokens_in": 15611.466666666667,
+          "tokens_out": 837.9,
+          "search_calls": 3.966666666666667,
+          "search_steps": 11.333333333333334,
+          "delivery_calls": 7.6,
+          "local_open": 2.933333333333333,
+          "route_actions": 6.133333333333334,
+          "retries": 0.0
+        },
+        "eligible": 489,
+        "eligible_rate": 0.43558282208588955,
+        "triggers": {
+          "initial": 30,
+          "learned_risk": 213,
+          "empty": 79,
+          "inadmissible": 25
+        },
+        "events": {
+          "initial": 30,
+          "empty": 109,
+          "discovery": 39,
+          "stale_route": 43,
+          "inadmissible": 25,
+          "contract": 16,
+          "no_progress": 25
+        },
+        "task": {
+          "pick_and_place_simple": [
+            5,
+            5
+          ],
+          "pick_two_obj_and_place": [
+            5,
+            5
+          ],
+          "look_at_obj_in_light": [
+            5,
+            5
+          ],
+          "pick_clean_then_place_in_recep": [
+            4,
+            5
+          ],
+          "pick_heat_then_place_in_recep": [
+            5,
+            5
+          ],
+          "pick_cool_then_place_in_recep": [
+            5,
+            5
+          ]
+        }
+      },
+      "fixed5": {
+        "n": 30,
+        "wins": 29,
+        "ci": [
+          0.8332960900859082,
+          0.9940914096183874
+        ],
+        "mean": {
+          "success": 0.9666666666666667,
+          "calls": 15.533333333333333,
+          "steps": 19.233333333333334,
+          "inference": 63.93629858152126,
+          "wall": 65.05605195457174,
+          "tokens_in": 20430.933333333334,
+          "tokens_out": 1392.3333333333333,
+          "search_calls": 13.4,
+          "search_steps": 13.6,
+          "delivery_calls": 2.1333333333333333,
+          "local_open": 0.0,
+          "route_actions": 0.0,
+          "retries": 0.0
+        },
+        "eligible": 70,
+        "eligible_rate": 0.02857142857142857,
+        "triggers": {
+          "empty": 459,
+          "interval": 7
+        },
+        "events": {
+          "initial": 30,
+          "empty": 459,
+          "discovery": 34,
+          "contract": 4,
+          "previous_rejection": 29,
+          "inadmissible": 27,
+          "no_progress": 4
+        },
+        "task": {
+          "pick_and_place_simple": [
+            5,
+            5
+          ],
+          "pick_two_obj_and_place": [
+            5,
+            5
+          ],
+          "look_at_obj_in_light": [
+            5,
+            5
+          ],
+          "pick_clean_then_place_in_recep": [
+            4,
+            5
+          ],
+          "pick_heat_then_place_in_recep": [
+            5,
+            5
+          ],
+          "pick_cool_then_place_in_recep": [
+            5,
+            5
+          ]
+        }
+      }
+    }
+  },
+  "paired": {
+    "seen": {
+      "rule-react": {
+        "success": {
+          "delta": -0.1,
+          "ci": [
+            -0.18333333333333332,
+            -0.03333333333333333
+          ],
+          "room_ci": [
+            -0.1774193548387097,
+            -0.03389830508474576
+          ]
+        },
+        "calls": {
+          "delta": -13.6,
+          "ci": [
+            -17.266666666666666,
+            -9.966666666666667
+          ],
+          "room_ci": [
+            -18.15532536151279,
+            -9.374947033898305
+          ]
+        },
+        "steps": {
+          "delta": -0.35,
+          "ci": [
+            -3.2,
+            2.5833333333333335
+          ]
+        },
+        "inference": {
+          "delta": -27.78288288415303,
+          "ci": [
+            -38.17613041262543,
+            -17.663731469129626
+          ]
+        },
+        "tokens_in": {
+          "delta": -18521.316666666666,
+          "ci": [
+            -24209.65958333333,
+            -13125.585000000001
+          ]
+        },
+        "tokens_out": {
+          "delta": -1226.3,
+          "ci": [
+            -1554.0083333333332,
+            -912.2808333333334
+          ]
+        },
+        "search_calls": {
+          "delta": -11.6,
+          "ci": [
+            -14.900416666666667,
+            -8.433333333333334
+          ]
+        },
+        "room_clusters": 45,
+        "both_won": 50,
+        "discordant": [
+          0,
+          6
+        ],
+        "calls_on_both_won": -12.76
+      },
+      "rule-fixed5": {
+        "success": {
+          "delta": -0.08333333333333333,
+          "ci": [
+            -0.16666666666666666,
+            0.0
+          ],
+          "room_ci": [
+            -0.16666666666666666,
+            0.0
+          ]
+        },
+        "calls": {
+          "delta": -10.15,
+          "ci": [
+            -13.850416666666666,
+            -6.6
+          ],
+          "room_ci": [
+            -14.661016949152541,
+            -6.0338841807909604
+          ]
+        },
+        "steps": {
+          "delta": -0.8166666666666667,
+          "ci": [
+            -3.9837499999999997,
+            2.3333333333333335
+          ]
+        },
+        "inference": {
+          "delta": -47.0896237513259,
+          "ci": [
+            -63.75604288872387,
+            -31.54845259978004
+          ]
+        },
+        "tokens_in": {
+          "delta": -13741.666666666666,
+          "ci": [
+            -19357.988333333335,
+            -8598.661666666667
+          ]
+        },
+        "tokens_out": {
+          "delta": -1011.4833333333333,
+          "ci": [
+            -1341.0158333333334,
+            -703.1229166666668
+          ]
+        },
+        "search_calls": {
+          "delta": -11.55,
+          "ci": [
+            -14.816666666666666,
+            -8.4
+          ]
+        },
+        "room_clusters": 45,
+        "both_won": 49,
+        "discordant": [
+          1,
+          6
+        ],
+        "calls_on_both_won": -9.0
+      },
+      "learn_balanced-rule": {
+        "success": {
+          "delta": 0.05,
+          "ci": [
+            -0.05,
+            0.15
+          ],
+          "room_ci": [
+            -0.05084745762711865,
+            0.14285714285714285
+          ]
+        },
+        "calls": {
+          "delta": 6.0,
+          "ci": [
+            3.5833333333333335,
+            8.400416666666661
+          ],
+          "room_ci": [
+            3.566666666666667,
+            8.446428571428571
+          ]
+        },
+        "steps": {
+          "delta": 3.1333333333333333,
+          "ci": [
+            -0.2,
+            6.533333333333333
+          ]
+        },
+        "inference": {
+          "delta": 23.357554828085508,
+          "ci": [
+            16.434619928809735,
+            30.69423207583535
+          ]
+        },
+        "tokens_in": {
+          "delta": 8344.483333333334,
+          "ci": [
+            5271.491666666667,
+            11499.771666666666
+          ]
+        },
+        "tokens_out": {
+          "delta": 451.43333333333334,
+          "ci": [
+            317.0625,
+            591.2220833333333
+          ]
+        },
+        "search_calls": {
+          "delta": 2.283333333333333,
+          "ci": [
+            1.55,
+            3.066666666666667
+          ]
+        },
+        "room_clusters": 45,
+        "both_won": 47,
+        "discordant": [
+          6,
+          3
+        ],
+        "calls_on_both_won": 6.659574468085107
+      },
+      "learn_balanced-fixed5": {
+        "success": {
+          "delta": -0.03333333333333333,
+          "ci": [
+            -0.08333333333333333,
+            0.0
+          ],
+          "room_ci": [
+            -0.08771929824561403,
+            0.0
+          ]
+        },
+        "calls": {
+          "delta": -4.15,
+          "ci": [
+            -7.167083333333333,
+            -1.3333333333333333
+          ],
+          "room_ci": [
+            -7.949233252623083,
+            -1.0350579839429086
+          ]
+        },
+        "steps": {
+          "delta": 2.316666666666667,
+          "ci": [
+            0.8333333333333334,
+            3.783333333333333
+          ]
+        },
+        "inference": {
+          "delta": -23.73206892324039,
+          "ci": [
+            -37.644982484472216,
+            -10.817934858466701
+          ]
+        },
+        "tokens_in": {
+          "delta": -5397.183333333333,
+          "ci": [
+            -10042.639166666668,
+            -1203.3354166666668
+          ]
+        },
+        "tokens_out": {
+          "delta": -560.05,
+          "ci": [
+            -831.2475,
+            -305.6783333333334
+          ]
+        },
+        "search_calls": {
+          "delta": -9.266666666666667,
+          "ci": [
+            -12.016666666666667,
+            -6.666666666666667
+          ]
+        },
+        "room_clusters": 45,
+        "both_won": 53,
+        "discordant": [
+          0,
+          2
+        ],
+        "calls_on_both_won": -2.056603773584906
+      }
+    },
+    "unseen": {
+      "rule-react": {
+        "success": {
+          "delta": 0.03333333333333333,
+          "ci": [
+            0.0,
+            0.1
+          ],
+          "room_ci": [
+            0.0,
+            0.1
+          ]
+        },
+        "calls": {
+          "delta": -10.7,
+          "ci": [
+            -14.8,
+            -7.265833333333346
+          ],
+          "room_ci": [
+            -13.8,
+            -9.272727272727273
+          ]
+        },
+        "steps": {
+          "delta": -2.6333333333333333,
+          "ci": [
+            -5.933333333333334,
+            -0.26666666666666666
+          ]
+        },
+        "inference": {
+          "delta": -40.42851923256627,
+          "ci": [
+            -55.495172283011854,
+            -27.36500691934535
+          ]
+        },
+        "tokens_in": {
+          "delta": -13241.7,
+          "ci": [
+            -18618.0325,
+            -8727.779166666667
+          ]
+        },
+        "tokens_out": {
+          "delta": -813.8,
+          "ci": [
+            -1110.9766666666667,
+            -556.3266666666668
+          ]
+        },
+        "search_calls": {
+          "delta": -5.333333333333333,
+          "ci": [
+            -8.066666666666666,
+            -3.066666666666667
+          ]
+        },
+        "room_clusters": 4,
+        "both_won": 29,
+        "discordant": [
+          1,
+          0
+        ],
+        "calls_on_both_won": -9.517241379310345
+      },
+      "rule-fixed5": {
+        "success": {
+          "delta": 0.0,
+          "ci": [
+            0.0,
+            0.0
+          ],
+          "room_ci": [
+            0.0,
+            0.0
+          ]
+        },
+        "calls": {
+          "delta": -4.866666666666666,
+          "ci": [
+            -7.266666666666667,
+            -2.8
+          ],
+          "room_ci": [
+            -6.368421052631579,
+            -2.1333333333333333
+          ]
+        },
+        "steps": {
+          "delta": -0.6,
+          "ci": [
+            -1.8,
+            0.6
+          ]
+        },
+        "inference": {
+          "delta": -21.252716089745324,
+          "ci": [
+            -31.51779970227445,
+            -12.475690868038388
+          ]
+        },
+        "tokens_in": {
+          "delta": -5842.1,
+          "ci": [
+            -8834.709166666667,
+            -3308.7758333333345
+          ]
+        },
+        "tokens_out": {
+          "delta": -453.03333333333336,
+          "ci": [
+            -669.1083333333333,
+            -267.9325
+          ]
+        },
+        "search_calls": {
+          "delta": -5.1,
+          "ci": [
+            -7.533333333333333,
+            -3.033333333333333
+          ]
+        },
+        "room_clusters": 4,
+        "both_won": 30,
+        "discordant": [
+          0,
+          0
+        ],
+        "calls_on_both_won": -4.866666666666666
+      },
+      "learn_balanced-rule": {
+        "success": {
+          "delta": -0.06666666666666667,
+          "ci": [
+            -0.16666666666666666,
+            0.0
+          ],
+          "room_ci": [
+            -0.1,
+            0.0
+          ]
+        },
+        "calls": {
+          "delta": 8.766666666666667,
+          "ci": [
+            5.666666666666667,
+            12.633333333333333
+          ],
+          "room_ci": [
+            6.2,
+            9.28
+          ]
+        },
+        "steps": {
+          "delta": 7.333333333333333,
+          "ci": [
+            3.7,
+            11.633333333333333
+          ]
+        },
+        "inference": {
+          "delta": 28.197821582408505,
+          "ci": [
+            17.939527247395283,
+            41.39015449414658
+          ]
+        },
+        "tokens_in": {
+          "delta": 11157.666666666666,
+          "ci": [
+            7403.46,
+            15755.183333333332
+          ]
+        },
+        "tokens_out": {
+          "delta": 606.2333333333333,
+          "ci": [
+            372.09583333333336,
+            915.9374999999999
+          ]
+        },
+        "search_calls": {
+          "delta": 1.3333333333333333,
+          "ci": [
+            0.4666666666666667,
+            2.3666666666666667
+          ]
+        },
+        "room_clusters": 4,
+        "both_won": 28,
+        "discordant": [
+          0,
+          2
+        ],
+        "calls_on_both_won": 6.392857142857143
+      },
+      "learn_balanced-fixed5": {
+        "success": {
+          "delta": -0.06666666666666667,
+          "ci": [
+            -0.16666666666666666,
+            0.0
+          ],
+          "room_ci": [
+            -0.1,
+            0.0
+          ]
+        },
+        "calls": {
+          "delta": 3.9,
+          "ci": [
+            0.0,
+            8.434166666666655
+          ],
+          "room_ci": [
+            0.4,
+            7.033333333333333
+          ]
+        },
+        "steps": {
+          "delta": 6.733333333333333,
+          "ci": [
+            2.8666666666666667,
+            11.233333333333333
+          ]
+        },
+        "inference": {
+          "delta": 6.945105492663182,
+          "ci": [
+            -6.805063235813067,
+            23.083091867042388
+          ]
+        },
+        "tokens_in": {
+          "delta": 5315.566666666667,
+          "ci": [
+            629.9058333333334,
+            10725.455833333332
+          ]
+        },
+        "tokens_out": {
+          "delta": 153.2,
+          "ci": [
+            -154.9725,
+            527.228333333333
+          ]
+        },
+        "search_calls": {
+          "delta": -3.7666666666666666,
+          "ci": [
+            -5.666666666666667,
+            -2.1
+          ]
+        },
+        "room_clusters": 4,
+        "both_won": 28,
+        "discordant": [
+          0,
+          2
+        ],
+        "calls_on_both_won": 1.1785714285714286
+      }
+    },
+    "ablation": {
+      "rule-no_list": {
+        "success": {
+          "delta": -0.1,
+          "ci": [
+            -0.23333333333333334,
+            0.0
+          ],
+          "room_ci": [
+            -0.21428571428571427,
+            0.0
+          ]
+        },
+        "calls": {
+          "delta": -5.1,
+          "ci": [
+            -8.666666666666666,
+            -1.0
+          ],
+          "room_ci": [
+            -9.03451354679803,
+            -0.6071428571428571
+          ]
+        },
+        "steps": {
+          "delta": 0.13333333333333333,
+          "ci": [
+            -4.3,
+            4.8
+          ]
+        },
+        "inference": {
+          "delta": -20.01933487916055,
+          "ci": [
+            -32.20458594939921,
+            -7.412763601739134
+          ]
+        },
+        "tokens_in": {
+          "delta": -7509.166666666667,
+          "ci": [
+            -12785.9025,
+            -1986.216666666667
+          ]
+        },
+        "tokens_out": {
+          "delta": -560.2333333333333,
+          "ci": [
+            -838.87,
+            -272.69500000000005
+          ]
+        },
+        "search_calls": {
+          "delta": -7.133333333333334,
+          "ci": [
+            -9.6,
+            -4.766666666666667
+          ]
+        },
+        "room_clusters": 26,
+        "both_won": 25,
+        "discordant": [
+          0,
+          3
+        ],
+        "calls_on_both_won": -5.68
+      },
+      "rule-fixed5_repair": {
+        "success": {
+          "delta": -0.03333333333333333,
+          "ci": [
+            -0.13333333333333333,
+            0.06666666666666667
+          ],
+          "room_ci": [
+            -0.14285714285714285,
+            0.07142857142857142
+          ]
+        },
+        "calls": {
+          "delta": -1.1,
+          "ci": [
+            -5.033333333333333,
+            2.6666666666666665
+          ],
+          "room_ci": [
+            -5.068965517241379,
+            2.7586206896551726
+          ]
+        },
+        "steps": {
+          "delta": -3.6,
+          "ci": [
+            -7.7,
+            0.3333333333333333
+          ]
+        },
+        "inference": {
+          "delta": -0.7459985965998688,
+          "ci": [
+            -8.674331966687216,
+            7.309287192346527
+          ]
+        },
+        "tokens_in": {
+          "delta": -1399.9666666666667,
+          "ci": [
+            -5598.016666666666,
+            2844.4833333333318
+          ]
+        },
+        "tokens_out": {
+          "delta": -92.03333333333333,
+          "ci": [
+            -280.37166666666667,
+            90.6083333333332
+          ]
+        },
+        "search_calls": {
+          "delta": -1.0,
+          "ci": [
+            -1.5666666666666667,
+            -0.4666666666666667
+          ]
+        },
+        "room_clusters": 26,
+        "both_won": 24,
+        "discordant": [
+          1,
+          2
+        ],
+        "calls_on_both_won": -1.5416666666666667
+      },
+      "fixed5_repair-fixed5": {
+        "success": {
+          "delta": -0.1,
+          "ci": [
+            -0.23333333333333334,
+            0.0
+          ],
+          "room_ci": [
+            -0.21428571428571427,
+            0.0
+          ]
+        },
+        "calls": {
+          "delta": -7.766666666666667,
+          "ci": [
+            -12.633333333333333,
+            -2.4
+          ],
+          "room_ci": [
+            -13.363831168831169,
+            -1.935483870967742
+          ]
+        },
+        "steps": {
+          "delta": 4.0,
+          "ci": [
+            -0.7666666666666667,
+            9.066666666666666
+          ]
+        },
+        "inference": {
+          "delta": -40.42859058335695,
+          "ci": [
+            -62.017021106680325,
+            -20.65869827347861
+          ]
+        },
+        "tokens_in": {
+          "delta": -10655.566666666668,
+          "ci": [
+            -17758.154166666667,
+            -3654.9675000000034
+          ]
+        },
+        "tokens_out": {
+          "delta": -835.8,
+          "ci": [
+            -1252.3141666666666,
+            -427.79416666666674
+          ]
+        },
+        "search_calls": {
+          "delta": -10.5,
+          "ci": [
+            -14.366666666666667,
+            -6.866666666666666
+          ]
+        },
+        "room_clusters": 26,
+        "both_won": 26,
+        "discordant": [
+          0,
+          3
+        ],
+        "calls_on_both_won": -9.115384615384615
+      },
+      "learn_balanced-rule": {
+        "success": {
+          "delta": 0.13333333333333333,
+          "ci": [
+            0.03333333333333333,
+            0.26666666666666666
+          ],
+          "room_ci": [
+            0.03333333333333333,
+            0.25
+          ]
+        },
+        "calls": {
+          "delta": 4.9,
+          "ci": [
+            1.0666666666666667,
+            8.3
+          ],
+          "room_ci": [
+            1.032258064516129,
+            8.448359288097887
+          ]
+        },
+        "steps": {
+          "delta": 1.1333333333333333,
+          "ci": [
+            -4.0,
+            6.4
+          ]
+        },
+        "inference": {
+          "delta": 20.032899515104752,
+          "ci": [
+            9.759258775254688,
+            30.15794266790229
+          ]
+        },
+        "tokens_in": {
+          "delta": 7236.066666666667,
+          "ci": [
+            2393.2425000000003,
+            11819.774166666664
+          ]
+        },
+        "tokens_out": {
+          "delta": 373.4,
+          "ci": [
+            167.13,
+            567.4366666666666
+          ]
+        },
+        "search_calls": {
+          "delta": 2.066666666666667,
+          "ci": [
+            1.2333333333333334,
+            3.0
+          ]
+        },
+        "room_clusters": 26,
+        "both_won": 25,
+        "discordant": [
+          4,
+          0
+        ],
+        "calls_on_both_won": 7.2
+      }
+    }
+  }
+}

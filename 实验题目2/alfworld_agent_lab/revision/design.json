@@ -1,0 +1,58 @@
+{
+  "version": 1,
+  "development": "dev12 same v5, tune only on these tasks before training",
+  "train": {
+    "count": 102,
+    "per_type": 17,
+    "partition": [
+      11,
+      3,
+      3
+    ],
+    "shuffle_seed": 20261130,
+    "explore": 0.3,
+    "shadow": 0.1
+  },
+  "supervision": "Only decisions with no mandatory trigger and actual continuation. Failure proxy over at most two uninterrupted cached actions: rejected action, explicit simulator failure, observed two-cycle or next planned action inadmissible. A subsequent replan censors the remaining horizon unless an event already identified. Winning terminates with 0 if no failure. Time-limit censored. Inverse selection weighting at first and second observed decisions for the relevant horizon; sensitivity report unweighted.",
+  "models": {
+    "tree_depth": 4,
+    "min_leaf": 10,
+    "logistic_C": 1,
+    "features": "pre-action only",
+    "thresholds": {
+      "economy": 0.2,
+      "balanced": 0.4,
+      "safe": 0.6
+    },
+    "tie": "public observation and step SHA256",
+    "unit": "game; grouped stratified fit, calibration, diagnostic"
+  },
+  "formal": {
+    "seen": [
+      "react",
+      "fixed3",
+      "fixed5",
+      "rule",
+      "learn_economy",
+      "learn_balanced",
+      "learn_safe"
+    ],
+    "unseen": [
+      "react",
+      "fixed5",
+      "rule",
+      "learn_balanced"
+    ],
+    "ablation": [
+      "no_list",
+      "fixed5_repair"
+    ],
+    "matched_ablation_comparators": [
+      "rule",
+      "learn_balanced",
+      "fixed5"
+    ],
+    "endpoint": "complete official episode without error within 50 steps",
+    "resampling": "paired episode bootstrap and Wilson interval, observed outcomes only"
+  }
+}

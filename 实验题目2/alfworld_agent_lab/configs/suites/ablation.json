@@ -1,0 +1,32 @@
+{
+  "out_dir": "results/final_ablation",
+  "manifest": "configs/manifests/seen_ablation.json",
+  "model": "qwen2.5:7b-instruct",
+  "conditions": [
+    {
+      "name": "event",
+      "strategy": "event"
+    },
+    {
+      "name": "without_target_discovery",
+      "strategy": "event",
+      "args": {
+        "disable-events": "T2_target_discovered"
+      }
+    },
+    {
+      "name": "without_no_progress",
+      "strategy": "event",
+      "args": {
+        "disable-events": "T4_no_progress"
+      }
+    },
+    {
+      "name": "without_plan_contract",
+      "strategy": "event",
+      "args": {
+        "disable-events": "T6_plan_contract"
+      }
+    }
+  ]
+}

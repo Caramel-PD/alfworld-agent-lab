@@ -1,0 +1,25 @@
+{
+  "cpu": "Intel64 Family 6 Model 186 Stepping 2, GenuineIntel",
+  "system": "Windows-10-10.0.26200-SP0",
+  "python": "3.11.15",
+  "states": 2196,
+  "rounds": 9,
+  "microseconds_per_state": {
+    "rule": {
+      "median_us": 0.18802367941712206,
+      "min_us": 0.13365209471766848,
+      "max_us": 0.23797814207650272
+    },
+    "learn_balanced": {
+      "median_us": 1.1853369763205828,
+      "min_us": 1.103551912568306,
+      "max_us": 1.872905282331512
+    },
+    "fixed5": {
+      "median_us": 0.1696265938069217,
+      "min_us": 0.16338797814207648,
+      "max_us": 0.17604735883424408
+    }
+  },
+  "scope": "Control decision only, cached pre-action features. Same length public key surrogate. No environment steps or LLM requests."
+}

@@ -1,0 +1,36 @@
+{
+  "total_soft": 156,
+  "counts": {
+    "discovery": {
+      "fires": 112,
+      "known": 100,
+      "bad": 0,
+      "walks_away": 104
+    },
+    "contract": {
+      "fires": 12,
+      "known": 10,
+      "bad": 10,
+      "walks_away": 0
+    },
+    "effect_mismatch": {
+      "fires": 0,
+      "known": 0,
+      "bad": 0,
+      "walks_away": 0
+    },
+    "no_progress": {
+      "fires": 6,
+      "known": 3,
+      "bad": 2,
+      "walks_away": 0
+    },
+    "stale_route": {
+      "fires": 29,
+      "known": 24,
+      "bad": 0,
+      "walks_away": 0
+    }
+  },
+  "check": "all 102 training games, descriptive only, counts overlap if rules cofire"
+}

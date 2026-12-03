@@ -1,0 +1,17 @@
+{
+  "completed_at": 1794968450.242526,
+  "conditions": [
+    {
+      "name": "react",
+      "complete": true
+    },
+    {
+      "name": "fixed_k3",
+      "complete": true
+    },
+    {
+      "name": "event",
+      "complete": true
+    }
+  ]
+}

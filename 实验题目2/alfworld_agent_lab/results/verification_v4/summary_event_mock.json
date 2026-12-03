@@ -1,0 +1,60 @@
+{
+  "episodes": 2,
+  "successes": 0,
+  "success_rate": 0.0,
+  "success_rate_ci95": [
+    0.0,
+    0.6576197724933345
+  ],
+  "technical_errors": 0,
+  "llm_calls_total": 100,
+  "llm_calls_avg": 50.0,
+  "steps_avg": 50.0,
+  "latency_total": 1.0000000000000004,
+  "latency_avg_per_episode": 0.5000000000000002,
+  "prompt_tokens_total": 0,
+  "completion_tokens_total": 0,
+  "trigger_counts": {
+    "initial_plan": 2,
+    "plan_exhausted": 6,
+    "T4_no_progress": 92
+  },
+  "event_counts": {
+    "initial_plan": 2,
+    "plan_exhausted": 98,
+    "T4_no_progress": 92
+  },
+  "validation_counts": {},
+  "rejected_action_rate": 0.0,
+  "by_task_type": {
+    "look_at_obj_in_light": {
+      "n": 1,
+      "successes": 0,
+      "success_rate": 0.0
+    },
+    "pick_and_place_simple": {
+      "n": 1,
+      "successes": 0,
+      "success_rate": 0.0
+    }
+  },
+  "strategy": "event",
+  "backend": "mock",
+  "model": "mock",
+  "k": null,
+  "seed": 42,
+  "split": "eval_in_distribution",
+  "requested_n_games": 2,
+  "config": "configs/base_config.yaml",
+  "max_steps": 50,
+  "game_files": [
+    "/data/alfworld/json_2.1.1/valid_seen/pick_and_place_simple-Mug-None-SideTable-329/trial_T20190909_032340_274147/game.tw-pddl",
+    "/data/alfworld/json_2.1.1/valid_seen/look_at_obj_in_light-CD-None-DeskLamp-320/trial_T20190907_224451_655673/game.tw-pddl"
+  ],
+  "llm_stats_this_process": {
+    "call_count": 0,
+    "total_latency": 0.0,
+    "avg_latency": 0.0
+  },
+  "complete": true
+}

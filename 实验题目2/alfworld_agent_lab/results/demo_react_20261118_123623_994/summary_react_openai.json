@@ -1,0 +1,49 @@
+{
+  "episodes": 1,
+  "successes": 1,
+  "success_rate": 1.0,
+  "success_rate_ci95": [
+    0.20654931437724644,
+    0.9999999999999999
+  ],
+  "technical_errors": 0,
+  "llm_calls_total": 7,
+  "llm_calls_avg": 7.0,
+  "steps_avg": 7.0,
+  "latency_total": 14.630617857998004,
+  "latency_avg_per_episode": 14.630617857998004,
+  "prompt_tokens_total": 11083,
+  "completion_tokens_total": 372,
+  "trigger_counts": {},
+  "event_counts": {},
+  "validation_counts": {},
+  "rejected_action_rate": 0.0,
+  "by_task_type": {
+    "pick_heat_then_place_in_recep": {
+      "n": 1,
+      "successes": 1,
+      "success_rate": 1.0
+    }
+  },
+  "strategy": "react",
+  "backend": "openai",
+  "model": "qwen2.5:7b-instruct",
+  "k": null,
+  "seed": 42,
+  "split": "eval_in_distribution",
+  "requested_n_games": 1,
+  "config": "configs/base_config.yaml",
+  "max_steps": 50,
+  "game_files": [
+    "/data/alfworld/json_2.1.1/valid_seen/pick_heat_then_place_in_recep-Mug-None-Cabinet-3/trial_T20190909_014639_335717/game.tw-pddl"
+  ],
+  "llm_stats_this_process": {
+    "call_count": 7,
+    "total_latency": 14.630624069002806,
+    "avg_latency": 2.0900891527146865,
+    "failed_attempts": 0,
+    "prompt_tokens": 11083,
+    "completion_tokens": 372
+  },
+  "complete": true
+}

@@ -1,0 +1,1188 @@
+{
+  "react": [
+    {
+      "game_file": "/data/alfworld/json_2.1.1/valid_unseen/pick_two_obj_and_place-KeyChain-None-Safe-219/trial_T20190909_011803_423115/game.tw-pddl",
+      "task": "put two keychain in safe.",
+      "steps": 50,
+      "calls": 50,
+      "validation_counts": {},
+      "tail": [
+        {
+          "step": 45,
+          "thought": "Take the first keychain from drawer 2.",
+          "action": "go to drawer 1",
+          "observation": "You arrive at drawer 1. The drawer 1 is open. In it, you see nothing.",
+          "llm_called": true,
+          "trigger": "",
+          "latency": 2.362858143998892,
+          "raw_output": "{\"thought\":\"Take the first keychain from drawer 2.\",\"action\":\"go to drawer 1\",\"plan\":[\"go to drawer 1\",\"take keychain 1 from drawer 1\",\"go to safe 1\",\"open safe 1\",\"move keychain 1 to safe 1\"]}",
+          "requested_action": "go to drawer 1",
+          "validation": "",
+          "plan_version": 45,
+          "plan_remaining": [
+            "take keychain 1 from drawer 1",
+            "go to safe 1",
+            "open safe 1",
+            "move keychain 1 to safe 1"
+          ],
+          "events": [],
+          "prompt_tokens": 1804,
+          "completion_tokens": 61
+        },
+        {
+          "step": 46,
+          "thought": "Take the first keychain from an unsearched receptacle.",
+          "action": "go to drawer 2",
+          "observation": "You arrive at drawer 2. The drawer 2 is open. In it, you see a creditcard 1.",
+          "llm_called": true,
+          "trigger": "",
+          "latency": 2.372495572999469,
+          "raw_output": "{\"thought\":\"Take the first keychain from an unsearched receptacle.\",\"action\":\"go to drawer 2\",\"plan\":[\"go to drawer 2\",\"take keychain 1 from drawer 2\",\"go to safe 1\",\"open safe 1\",\"move keychain 1 to safe 1\"]}",
+          "requested_action": "go to drawer 2",
+          "validation": "",
+          "plan_version": 46,
+          "plan_remaining": [
+            "take keychain 1 from drawer 2",
+            "go to safe 1",
+            "open safe 1",
+            "move keychain 1 to safe 1"
+          ],
+          "events": [],
+          "prompt_tokens": 1800,
+          "completion_tokens": 64
+        },
+        {
+          "step": 47,
+          "thought": "Take the first keychain from drawer 2 and place it in the safe.",
+          "action": "go to drawer 1",
+          "observation": "You arrive at drawer 1. The drawer 1 is open. In it, you see nothing.",
+          "llm_called": true,
+          "trigger": "",
+          "latency": 2.530957302002207,
+          "raw_output": "{\"thought\":\"Take the first keychain from drawer 2 and place it in the safe.\",\"action\":\"go to drawer 1\",\"plan\":[\"go to drawer 1\",\"take keychain 1 from drawer 1\",\"go to safe 1\",\"open safe 1\",\"move keychain 1 to safe 1\"]}",
+          "requested_action": "go to drawer 1",
+          "validation": "",
+          "plan_version": 47,
+          "plan_remaining": [
+            "take keychain 1 from drawer 1",
+            "go to safe 1",
+            "open safe 1",
+            "move keychain 1 to safe 1"
+          ],
+          "events": [],
+          "prompt_tokens": 1806,
+          "completion_tokens": 67
+        },
+        {
+          "step": 48,
+          "thought": "Search for a second keychain since none are found yet.",
+          "action": "go to drawer 2",
+          "observation": "You arrive at drawer 2. The drawer 2 is open. In it, you see a creditcard 1.",
+          "llm_called": true,
+          "trigger": "",
+          "latency": 1.420834749002097,
+          "raw_output": "{\"thought\":\"Search for a second keychain since none are found yet.\",\"action\":\"go to drawer 2\",\"plan\":[\"go to drawer 2\"]}",
+          "requested_action": "go to drawer 2",
+          "validation": "",
+          "plan_version": 48,
+          "plan_remaining": [],
+          "events": [],
+          "prompt_tokens": 1798,
+          "completion_tokens": 32
+        },
+        {
+          "step": 49,
+          "thought": "Take the first keychain from drawer 2.",
+          "action": "go to drawer 1",
+          "observation": "You arrive at drawer 1. The drawer 1 is open. In it, you see nothing.",
+          "llm_called": true,
+          "trigger": "",
+          "latency": 2.3615053110006556,
+          "raw_output": "{\"thought\":\"Take the first keychain from drawer 2.\",\"action\":\"go to drawer 1\",\"plan\":[\"go to drawer 1\",\"take keychain 1 from drawer 1\",\"go to safe 1\",\"open safe 1\",\"move keychain 1 to safe 1\"]}",
+          "requested_action": "go to drawer 1",
+          "validation": "",
+          "plan_version": 49,
+          "plan_remaining": [
+            "take keychain 1 from drawer 1",
+            "go to safe 1",
+            "open safe 1",
+            "move keychain 1 to safe 1"
+          ],
+          "events": [],
+          "prompt_tokens": 1804,
+          "completion_tokens": 61
+        },
+        {
+          "step": 50,
+          "thought": "Take the first keychain from an unsearched receptacle.",
+          "action": "go to drawer 2",
+          "observation": "You arrive at drawer 2. The drawer 2 is open. In it, you see a creditcard 1.",
+          "llm_called": true,
+          "trigger": "",
+          "latency": 2.3385031670004537,
+          "raw_output": "{\"thought\":\"Take the first keychain from an unsearched receptacle.\",\"action\":\"go to drawer 2\",\"plan\":[\"go to drawer 2\",\"take keychain 1 from drawer 2\",\"go to safe 1\",\"open safe 1\",\"move keychain 1 to safe 1\"]}",
+          "requested_action": "go to drawer 2",
+          "validation": "",
+          "plan_version": 50,
+          "plan_remaining": [
+            "take keychain 1 from drawer 2",
+            "go to safe 1",
+            "open safe 1",
+            "move keychain 1 to safe 1"
+          ],
+          "events": [],
+          "prompt_tokens": 1800,
+          "completion_tokens": 64
+        }
+      ]
+    },
+    {
+      "game_file": "/data/alfworld/json_2.1.1/valid_unseen/pick_two_obj_and_place-PepperShaker-None-Drawer-10/trial_T20190912_221016_460197/game.tw-pddl",
+      "task": "put two peppershaker in drawer.",
+      "steps": 50,
+      "calls": 50,
+      "validation_counts": {},
+      "tail": [
+        {
+          "step": 45,
+          "thought": "Take the first peppershaker and place it in the drawer.",
+          "action": "go to countertop 2",
+          "observation": "You arrive at countertop 2. On the countertop 2, you see a bread 1, a butterknife 1, a cellphone 1, a cup 3, a knife 1, a pan 1, a papertowelroll 1, a saltshaker 1, and a spatula 1.",
+          "llm_called": true,
+          "trigger": "",
+          "latency": 2.474292923001485,
+          "raw_output": "{\"thought\":\"Take the first peppershaker and place it in the drawer.\",\"action\":\"go to countertop 2\",\"plan\":[\"go to countertop 2\",\"take peppershaker 2 from countertop 2\",\"go to drawer 1\",\"open drawer 1\",\"move peppershaker 2 to drawer 1\"]}",
+          "requested_action": "go to countertop 2",
+          "validation": "",
+          "plan_version": 45,
+          "plan_remaining": [
+            "take peppershaker 2 from countertop 2",
+            "go to drawer 1",
+            "open drawer 1",
+            "move peppershaker 2 to drawer 1"
+          ],
+          "events": [],
+          "prompt_tokens": 2116,
+          "completion_tokens": 69
+        },
+        {
+          "step": 46,
+          "thought": "Take the first peppershaker and place it in the drawer.",
+          "action": "go to countertop 3",
+          "observation": "You arrive at countertop 3. On the countertop 3, you see a butterknife 2, a creditcard 3, a dishsponge 3, a houseplant 1, a knife 2, a lettuce 1, a peppershaker 2, a spatula 3, a vase 3, a vase 2, and a vase 1.",
+          "llm_called": true,
+          "trigger": "",
+          "latency": 2.461180680002144,
+          "raw_output": "{\"thought\":\"Take the first peppershaker and place it in the drawer.\",\"action\":\"go to countertop 3\",\"plan\":[\"go to countertop 3\",\"take peppershaker 2 from countertop 3\",\"go to drawer 1\",\"open drawer 1\",\"move peppershaker 2 to drawer 1\"]}",
+          "requested_action": "go to countertop 3",
+          "validation": "",
+          "plan_version": 46,
+          "plan_remaining": [
+            "take peppershaker 2 from countertop 3",
+            "go to drawer 1",
+            "open drawer 1",
+            "move peppershaker 2 to drawer 1"
+          ],
+          "events": [],
+          "prompt_tokens": 2105,
+          "completion_tokens": 69
+        },
+        {
+          "step": 47,
+          "thought": "Take the first peppershaker and place it in the drawer.",
+          "action": "go to countertop 2",
+          "observation": "You arrive at countertop 2. On the countertop 2, you see a bread 1, a butterknife 1, a cellphone 1, a cup 3, a knife 1, a pan 1, a papertowelroll 1, a saltshaker 1, and a spatula 1.",
+          "llm_called": true,
+          "trigger": "",
+          "latency": 2.4844827889974113,
+          "raw_output": "{\"thought\":\"Take the first peppershaker and place it in the drawer.\",\"action\":\"go to countertop 2\",\"plan\":[\"go to countertop 2\",\"take peppershaker 2 from countertop 2\",\"go to drawer 1\",\"open drawer 1\",\"move peppershaker 2 to drawer 1\"]}",
+          "requested_action": "go to countertop 2",
+          "validation": "",
+          "plan_version": 47,
+          "plan_remaining": [
+            "take peppershaker 2 from countertop 2",
+            "go to drawer 1",
+            "open drawer 1",
+            "move peppershaker 2 to drawer 1"
+          ],
+          "events": [],
+          "prompt_tokens": 2116,
+          "completion_tokens": 69
+        },
+        {
+          "step": 48,
+          "thought": "Take the first peppershaker and place it in the drawer.",
+          "action": "go to countertop 3",
+          "observation": "You arrive at countertop 3. On the countertop 3, you see a butterknife 2, a creditcard 3, a dishsponge 3, a houseplant 1, a knife 2, a lettuce 1, a peppershaker 2, a spatula 3, a vase 3, a vase 2, and a vase 1.",
+          "llm_called": true,
+          "trigger": "",
+          "latency": 2.4576389200010453,
+          "raw_output": "{\"thought\":\"Take the first peppershaker and place it in the drawer.\",\"action\":\"go to countertop 3\",\"plan\":[\"go to countertop 3\",\"take peppershaker 2 from countertop 3\",\"go to drawer 1\",\"open drawer 1\",\"move peppershaker 2 to drawer 1\"]}",
+          "requested_action": "go to countertop 3",
+          "validation": "",
+          "plan_version": 48,
+          "plan_remaining": [
+            "take peppershaker 2 from countertop 3",
+            "go to drawer 1",
+            "open drawer 1",
+            "move peppershaker 2 to drawer 1"
+          ],
+          "events": [],
+          "prompt_tokens": 2105,
+          "completion_tokens": 69
+        },
+        {
+          "step": 49,
+          "thought": "Take the first peppershaker and place it in the drawer.",
+          "action": "go to countertop 2",
+          "observation": "You arrive at countertop 2. On the countertop 2, you see a bread 1, a butterknife 1, a cellphone 1, a cup 3, a knife 1, a pan 1, a papertowelroll 1, a saltshaker 1, and a spatula 1.",
+          "llm_called": true,
+          "trigger": "",
+          "latency": 2.480612243998621,
+          "raw_output": "{\"thought\":\"Take the first peppershaker and place it in the drawer.\",\"action\":\"go to countertop 2\",\"plan\":[\"go to countertop 2\",\"take peppershaker 2 from countertop 2\",\"go to drawer 1\",\"open drawer 1\",\"move peppershaker 2 to drawer 1\"]}",
+          "requested_action": "go to countertop 2",
+          "validation": "",
+          "plan_version": 49,
+          "plan_remaining": [
+            "take peppershaker 2 from countertop 2",
+            "go to drawer 1",
+            "open drawer 1",
+            "move peppershaker 2 to drawer 1"
+          ],
+          "events": [],
+          "prompt_tokens": 2116,
+          "completion_tokens": 69
+        },
+        {
+          "step": 50,
+          "thought": "Take the first peppershaker and place it in the drawer.",
+          "action": "go to countertop 3",
+          "observation": "You arrive at countertop 3. On the countertop 3, you see a butterknife 2, a creditcard 3, a dishsponge 3, a houseplant 1, a knife 2, a lettuce 1, a peppershaker 2, a spatula 3, a vase 3, a vase 2, and a vase 1.",
+          "llm_called": true,
+          "trigger": "",
+          "latency": 2.439913954000076,
+          "raw_output": "{\"thought\":\"Take the first peppershaker and place it in the drawer.\",\"action\":\"go to countertop 3\",\"plan\":[\"go to countertop 3\",\"take peppershaker 2 from countertop 3\",\"go to drawer 1\",\"open drawer 1\",\"move peppershaker 2 to drawer 1\"]}",
+          "requested_action": "go to countertop 3",
+          "validation": "",
+          "plan_version": 50,
+          "plan_remaining": [
+            "take peppershaker 2 from countertop 3",
+            "go to drawer 1",
+            "open drawer 1",
+            "move peppershaker 2 to drawer 1"
+          ],
+          "events": [],
+          "prompt_tokens": 2105,
+          "completion_tokens": 69
+        }
+      ]
+    },
+    {
+      "game_file": "/data/alfworld/json_2.1.1/valid_unseen/pick_two_obj_and_place-ToiletPaper-None-Cabinet-424/trial_T20190906_202926_527010/game.tw-pddl",
+      "task": "find two toiletpaper and put them in cabinet.",
+      "steps": 50,
+      "calls": 50,
+      "validation_counts": {},
+      "tail": [
+        {
+          "step": 45,
+          "thought": "Search for a second toiletpaper since the first one is already being held.",
+          "action": "go to countertop 1",
+          "observation": "You arrive at countertop 1. On the countertop 1, you see a candle 3, a candle 1, a soapbottle 1, a spraybottle 2, and a toiletpaper 1.",
+          "llm_called": true,
+          "trigger": "",
+          "latency": 1.3878789499976847,
+          "raw_output": "{\"thought\":\"Search for a second toiletpaper since the first one is already being held.\",\"action\":\"go to countertop 1\",\"plan\":[\"go to countertop 1\"]}",
+          "requested_action": "go to countertop 1",
+          "validation": "",
+          "plan_version": 45,
+          "plan_remaining": [],
+          "events": [],
+          "prompt_tokens": 1646,
+          "completion_tokens": 38
+        },
+        {
+          "step": 46,
+          "thought": "Take the first toiletpaper from the countertop and place it in the cabinet.",
+          "action": "go to cabinet 1",
+          "observation": "You arrive at cabinet 1. The cabinet 1 is open. In it, you see a candle 2, and a cloth 1.",
+          "llm_called": true,
+          "trigger": "",
+          "latency": 1.6653285709980992,
+          "raw_output": "{\"thought\":\"Take the first toiletpaper from the countertop and place it in the cabinet.\",\"action\":\"go to cabinet 1\",\"plan\":[\"go to cabinet 1\",\"move toiletpaper 3 to cabinet 1\"]}",
+          "requested_action": "go to cabinet 1",
+          "validation": "",
+          "plan_version": 46,
+          "plan_remaining": [
+            "move toiletpaper 3 to cabinet 1"
+          ],
+          "events": [],
+          "prompt_tokens": 1649,
+          "completion_tokens": 48
+        },
+        {
+          "step": 47,
+          "thought": "Take the first toiletpaper from countertop 1.",
+          "action": "go to countertop 1",
+          "observation": "You arrive at countertop 1. On the countertop 1, you see a candle 3, a candle 1, a soapbottle 1, a spraybottle 2, and a toiletpaper 1.",
+          "llm_called": true,
+          "trigger": "",
+          "latency": 1.6716122270008782,
+          "raw_output": "{\"thought\":\"Take the first toiletpaper from countertop 1.\",\"action\":\"go to countertop 1\",\"plan\":[\"go to countertop 1\",\"take toiletpaper 1 from countertop 1\"]}",
+          "requested_action": "go to countertop 1",
+          "validation": "",
+          "plan_version": 47,
+          "plan_remaining": [
+            "take toiletpaper 1 from countertop 1"
+          ],
+          "events": [],
+          "prompt_tokens": 1647,
+          "completion_tokens": 47
+        },
+        {
+          "step": 48,
+          "thought": "Take the first toiletpaper from the available locations.",
+          "action": "go to toilet 1",
+          "observation": "You arrive at toilet 1. On the toilet 1, you see a soapbar 3, and a soapbar 2.",
+          "llm_called": true,
+          "trigger": "",
+          "latency": 2.1391928070006543,
+          "raw_output": "{\"thought\":\"Take the first toiletpaper from the available locations.\",\"action\":\"go to toilet 1\",\"plan\":[\"go to toilet 1\",\"take toiletpaper 3 from toilet 1\",\"go to cabinet 1\",\"open cabinet 1\",\"move toiletpaper 3 to cabinet 1\"]}",
+          "requested_action": "go to toilet 1",
+          "validation": "",
+          "plan_version": 48,
+          "plan_remaining": [
+            "take toiletpaper 3 from toilet 1",
+            "go to cabinet 1",
+            "open cabinet 1",
+            "move toiletpaper 3 to cabinet 1"
+          ],
+          "events": [],
+          "prompt_tokens": 1650,
+          "completion_tokens": 65
+        },
+        {
+          "step": 49,
+          "thought": "Search for a second toiletpaper since the first one is already held.",
+          "action": "go to countertop 1",
+          "observation": "You arrive at countertop 1. On the countertop 1, you see a candle 3, a candle 1, a soapbottle 1, a spraybottle 2, and a toiletpaper 1.",
+          "llm_called": true,
+          "trigger": "",
+          "latency": 1.381284113998845,
+          "raw_output": "{\"thought\":\"Search for a second toiletpaper since the first one is already held.\",\"action\":\"go to countertop 1\",\"plan\":[\"go to countertop 1\"]}",
+          "requested_action": "go to countertop 1",
+          "validation": "",
+          "plan_version": 49,
+          "plan_remaining": [],
+          "events": [],
+          "prompt_tokens": 1629,
+          "completion_tokens": 37
+        },
+        {
+          "step": 50,
+          "thought": "Search for a second toiletpaper since the first one is already held.",
+          "action": "go to toilet 1",
+          "observation": "You arrive at toilet 1. On the toilet 1, you see a soapbar 3, and a soapbar 2.",
+          "llm_called": true,
+          "trigger": "",
+          "latency": 1.9048137900026632,
+          "raw_output": "{\"thought\":\"Search for a second toiletpaper since the first one is already held.\",\"action\":\"go to toilet 1\",\"plan\":[\"go to toilet 1\",\"take toiletpaper 1 from toilet 1\",\"move toiletpaper 1 to cabinet 1\"]}",
+          "requested_action": "go to toilet 1",
+          "validation": "",
+          "plan_version": 50,
+          "plan_remaining": [
+            "take toiletpaper 1 from toilet 1",
+            "move toiletpaper 1 to cabinet 1"
+          ],
+          "events": [],
+          "prompt_tokens": 1650,
+          "completion_tokens": 57
+        }
+      ]
+    },
+    {
+      "game_file": "/data/alfworld/json_2.1.1/valid_unseen/pick_two_obj_and_place-PepperShaker-None-Drawer-10/trial_T20190912_221141_608117/game.tw-pddl",
+      "task": "find two peppershaker and put them in drawer.",
+      "steps": 50,
+      "calls": 50,
+      "validation_counts": {},
+      "tail": [
+        {
+          "step": 45,
+          "thought": "Search for a second peppershaker on unsearched locations.",
+          "action": "go to countertop 2",
+          "observation": "You arrive at countertop 2. On the countertop 2, you see a apple 1, a bread 2, a bread 1, a butterknife 2, a butterknife 1, a glassbottle 2, a papertowelroll 1, a potato 1, and a soapbottle 1.",
+          "llm_called": true,
+          "trigger": "",
+          "latency": 1.4584321709990036,
+          "raw_output": "{\"thought\":\"Search for a second peppershaker on unsearched locations.\",\"action\":\"go to countertop 2\",\"plan\":[\"go to countertop 2\"]}",
+          "requested_action": "go to countertop 2",
+          "validation": "",
+          "plan_version": 45,
+          "plan_remaining": [],
+          "events": [],
+          "prompt_tokens": 1887,
+          "completion_tokens": 35
+        },
+        {
+          "step": 46,
+          "thought": "Search for the first peppershaker on unsearched locations.",
+          "action": "go to countertop 3",
+          "observation": "You arrive at countertop 3. On the countertop 3, you see a butterknife 3, a cellphone 1, a fork 1, a houseplant 1, a knife 2, a knife 1, a lettuce 2, a peppershaker 4, a pot 2, a statue 2, and a statue 1.",
+          "llm_called": true,
+          "trigger": "",
+          "latency": 1.8524102560004394,
+          "raw_output": "{\"thought\":\"Search for the first peppershaker on unsearched locations.\",\"action\":\"go to countertop 3\",\"plan\":[\"go to countertop 3\",\"take peppershaker 4 from countertop 3\"]}",
+          "requested_action": "go to countertop 3",
+          "validation": "",
+          "plan_version": 46,
+          "plan_remaining": [
+            "take peppershaker 4 from countertop 3"
+          ],
+          "events": [],
+          "prompt_tokens": 1979,
+          "completion_tokens": 48
+        },
+        {
+          "step": 47,
+          "thought": "Search for the second peppershaker on unsearched locations.",
+          "action": "go to countertop 1",
+          "observation": "You arrive at countertop 1. On the countertop 1, you see a egg 1, and a potato 3.",
+          "llm_called": true,
+          "trigger": "",
+          "latency": 1.4996059179975418,
+          "raw_output": "{\"thought\":\"Search for the second peppershaker on unsearched locations.\",\"action\":\"go to countertop 1\",\"plan\":[\"go to countertop 1\"]}",
+          "requested_action": "go to countertop 1",
+          "validation": "",
+          "plan_version": 47,
+          "plan_remaining": [],
+          "events": [],
+          "prompt_tokens": 1991,
+          "completion_tokens": 35
+        },
+        {
+          "step": 48,
+          "thought": "Search for a second peppershaker on unsearched locations.",
+          "action": "go to countertop 2",
+          "observation": "You arrive at countertop 2. On the countertop 2, you see a apple 1, a bread 2, a bread 1, a butterknife 2, a butterknife 1, a glassbottle 2, a papertowelroll 1, a potato 1, and a soapbottle 1.",
+          "llm_called": true,
+          "trigger": "",
+          "latency": 1.4312830639973981,
+          "raw_output": "{\"thought\":\"Search for a second peppershaker on unsearched locations.\",\"action\":\"go to countertop 2\",\"plan\":[\"go to countertop 2\"]}",
+          "requested_action": "go to countertop 2",
+          "validation": "",
+          "plan_version": 48,
+          "plan_remaining": [],
+          "events": [],
+          "prompt_tokens": 1888,
+          "completion_tokens": 35
+        },
+        {
+          "step": 49,
+          "thought": "Search for the first peppershaker on unsearched locations.",
+          "action": "go to countertop 3",
+          "observation": "You arrive at countertop 3. On the countertop 3, you see a butterknife 3, a cellphone 1, a fork 1, a houseplant 1, a knife 2, a knife 1, a lettuce 2, a peppershaker 4, a pot 2, a statue 2, and a statue 1.",
+          "llm_called": true,
+          "trigger": "",
+          "latency": 1.8336665909992007,
+          "raw_output": "{\"thought\":\"Search for the first peppershaker on unsearched locations.\",\"action\":\"go to countertop 3\",\"plan\":[\"go to countertop 3\",\"take peppershaker 4 from countertop 3\"]}",
+          "requested_action": "go to countertop 3",
+          "validation": "",
+          "plan_version": 49,
+          "plan_remaining": [
+            "take peppershaker 4 from countertop 3"
+          ],
+          "events": [],
+          "prompt_tokens": 1980,
+          "completion_tokens": 48
+        },
+        {
+          "step": 50,
+          "thought": "Search for the second peppershaker on unsearched locations.",
+          "action": "go to countertop 1",
+          "observation": "You arrive at countertop 1. On the countertop 1, you see a egg 1, and a potato 3.",
+          "llm_called": true,
+          "trigger": "",
+          "latency": 1.519401822999498,
+          "raw_output": "{\"thought\":\"Search for the second peppershaker on unsearched locations.\",\"action\":\"go to countertop 1\",\"plan\":[\"go to countertop 1\"]}",
+          "requested_action": "go to countertop 1",
+          "validation": "",
+          "plan_version": 50,
+          "plan_remaining": [],
+          "events": [],
+          "prompt_tokens": 1992,
+          "completion_tokens": 35
+        }
+      ]
+    }
+  ],
+  "fixed_k3": [
+    {
+      "game_file": "/data/alfworld/json_2.1.1/valid_unseen/pick_clean_then_place_in_recep-Pan-None-CounterTop-10/trial_T20190908_032434_013084/game.tw-pddl",
+      "task": "clean some pan and put it in countertop.",
+      "steps": 50,
+      "calls": 27,
+      "validation_counts": {
+        "rejected_semantic_mismatch": 13
+      },
+      "tail": [
+        {
+          "step": 45,
+          "thought": "",
+          "action": "look",
+          "observation": "You are facing the microwave 1. Next to it, you see nothing.",
+          "llm_called": false,
+          "trigger": "",
+          "latency": 0.0,
+          "raw_output": "",
+          "requested_action": "clean pan 1 with sinkbasin 1",
+          "validation": "rejected_semantic_mismatch",
+          "plan_version": 24,
+          "plan_remaining": [],
+          "events": [],
+          "prompt_tokens": 0,
+          "completion_tokens": 0
+        },
+        {
+          "step": 46,
+          "thought": "Open the microwave since it is closed and check for a pan.",
+          "action": "open microwave 1",
+          "observation": "You open the microwave 1. The microwave 1 is open. In it, you see a apple 1.",
+          "llm_called": true,
+          "trigger": "plan_exhausted",
+          "latency": 1.2147345900011715,
+          "raw_output": "{\"thought\":\"Open the microwave since it is closed and check for a pan.\",\"action\":\"open microwave 1\",\"plan\":[\"open microwave 1\"]}",
+          "requested_action": "open microwave 1",
+          "validation": "",
+          "plan_version": 25,
+          "plan_remaining": [],
+          "events": [],
+          "prompt_tokens": 1648,
+          "completion_tokens": 31
+        },
+        {
+          "step": 47,
+          "thought": "The pan needs to be cleaned with the sinkbasin.",
+          "action": "go to stoveburner 4",
+          "observation": "You arrive at stoveburner 4. On the stoveburner 4, you see a pan 1.",
+          "llm_called": true,
+          "trigger": "plan_exhausted",
+          "latency": 1.184087035999255,
+          "raw_output": "{\"thought\":\"The pan needs to be cleaned with the sinkbasin.\",\"action\":\"go to stoveburner 4\",\"plan\":[\"go to stoveburner 4\",\"look\"]}",
+          "requested_action": "go to stoveburner 4",
+          "validation": "",
+          "plan_version": 26,
+          "plan_remaining": [
+            "look"
+          ],
+          "events": [],
+          "prompt_tokens": 1629,
+          "completion_tokens": 38
+        },
+        {
+          "step": 48,
+          "thought": "",
+          "action": "look",
+          "observation": "You are facing the stoveburner 4, and stoveburner 2. Next to it, you see nothing.",
+          "llm_called": false,
+          "trigger": "",
+          "latency": 0.0,
+          "raw_output": "",
+          "requested_action": "look",
+          "validation": "",
+          "plan_version": 26,
+          "plan_remaining": [],
+          "events": [],
+          "prompt_tokens": 0,
+          "completion_tokens": 0
+        },
+        {
+          "step": 49,
+          "thought": "The pan needs to be cleaned before being placed on the countertop.",
+          "action": "go to sinkbasin 1",
+          "observation": "You arrive at sinkbasin 1. On the sinkbasin 1, you see nothing.",
+          "llm_called": true,
+          "trigger": "plan_exhausted",
+          "latency": 2.1742982370014943,
+          "raw_output": "{\"thought\":\"The pan needs to be cleaned before being placed on the countertop.\",\"action\":\"go to sinkbasin 1\",\"plan\":[\"go to sinkbasin 1\",\"clean pan 1 with sinkbasin 1\",\"go to countertop 1\",\"move pan 1 to countertop 1\"]}",
+          "requested_action": "go to sinkbasin 1",
+          "validation": "",
+          "plan_version": 27,
+          "plan_remaining": [
+            "clean pan 1 with sinkbasin 1",
+            "go to countertop 1",
+            "move pan 1 to countertop 1"
+          ],
+          "events": [],
+          "prompt_tokens": 1790,
+          "completion_tokens": 66
+        },
+        {
+          "step": 50,
+          "thought": "",
+          "action": "look",
+          "observation": "You are facing the sinkbasin 1. Next to it, you see nothing.",
+          "llm_called": false,
+          "trigger": "",
+          "latency": 0.0,
+          "raw_output": "",
+          "requested_action": "clean pan 1 with sinkbasin 1",
+          "validation": "rejected_semantic_mismatch",
+          "plan_version": 27,
+          "plan_remaining": [
+            "go to countertop 1",
+            "move pan 1 to countertop 1"
+          ],
+          "events": [],
+          "prompt_tokens": 0,
+          "completion_tokens": 0
+        }
+      ]
+    },
+    {
+      "game_file": "/data/alfworld/json_2.1.1/valid_unseen/pick_two_obj_and_place-ToiletPaper-None-Cabinet-424/trial_T20190906_202926_527010/game.tw-pddl",
+      "task": "find two toiletpaper and put them in cabinet.",
+      "steps": 50,
+      "calls": 23,
+      "validation_counts": {
+        "rejected_semantic_mismatch": 17
+      },
+      "tail": [
+        {
+          "step": 45,
+          "thought": "",
+          "action": "look",
+          "observation": "You are facing the toilet 1. Next to it, you see nothing.",
+          "llm_called": false,
+          "trigger": "",
+          "latency": 0.0,
+          "raw_output": "",
+          "requested_action": "take toiletpaper 1 from toilet 1",
+          "validation": "rejected_semantic_mismatch",
+          "plan_version": 21,
+          "plan_remaining": [],
+          "events": [],
+          "prompt_tokens": 0,
+          "completion_tokens": 0
+        },
+        {
+          "step": 46,
+          "thought": "Search for a second toiletpaper since the first one is already in inventory.",
+          "action": "go to countertop 1",
+          "observation": "You arrive at countertop 1. On the countertop 1, you see a candle 3, a candle 1, a soapbottle 1, a spraybottle 2, and a toiletpaper 1.",
+          "llm_called": true,
+          "trigger": "plan_exhausted",
+          "latency": 2.155621470999904,
+          "raw_output": "{\"thought\":\"Search for a second toiletpaper since the first one is already in inventory.\",\"action\":\"go to countertop 1\",\"plan\":[\"go to countertop 1\",\"take toiletpaper 1 from countertop 1\",\"go to cabinet 1\",\"open cabinet 1\",\"move toiletpaper 1 to cabinet 1\"]}",
+          "requested_action": "go to countertop 1",
+          "validation": "",
+          "plan_version": 22,
+          "plan_remaining": [
+            "take toiletpaper 1 from countertop 1",
+            "go to cabinet 1",
+            "open cabinet 1",
+            "move toiletpaper 1 to cabinet 1"
+          ],
+          "events": [],
+          "prompt_tokens": 1539,
+          "completion_tokens": 72
+        },
+        {
+          "step": 47,
+          "thought": "",
+          "action": "look",
+          "observation": "You are facing the countertop 1. Next to it, you see nothing.",
+          "llm_called": false,
+          "trigger": "",
+          "latency": 0.0,
+          "raw_output": "",
+          "requested_action": "take toiletpaper 1 from countertop 1",
+          "validation": "rejected_semantic_mismatch",
+          "plan_version": 22,
+          "plan_remaining": [
+            "go to cabinet 1",
+            "open cabinet 1",
+            "move toiletpaper 1 to cabinet 1"
+          ],
+          "events": [],
+          "prompt_tokens": 0,
+          "completion_tokens": 0
+        },
+        {
+          "step": 48,
+          "thought": "",
+          "action": "go to cabinet 1",
+          "observation": "You arrive at cabinet 1. The cabinet 1 is open. In it, you see a candle 2, and a cloth 1.",
+          "llm_called": false,
+          "trigger": "",
+          "latency": 0.0,
+          "raw_output": "",
+          "requested_action": "go to cabinet 1",
+          "validation": "",
+          "plan_version": 22,
+          "plan_remaining": [
+            "open cabinet 1",
+            "move toiletpaper 1 to cabinet 1"
+          ],
+          "events": [],
+          "prompt_tokens": 0,
+          "completion_tokens": 0
+        },
+        {
+          "step": 49,
+          "thought": "Take the first toiletpaper from countertop 1.",
+          "action": "go to countertop 1",
+          "observation": "You arrive at countertop 1. On the countertop 1, you see a candle 3, a candle 1, a soapbottle 1, a spraybottle 2, and a toiletpaper 1.",
+          "llm_called": true,
+          "trigger": "fixed_interval",
+          "latency": 1.5427782820006541,
+          "raw_output": "{\"thought\":\"Take the first toiletpaper from countertop 1.\",\"action\":\"go to countertop 1\",\"plan\":[\"go to countertop 1\",\"take toiletpaper 1 from countertop 1\"]}",
+          "requested_action": "go to countertop 1",
+          "validation": "",
+          "plan_version": 23,
+          "plan_remaining": [
+            "take toiletpaper 1 from countertop 1"
+          ],
+          "events": [],
+          "prompt_tokens": 1535,
+          "completion_tokens": 47
+        },
+        {
+          "step": 50,
+          "thought": "",
+          "action": "look",
+          "observation": "You are facing the countertop 1. Next to it, you see nothing.",
+          "llm_called": false,
+          "trigger": "",
+          "latency": 0.0,
+          "raw_output": "",
+          "requested_action": "take toiletpaper 1 from countertop 1",
+          "validation": "rejected_semantic_mismatch",
+          "plan_version": 23,
+          "plan_remaining": [],
+          "events": [],
+          "prompt_tokens": 0,
+          "completion_tokens": 0
+        }
+      ]
+    },
+    {
+      "game_file": "/data/alfworld/json_2.1.1/valid_unseen/pick_two_obj_and_place-PepperShaker-None-Drawer-10/trial_T20190912_221141_608117/game.tw-pddl",
+      "task": "find two peppershaker and put them in drawer.",
+      "steps": 50,
+      "calls": 31,
+      "validation_counts": {
+        "rejected_semantic_mismatch": 15
+      },
+      "tail": [
+        {
+          "step": 45,
+          "thought": "Search for a second peppershaker since the first one is already being held.",
+          "action": "go to countertop 2",
+          "observation": "You arrive at countertop 2. On the countertop 2, you see a apple 1, a bread 2, a bread 1, a butterknife 2, a butterknife 1, a glassbottle 2, a papertowelroll 1, a potato 1, and a soapbottle 1.",
+          "llm_called": true,
+          "trigger": "plan_exhausted",
+          "latency": 1.7757330519998504,
+          "raw_output": "{\"thought\":\"Search for a second peppershaker since the first one is already being held.\",\"action\":\"go to countertop 2\",\"plan\":[\"go to countertop 2\",\"take peppershaker from countertop 2 if present\"]}",
+          "requested_action": "go to countertop 2",
+          "validation": "",
+          "plan_version": 28,
+          "plan_remaining": [
+            "take peppershaker from countertop 2 if present"
+          ],
+          "events": [],
+          "prompt_tokens": 1737,
+          "completion_tokens": 50
+        },
+        {
+          "step": 46,
+          "thought": "",
+          "action": "look",
+          "observation": "You are facing the countertop 2. Next to it, you see nothing.",
+          "llm_called": false,
+          "trigger": "",
+          "latency": 0.0,
+          "raw_output": "",
+          "requested_action": "take peppershaker from countertop 2 if present",
+          "validation": "rejected_semantic_mismatch",
+          "plan_version": 28,
+          "plan_remaining": [],
+          "events": [],
+          "prompt_tokens": 0,
+          "completion_tokens": 0
+        },
+        {
+          "step": 47,
+          "thought": "Search for a second peppershaker since one is already held.",
+          "action": "go to countertop 1",
+          "observation": "You arrive at countertop 1. On the countertop 1, you see a egg 1, and a potato 3.",
+          "llm_called": true,
+          "trigger": "plan_exhausted",
+          "latency": 1.3980449749979016,
+          "raw_output": "{\"thought\":\"Search for a second peppershaker since one is already held.\",\"action\":\"go to countertop 1\",\"plan\":[\"go to countertop 1\"]}",
+          "requested_action": "go to countertop 1",
+          "validation": "",
+          "plan_version": 29,
+          "plan_remaining": [],
+          "events": [],
+          "prompt_tokens": 1813,
+          "completion_tokens": 35
+        },
+        {
+          "step": 48,
+          "thought": "Search for a second peppershaker since the first one is already being held.",
+          "action": "go to countertop 2",
+          "observation": "You arrive at countertop 2. On the countertop 2, you see a apple 1, a bread 2, a bread 1, a butterknife 2, a butterknife 1, a glassbottle 2, a papertowelroll 1, a potato 1, and a soapbottle 1.",
+          "llm_called": true,
+          "trigger": "plan_exhausted",
+          "latency": 1.4554666170006385,
+          "raw_output": "{\"thought\":\"Search for a second peppershaker since the first one is already being held.\",\"action\":\"go to countertop 2\",\"plan\":[\"go to countertop 2\"]}",
+          "requested_action": "go to countertop 2",
+          "validation": "",
+          "plan_version": 30,
+          "plan_remaining": [],
+          "events": [],
+          "prompt_tokens": 1737,
+          "completion_tokens": 38
+        },
+        {
+          "step": 49,
+          "thought": "Search for a second peppershaker since one is already held.",
+          "action": "go to countertop 1",
+          "observation": "You arrive at countertop 1. On the countertop 1, you see a egg 1, and a potato 3.",
+          "llm_called": true,
+          "trigger": "plan_exhausted",
+          "latency": 1.7274535180004023,
+          "raw_output": "{\"thought\":\"Search for a second peppershaker since one is already held.\",\"action\":\"go to countertop 1\",\"plan\":[\"go to countertop 1\",\"take peppershaker 3 from countertop 1\"]}",
+          "requested_action": "go to countertop 1",
+          "validation": "",
+          "plan_version": 31,
+          "plan_remaining": [
+            "take peppershaker 3 from countertop 1"
+          ],
+          "events": [],
+          "prompt_tokens": 1829,
+          "completion_tokens": 47
+        },
+        {
+          "step": 50,
+          "thought": "",
+          "action": "look",
+          "observation": "You are facing the coffeemachine 1, and countertop 1. Next to it, you see nothing.",
+          "llm_called": false,
+          "trigger": "",
+          "latency": 0.0,
+          "raw_output": "",
+          "requested_action": "take peppershaker 3 from countertop 1",
+          "validation": "rejected_semantic_mismatch",
+          "plan_version": 31,
+          "plan_remaining": [],
+          "events": [],
+          "prompt_tokens": 0,
+          "completion_tokens": 0
+        }
+      ]
+    }
+  ],
+  "event": [
+    {
+      "game_file": "/data/alfworld/json_2.1.1/valid_unseen/pick_two_obj_and_place-PepperShaker-None-Drawer-10/trial_T20190912_221016_460197/game.tw-pddl",
+      "task": "put two peppershaker in drawer.",
+      "steps": 50,
+      "calls": 49,
+      "validation_counts": {},
+      "tail": [
+        {
+          "step": 45,
+          "thought": "Take the first peppershaker and place it in the drawer.",
+          "action": "go to countertop 2",
+          "observation": "You arrive at countertop 2. On the countertop 2, you see a bread 1, a butterknife 1, a cellphone 1, a cup 3, a knife 1, a pan 1, a papertowelroll 1, a saltshaker 1, and a spatula 1.",
+          "llm_called": true,
+          "trigger": "T4_no_progress",
+          "latency": 2.492717659995833,
+          "raw_output": "{\"thought\":\"Take the first peppershaker and place it in the drawer.\",\"action\":\"go to countertop 2\",\"plan\":[\"go to countertop 2\",\"take peppershaker 2 from countertop 2\",\"go to drawer 1\",\"open drawer 1\",\"move peppershaker 2 to drawer 1\"]}",
+          "requested_action": "go to countertop 2",
+          "validation": "",
+          "plan_version": 44,
+          "plan_remaining": [
+            "take peppershaker 2 from countertop 2",
+            "go to drawer 1",
+            "open drawer 1",
+            "move peppershaker 2 to drawer 1"
+          ],
+          "events": [
+            "T4_no_progress",
+            "T5_not_admissible"
+          ],
+          "prompt_tokens": 2116,
+          "completion_tokens": 69
+        },
+        {
+          "step": 46,
+          "thought": "Take the first peppershaker and place it in the drawer.",
+          "action": "go to countertop 3",
+          "observation": "You arrive at countertop 3. On the countertop 3, you see a butterknife 2, a creditcard 3, a dishsponge 3, a houseplant 1, a knife 2, a lettuce 1, a peppershaker 2, a spatula 3, a vase 3, a vase 2, and a vase 1.",
+          "llm_called": true,
+          "trigger": "T4_no_progress",
+          "latency": 2.506078874001105,
+          "raw_output": "{\"thought\":\"Take the first peppershaker and place it in the drawer.\",\"action\":\"go to countertop 3\",\"plan\":[\"go to countertop 3\",\"take peppershaker 2 from countertop 3\",\"go to drawer 1\",\"open drawer 1\",\"move peppershaker 2 to drawer 1\"]}",
+          "requested_action": "go to countertop 3",
+          "validation": "",
+          "plan_version": 45,
+          "plan_remaining": [
+            "take peppershaker 2 from countertop 3",
+            "go to drawer 1",
+            "open drawer 1",
+            "move peppershaker 2 to drawer 1"
+          ],
+          "events": [
+            "T4_no_progress",
+            "T5_not_admissible"
+          ],
+          "prompt_tokens": 2105,
+          "completion_tokens": 69
+        },
+        {
+          "step": 47,
+          "thought": "Take the first peppershaker and place it in the drawer.",
+          "action": "go to countertop 2",
+          "observation": "You arrive at countertop 2. On the countertop 2, you see a bread 1, a butterknife 1, a cellphone 1, a cup 3, a knife 1, a pan 1, a papertowelroll 1, a saltshaker 1, and a spatula 1.",
+          "llm_called": true,
+          "trigger": "T4_no_progress",
+          "latency": 2.46931524300453,
+          "raw_output": "{\"thought\":\"Take the first peppershaker and place it in the drawer.\",\"action\":\"go to countertop 2\",\"plan\":[\"go to countertop 2\",\"take peppershaker 2 from countertop 2\",\"go to drawer 1\",\"open drawer 1\",\"move peppershaker 2 to drawer 1\"]}",
+          "requested_action": "go to countertop 2",
+          "validation": "",
+          "plan_version": 46,
+          "plan_remaining": [
+            "take peppershaker 2 from countertop 2",
+            "go to drawer 1",
+            "open drawer 1",
+            "move peppershaker 2 to drawer 1"
+          ],
+          "events": [
+            "T4_no_progress",
+            "T5_not_admissible"
+          ],
+          "prompt_tokens": 2116,
+          "completion_tokens": 69
+        },
+        {
+          "step": 48,
+          "thought": "Take the first peppershaker and place it in the drawer.",
+          "action": "go to countertop 3",
+          "observation": "You arrive at countertop 3. On the countertop 3, you see a butterknife 2, a creditcard 3, a dishsponge 3, a houseplant 1, a knife 2, a lettuce 1, a peppershaker 2, a spatula 3, a vase 3, a vase 2, and a vase 1.",
+          "llm_called": true,
+          "trigger": "T4_no_progress",
+          "latency": 2.4567952020006487,
+          "raw_output": "{\"thought\":\"Take the first peppershaker and place it in the drawer.\",\"action\":\"go to countertop 3\",\"plan\":[\"go to countertop 3\",\"take peppershaker 2 from countertop 3\",\"go to drawer 1\",\"open drawer 1\",\"move peppershaker 2 to drawer 1\"]}",
+          "requested_action": "go to countertop 3",
+          "validation": "",
+          "plan_version": 47,
+          "plan_remaining": [
+            "take peppershaker 2 from countertop 3",
+            "go to drawer 1",
+            "open drawer 1",
+            "move peppershaker 2 to drawer 1"
+          ],
+          "events": [
+            "T4_no_progress",
+            "T5_not_admissible"
+          ],
+          "prompt_tokens": 2105,
+          "completion_tokens": 69
+        },
+        {
+          "step": 49,
+          "thought": "Take the first peppershaker and place it in the drawer.",
+          "action": "go to countertop 2",
+          "observation": "You arrive at countertop 2. On the countertop 2, you see a bread 1, a butterknife 1, a cellphone 1, a cup 3, a knife 1, a pan 1, a papertowelroll 1, a saltshaker 1, and a spatula 1.",
+          "llm_called": true,
+          "trigger": "T4_no_progress",
+          "latency": 2.4828852290011127,
+          "raw_output": "{\"thought\":\"Take the first peppershaker and place it in the drawer.\",\"action\":\"go to countertop 2\",\"plan\":[\"go to countertop 2\",\"take peppershaker 2 from countertop 2\",\"go to drawer 1\",\"open drawer 1\",\"move peppershaker 2 to drawer 1\"]}",
+          "requested_action": "go to countertop 2",
+          "validation": "",
+          "plan_version": 48,
+          "plan_remaining": [
+            "take peppershaker 2 from countertop 2",
+            "go to drawer 1",
+            "open drawer 1",
+            "move peppershaker 2 to drawer 1"
+          ],
+          "events": [
+            "T4_no_progress",
+            "T5_not_admissible"
+          ],
+          "prompt_tokens": 2116,
+          "completion_tokens": 69
+        },
+        {
+          "step": 50,
+          "thought": "Take the first peppershaker and place it in the drawer.",
+          "action": "go to countertop 3",
+          "observation": "You arrive at countertop 3. On the countertop 3, you see a butterknife 2, a creditcard 3, a dishsponge 3, a houseplant 1, a knife 2, a lettuce 1, a peppershaker 2, a spatula 3, a vase 3, a vase 2, and a vase 1.",
+          "llm_called": true,
+          "trigger": "T4_no_progress",
+          "latency": 2.4727692819942604,
+          "raw_output": "{\"thought\":\"Take the first peppershaker and place it in the drawer.\",\"action\":\"go to countertop 3\",\"plan\":[\"go to countertop 3\",\"take peppershaker 2 from countertop 3\",\"go to drawer 1\",\"open drawer 1\",\"move peppershaker 2 to drawer 1\"]}",
+          "requested_action": "go to countertop 3",
+          "validation": "",
+          "plan_version": 49,
+          "plan_remaining": [
+            "take peppershaker 2 from countertop 3",
+            "go to drawer 1",
+            "open drawer 1",
+            "move peppershaker 2 to drawer 1"
+          ],
+          "events": [
+            "T4_no_progress",
+            "T5_not_admissible"
+          ],
+          "prompt_tokens": 2105,
+          "completion_tokens": 69
+        }
+      ]
+    },
+    {
+      "game_file": "/data/alfworld/json_2.1.1/valid_unseen/pick_two_obj_and_place-PepperShaker-None-Drawer-10/trial_T20190912_221141_608117/game.tw-pddl",
+      "task": "find two peppershaker and put them in drawer.",
+      "steps": 50,
+      "calls": 49,
+      "validation_counts": {},
+      "tail": [
+        {
+          "step": 45,
+          "thought": "Search for the second peppershaker on unsearched locations.",
+          "action": "go to countertop 3",
+          "observation": "You arrive at countertop 3. On the countertop 3, you see a butterknife 3, a cellphone 1, a fork 1, a houseplant 1, a knife 2, a knife 1, a lettuce 2, a peppershaker 4, a pot 2, a statue 2, and a statue 1.",
+          "llm_called": true,
+          "trigger": "T4_no_progress",
+          "latency": 2.20761905299878,
+          "raw_output": "{\"thought\":\"Search for the second peppershaker on unsearched locations.\",\"action\":\"go to countertop 3\",\"plan\":[\"go to countertop 3\",\"take peppershaker 4 from countertop 3\",\"go to drawer 1\",\"move peppershaker 4 to drawer 1\"]}",
+          "requested_action": "go to countertop 3",
+          "validation": "",
+          "plan_version": 44,
+          "plan_remaining": [
+            "take peppershaker 4 from countertop 3",
+            "go to drawer 1",
+            "move peppershaker 4 to drawer 1"
+          ],
+          "events": [
+            "T4_no_progress",
+            "plan_exhausted"
+          ],
+          "prompt_tokens": 1971,
+          "completion_tokens": 64
+        },
+        {
+          "step": 46,
+          "thought": "The target object is a peppershaker, and it is already being held. Search for another peppershaker to place in the drawer.",
+          "action": "go to countertop 1",
+          "observation": "You arrive at countertop 1. On the countertop 1, you see a egg 1, and a potato 3.",
+          "llm_called": true,
+          "trigger": "T4_no_progress",
+          "latency": 1.8968356249970384,
+          "raw_output": "{\"thought\":\"The target object is a peppershaker, and it is already being held. Search for another peppershaker to place in the drawer.\",\"action\":\"go to countertop 1\",\"plan\":[\"go to countertop 1\"]}",
+          "requested_action": "go to countertop 1",
+          "validation": "",
+          "plan_version": 45,
+          "plan_remaining": [],
+          "events": [
+            "T4_no_progress",
+            "T5_not_admissible"
+          ],
+          "prompt_tokens": 2025,
+          "completion_tokens": 50
+        },
+        {
+          "step": 47,
+          "thought": "Search for the first peppershaker on unsearched locations.",
+          "action": "go to countertop 2",
+          "observation": "You arrive at countertop 2. On the countertop 2, you see a apple 1, a bread 2, a bread 1, a butterknife 2, a butterknife 1, a glassbottle 2, a papertowelroll 1, a potato 1, and a soapbottle 1.",
+          "llm_called": true,
+          "trigger": "T4_no_progress",
+          "latency": 2.3479699090021313,
+          "raw_output": "{\"thought\":\"Search for the first peppershaker on unsearched locations.\",\"action\":\"go to countertop 2\",\"plan\":[\"go to countertop 2\",\"take peppershaker 4 from countertop 2\",\"go to drawer 1\",\"open drawer 1\",\"move peppershaker 4 to drawer 1\"]}",
+          "requested_action": "go to countertop 2",
+          "validation": "",
+          "plan_version": 46,
+          "plan_remaining": [
+            "take peppershaker 4 from countertop 2",
+            "go to drawer 1",
+            "open drawer 1",
+            "move peppershaker 4 to drawer 1"
+          ],
+          "events": [
+            "T4_no_progress",
+            "plan_exhausted"
+          ],
+          "prompt_tokens": 1927,
+          "completion_tokens": 70
+        },
+        {
+          "step": 48,
+          "thought": "Search for the second peppershaker on unsearched locations.",
+          "action": "go to countertop 3",
+          "observation": "You arrive at countertop 3. On the countertop 3, you see a butterknife 3, a cellphone 1, a fork 1, a houseplant 1, a knife 2, a knife 1, a lettuce 2, a peppershaker 4, a pot 2, a statue 2, and a statue 1.",
+          "llm_called": true,
+          "trigger": "T4_no_progress",
+          "latency": 1.8268436639991705,
+          "raw_output": "{\"thought\":\"Search for the second peppershaker on unsearched locations.\",\"action\":\"go to countertop 3\",\"plan\":[\"go to countertop 3\",\"take peppershaker 4 from countertop 3\"]}",
+          "requested_action": "go to countertop 3",
+          "validation": "",
+          "plan_version": 47,
+          "plan_remaining": [
+            "take peppershaker 4 from countertop 3"
+          ],
+          "events": [
+            "T4_no_progress",
+            "T5_not_admissible"
+          ],
+          "prompt_tokens": 1971,
+          "completion_tokens": 48
+        },
+        {
+          "step": 49,
+          "thought": "Search for the second peppershaker on unsearched locations.",
+          "action": "go to countertop 1",
+          "observation": "You arrive at countertop 1. On the countertop 1, you see a egg 1, and a potato 3.",
+          "llm_called": true,
+          "trigger": "T4_no_progress",
+          "latency": 1.5293421850001323,
+          "raw_output": "{\"thought\":\"Search for the second peppershaker on unsearched locations.\",\"action\":\"go to countertop 1\",\"plan\":[\"go to countertop 1\"]}",
+          "requested_action": "go to countertop 1",
+          "validation": "",
+          "plan_version": 48,
+          "plan_remaining": [],
+          "events": [
+            "T4_no_progress",
+            "T5_not_admissible"
+          ],
+          "prompt_tokens": 2025,
+          "completion_tokens": 35
+        },
+        {
+          "step": 50,
+          "thought": "Search for the second peppershaker on unsearched locations.",
+          "action": "go to countertop 2",
+          "observation": "You arrive at countertop 2. On the countertop 2, you see a apple 1, a bread 2, a bread 1, a butterknife 2, a butterknife 1, a glassbottle 2, a papertowelroll 1, a potato 1, and a soapbottle 1.",
+          "llm_called": true,
+          "trigger": "T4_no_progress",
+          "latency": 1.4706442810056615,
+          "raw_output": "{\"thought\":\"Search for the second peppershaker on unsearched locations.\",\"action\":\"go to countertop 2\",\"plan\":[\"go to countertop 2\"]}",
+          "requested_action": "go to countertop 2",
+          "validation": "",
+          "plan_version": 49,
+          "plan_remaining": [],
+          "events": [
+            "T4_no_progress",
+            "plan_exhausted"
+          ],
+          "prompt_tokens": 1927,
+          "completion_tokens": 35
+        }
+      ]
+    }
+  ]
+}

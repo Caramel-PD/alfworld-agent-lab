@@ -1,0 +1,4 @@
+﻿condition,episodes,successes,success_rate,llm_calls_avg,steps_avg,latency_avg_per_episode,rejected_action_rate,prompt_tokens_total,completion_tokens_total
+limit_3,12,12,1.0,10.0,13.333333333333334,13.07822999466589,0.0,181319,4590
+limit_6,12,12,1.0,10.0,13.333333333333334,13.06486348650166,0.0,181319,4590
+limit_9,12,12,1.0,10.0,13.333333333333334,13.018292520333489,0.0,181319,4590

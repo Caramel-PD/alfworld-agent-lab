@@ -1,0 +1,94 @@
+{
+  "reviewed_at": "2026-11-18T04:34:52.495350+00:00",
+  "scope": "Manually checked explanatory cases, not random or representative samples. Baseline cases were initially selected before the formal event condition; event failure cases and same-task event comparisons were added after their real traces completed. All quantitative conclusions use complete audited suites.",
+  "cases": [
+    {
+      "suite": "seen",
+      "category": "event_failure",
+      "title": "增强事件反例 搜索中的计划用尽并不等于漏触发",
+      "episodes": {
+        "event": {
+          "game_file": "/data/alfworld/json_2.1.1/valid_seen/pick_clean_then_place_in_recep-Ladle-None-DiningTable-16/trial_T20190909_183724_205399/game.tw-pddl",
+          "episode_sha256": "535fa00c6db04eb5e8b041c8e9f0e3aaeb02bbb921b668268f347996f101882f"
+        }
+      },
+      "paragraphs": [
+        "增强事件在“put a clean ladle in diningtable”任务中用尽50步和50次请求，完整反馈中始终没有出现带编号的目标勺子，也没有成功拿取。该局主原因是初始规划1次、计划用尽48次、T5动作不可执行1次；没有T4触发。",
+        "第44步模型去了水槽，并在后续计划中写出尚未拿到的ladle 1的清洁动作。第45步T5在执行该动作前刷新，实际改为去另一个柜子，说明纠错事件确实生效。之后继续探索新地点，仍因预算耗尽失败。这与“长时间沿用旧计划、没有再调用模型”不同。",
+        "共享提示要求计划停在未知发现边界，因此大量搜索只产生一步计划，随后必然补充规划；新地点又会被当前进展定义记为进展。此例已经每步调用，继续增加刷新事件无法再提高频率。更值得研究的是搜索优先级、预算分配或探索宏动作；若扩展这些组件，必须对基线同样使用，并在新的评测任务上检验。"
+      ]
+    },
+    {
+      "suite": "seen",
+      "category": "event_failure",
+      "title": "增强事件反例 识别循环后仍未生成有效纠正",
+      "episodes": {
+        "event": {
+          "game_file": "/data/alfworld/json_2.1.1/valid_seen/pick_two_obj_and_place-Glassbottle-None-Shelf-1/trial_T20190907_122204_941737/game.tw-pddl",
+          "episode_sha256": "decdaf1a562637f12e5e86eeeae62784d6d9e51ab61b091e25c79f2a637646f3"
+        }
+      },
+      "paragraphs": [
+        "双玻璃瓶放置任务中，增强事件第13步拿到第一只玻璃瓶，第14步已到目标类型的货架，随后却又寻找第二只。全局没有一次move放置；末尾在台面之间往返，50步、49次请求失败。T4无进展作为主原因触发28次，因此不能解释为调度器没有发现循环。T5也满足过14次，其中只有6次成为主原因，其余与更高优先级事件重叠。",
+        "模型多次在简短理由中写出“第一只已经拿着，所以继续找第二只”，与提示中的先放置再取第二件相冲突。当前T6没有把这一子目标优先级写成强制契约，持物后去非目标位置仍可能被允许。这里既有模型未利用前提约束的问题，也显示了契约覆盖范围的缺口。",
+        "后续可检验将“先处理并交付手中目标，再找下一件”等公开可判定前提加入共享约束，或在重复重规划无效时改变恢复策略。此类改变会影响执行器和模型候选，必须给所有对照同样组件，并在新的开发/评测任务上重新检验，不能据本例声称已经修复或把它归为单纯增加刷新频率的收益。"
+      ]
+    },
+    {
+      "suite": "seen",
+      "category": "baseline_failure",
+      "title": "对照反例一 失败反馈后继续执行旧计划",
+      "episodes": {
+        "react": {
+          "game_file": "/data/alfworld/json_2.1.1/valid_seen/pick_cool_then_place_in_recep-Apple-None-Microwave-5/trial_T20190908_150807_823817/game.tw-pddl",
+          "episode_sha256": "2a66733065750c4364501990d4385d9c7a47063e2593262b56a41ec02d52c0c5"
+        },
+        "fixed_k3": {
+          "game_file": "/data/alfworld/json_2.1.1/valid_seen/pick_cool_then_place_in_recep-Apple-None-Microwave-5/trial_T20190908_150807_823817/game.tw-pddl",
+          "episode_sha256": "8b49062f7d1d99a097160703c1ab58db6dcbb91dee45e2279d92e3f187c6deae"
+        },
+        "fixed_k5": {
+          "game_file": "/data/alfworld/json_2.1.1/valid_seen/pick_cool_then_place_in_recep-Apple-None-Microwave-5/trial_T20190908_150807_823817/game.tw-pddl",
+          "episode_sha256": "52947f8ff88a1cfd11223a62db99af60e4af991d5b73cb868124b64c91447fc6"
+        },
+        "event": {
+          "game_file": "/data/alfworld/json_2.1.1/valid_seen/pick_cool_then_place_in_recep-Apple-None-Microwave-5/trial_T20190908_150807_823817/game.tw-pddl",
+          "episode_sha256": "21d672fe39c9e9245489174f987153b1bc5f8dfb7881a5abe7c2bdc98a2299b7"
+        }
+      },
+      "paragraphs": [
+        "任务“put a cool apple in microwave”中，固定k=3在第3步去了冰箱，下一步却尝试冷却尚未拿到的苹果。第4步请求被守卫拒绝并执行look，第5步仍沿旧计划去微波炉，第6步才到刷新点。固定k=5同样在第4步出现拒绝，第5至7步继续旧计划，第8步才刷新。两者最终均耗尽50步，分别调用18次和12次。",
+        "同一任务的逐步策略在第4步回到苹果已知位置，第5步拿取，第7步冷却，最终14步、14次调用成功。增强事件第3步也先去冰箱，但第4步因T5刷新并回到苹果位置，随后拿取、冷却；第9步到达关闭的微波炉后又绕行柜子，直到第12步开门、第13步放置，最终13步、6次调用成功。它纠正了缺失持物前提，也仍存在绕路，不能把少调用直接等同于全程规划正确。"
+      ]
+    },
+    {
+      "suite": "seen",
+      "category": "baseline_counterexample",
+      "title": "对照反例二 每步重新推理也可能持续做错",
+      "episodes": {
+        "react": {
+          "game_file": "/data/alfworld/json_2.1.1/valid_seen/pick_heat_then_place_in_recep-Egg-None-Fridge-14/trial_T20190909_091314_636733/game.tw-pddl",
+          "episode_sha256": "fc82c4126ba5da3322d78baaa8f7e1aafe33da8c74a6261488a03afc9944f0fd"
+        },
+        "fixed_k3": {
+          "game_file": "/data/alfworld/json_2.1.1/valid_seen/pick_heat_then_place_in_recep-Egg-None-Fridge-14/trial_T20190909_091314_636733/game.tw-pddl",
+          "episode_sha256": "d3067e51f4180e21555450d75f2eefeb2e6fde5a411bf9f36a61739ce01c2f09"
+        },
+        "fixed_k5": {
+          "game_file": "/data/alfworld/json_2.1.1/valid_seen/pick_heat_then_place_in_recep-Egg-None-Fridge-14/trial_T20190909_091314_636733/game.tw-pddl",
+          "episode_sha256": "7cf0a23cf17b8e0d5550e836cfecd10492d42cce06b2d98d79e3ce1ab43bac14"
+        },
+        "event": {
+          "game_file": "/data/alfworld/json_2.1.1/valid_seen/pick_heat_then_place_in_recep-Egg-None-Fridge-14/trial_T20190909_091314_636733/game.tw-pddl",
+          "episode_sha256": "c92d2ee858b6520faabc7b1593d36728e5c778d0eb37bf96d52d11699ee6449f"
+        }
+      },
+      "paragraphs": [
+        "任务“put a hot egg in fridge”中，逐步策略第23步已收到成功加热反馈，第24步到达关闭的冰箱，但随后反复返回微波炉或再次加热，第46至50步连续执行heat，最终50步、50次请求失败。这不是没有调用模型；增加刷新次数本身不能保证产生有效的新行动。",
+        "固定k=5在同一任务中也有拒绝回退和重复加热，但经冰箱发现另一枚蛋后，在16步、4次调用内完成；固定k=3为35步、21次调用成功。不同调度造成的探索路径也不同，不能把该局差异全部解释成纯粹的频率节省。这些按失败模式选取的反例用于解释边界，整体比较仍以全部任务为准。",
+        "补读增强事件同任务后，可见其前23步与逐步策略都找到了并加热egg 1，第24步也到关闭的冰箱。第25步T5刷新后仍先返回微波炉并重复加热，但新的缓存计划继续执行到第28步打开冰箱、第29步放置，最终29步、21次调用成功；朴素事件为26步、24次调用。这个成对例子显示短计划有时能跨过逐步重想中的局部循环，但增强也不是最短路径，更不能把这一挑选案例当成普遍优势。"
+      ]
+    }
+  ],
+  "initial_baseline_reviewed_at": "2026-11-18T00:56:58.550723+00:00"
+}

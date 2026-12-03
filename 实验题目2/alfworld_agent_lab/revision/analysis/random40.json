@@ -1,0 +1,205 @@
+{
+  "summary": {
+    "n": 30,
+    "wins": 28,
+    "ci": [
+      0.7867654163738308,
+      0.9815229762087295
+    ],
+    "mean": {
+      "success": 0.9333333333333333,
+      "calls": 10.2,
+      "steps": 20.266666666666666,
+      "inference": 26.72535001396803,
+      "wall": 27.9082865501657,
+      "tokens_in": 13441.933333333332,
+      "tokens_out": 819.4,
+      "search_calls": 5.733333333333333,
+      "search_steps": 13.166666666666666,
+      "delivery_calls": 4.466666666666667,
+      "local_open": 3.2,
+      "route_actions": 5.533333333333333,
+      "retries": 0.0
+    },
+    "eligible": 503,
+    "eligible_rate": 0.3996023856858847,
+    "triggers": {
+      "initial": 30,
+      "learned_risk": 201,
+      "empty": 50,
+      "inadmissible": 24,
+      "previous_rejection": 1
+    },
+    "events": {
+      "initial": 30,
+      "empty": 81,
+      "discovery": 37,
+      "stale_route": 33,
+      "inadmissible": 24,
+      "contract": 3,
+      "previous_rejection": 1
+    },
+    "task": {
+      "pick_and_place_simple": [
+        5,
+        5
+      ],
+      "pick_two_obj_and_place": [
+        5,
+        5
+      ],
+      "look_at_obj_in_light": [
+        5,
+        5
+      ],
+      "pick_clean_then_place_in_recep": [
+        4,
+        5
+      ],
+      "pick_heat_then_place_in_recep": [
+        5,
+        5
+      ],
+      "pick_cool_then_place_in_recep": [
+        4,
+        5
+      ]
+    }
+  },
+  "paired": {
+    "learn_balanced_minus_random": {
+      "success": {
+        "delta": 0.03333333333333333,
+        "ci": [
+          0.0,
+          0.1
+        ],
+        "room_ci": [
+          0.0,
+          0.1
+        ]
+      },
+      "calls": {
+        "delta": 1.3666666666666667,
+        "ci": [
+          -0.16666666666666666,
+          3.1333333333333333
+        ],
+        "room_ci": [
+          -0.3333333333333333,
+          3.346370967741932
+        ]
+      },
+      "steps": {
+        "delta": 0.5,
+        "ci": [
+          -0.7333333333333333,
+          1.7666666666666666
+        ]
+      },
+      "inference": {
+        "delta": 16.06925890270116,
+        "ci": [
+          10.956759625124299,
+          21.93591482670672
+        ]
+      },
+      "tokens_in": {
+        "delta": 2169.5333333333333,
+        "ci": [
+          -319.79333333333324,
+          5002.570833333333
+        ]
+      },
+      "tokens_out": {
+        "delta": 18.5,
+        "ci": [
+          -76.63416666666667,
+          125.93499999999997
+        ]
+      },
+      "search_calls": {
+        "delta": -1.7666666666666666,
+        "ci": [
+          -2.933333333333333,
+          -0.8
+        ]
+      },
+      "room_clusters": 26,
+      "both_won": 28,
+      "discordant": [
+        1,
+        0
+      ],
+      "calls_on_both_won": 1.8928571428571428
+    },
+    "rule_minus_random": {
+      "success": {
+        "delta": -0.1,
+        "ci": [
+          -0.2,
+          0.0
+        ],
+        "room_ci": [
+          -0.21428571428571427,
+          0.0
+        ]
+      },
+      "calls": {
+        "delta": -3.533333333333333,
+        "ci": [
+          -6.4,
+          0.03333333333333333
+        ],
+        "room_ci": [
+          -6.46875,
+          0.2859788359788321
+        ]
+      },
+      "steps": {
+        "delta": -0.6333333333333333,
+        "ci": [
+          -5.567499999999999,
+          4.233333333333333
+        ]
+      },
+      "inference": {
+        "delta": -3.9636406124035903,
+        "ci": [
+          -10.88150055220108,
+          3.7193666560859104
+        ]
+      },
+      "tokens_in": {
+        "delta": -5066.533333333334,
+        "ci": [
+          -8936.070000000002,
+          -707.7091666666694
+        ]
+      },
+      "tokens_out": {
+        "delta": -354.9,
+        "ci": [
+          -549.6066666666667,
+          -144.83083333333337
+        ]
+      },
+      "search_calls": {
+        "delta": -3.8333333333333335,
+        "ci": [
+          -5.433333333333334,
+          -2.3666666666666667
+        ]
+      },
+      "room_clusters": 26,
+      "both_won": 25,
+      "discordant": [
+        0,
+        3
+      ],
+      "calls_on_both_won": -5.12
+    }
+  },
+  "trace_sha256": "1e62f153c941dacbf7528569c48101f0486f32c43f730555294b6c66534041cc",
+  "protocol_sha256": "97bfcf69617cb996289451147d8426a3fcfff477bd20a7168df0dfa2fbcddd58"
+}

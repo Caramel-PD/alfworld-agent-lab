@@ -1,0 +1,22 @@
+{
+  "purpose": "Posttraining, prior to inspecting formal outcomes: isolate learned risk ranking from a fixed 40% random trigger on the same repair executor. Training calibration produced zero risk cutoffs for all three gates.",
+  "classification": "supplementary, separate from frozen primary experiment",
+  "sample": "revision/manifests/ablation.json, all 30 prespecified matched seen tasks",
+  "runtime": "unchanged frozen revision.run, policy learn_balanced, constant predictor file read-only inside separate container; uses identical public-state draw as learned policy",
+  "comparators": [
+    "learn_balanced",
+    "rule"
+  ],
+  "measurement": "success,calls,steps,latency,eligible call fraction; paired bootstrap 10000 with seed 42",
+  "gates": {
+    "balanced": {
+      "target": 0.4,
+      "threshold": 0,
+      "tie_fraction": 0.4
+    }
+  },
+  "tree": {
+    "risk": 0
+  },
+  "scope": "Extra rollouts run only after previously registered conditions end."
+}

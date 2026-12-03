@@ -1,0 +1,12 @@
+{
+  "reply": "Sure! How can",
+  "seconds": 0.5965421560031245,
+  "stats": {
+    "call_count": 1,
+    "total_latency": 0.5965429920033785,
+    "avg_latency": 0.5965429920033785,
+    "failed_attempts": 0,
+    "prompt_tokens": 32,
+    "completion_tokens": 4
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "out_dir": "results/final_seen",
+  "manifest": "configs/manifests/seen_test.json",
+  "model": "qwen2.5:7b-instruct",
+  "conditions": [
+    {
+      "name": "react",
+      "strategy": "react"
+    },
+    {
+      "name": "fixed_k3",
+      "strategy": "fixed",
+      "args": {
+        "k": 3
+      }
+    },
+    {
+      "name": "fixed_k5",
+      "strategy": "fixed",
+      "args": {
+        "k": 5
+      }
+    },
+    {
+      "name": "naive_event",
+      "strategy": "naive_event"
+    },
+    {
+      "name": "event",
+      "strategy": "event"
+    }
+  ]
+}

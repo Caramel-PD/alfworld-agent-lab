@@ -1,0 +1,247 @@
+{
+  "metrics": {
+    "react": {
+      "episodes": 30,
+      "successes": 26,
+      "success_rate": 0.8666666666666667,
+      "success_rate_ci95": [
+        0.7031867331796424,
+        0.9469034451594514
+      ],
+      "technical_errors": 0,
+      "llm_calls_total": 561,
+      "llm_calls_avg": 18.7,
+      "steps_avg": 18.7,
+      "latency_total": 957.2737373850068,
+      "latency_avg_per_episode": 31.909124579500226,
+      "prompt_tokens_total": 915777,
+      "completion_tokens_total": 26144,
+      "trigger_counts": {},
+      "event_counts": {},
+      "validation_counts": {},
+      "rejected_action_rate": 0.0,
+      "by_task_type": {
+        "look_at_obj_in_light": {
+          "n": 5,
+          "successes": 5,
+          "success_rate": 1.0
+        },
+        "pick_and_place_simple": {
+          "n": 5,
+          "successes": 5,
+          "success_rate": 1.0
+        },
+        "pick_clean_then_place_in_recep": {
+          "n": 5,
+          "successes": 5,
+          "success_rate": 1.0
+        },
+        "pick_cool_then_place_in_recep": {
+          "n": 5,
+          "successes": 5,
+          "success_rate": 1.0
+        },
+        "pick_heat_then_place_in_recep": {
+          "n": 5,
+          "successes": 5,
+          "success_rate": 1.0
+        },
+        "pick_two_obj_and_place": {
+          "n": 5,
+          "successes": 1,
+          "success_rate": 0.2
+        }
+      }
+    },
+    "fixed_k3": {
+      "episodes": 30,
+      "successes": 27,
+      "success_rate": 0.9,
+      "success_rate_ci95": [
+        0.7437891742081646,
+        0.9654001112526649
+      ],
+      "technical_errors": 0,
+      "llm_calls_total": 343,
+      "llm_calls_avg": 11.433333333333334,
+      "steps_avg": 18.1,
+      "latency_total": 492.46773052297067,
+      "latency_avg_per_episode": 16.415591017432355,
+      "prompt_tokens_total": 533339,
+      "completion_tokens_total": 14489,
+      "trigger_counts": {
+        "initial_plan": 30,
+        "plan_exhausted": 245,
+        "fixed_interval": 68
+      },
+      "event_counts": {},
+      "validation_counts": {
+        "rejected_semantic_mismatch": 85,
+        "rejected_goal_contract": 1
+      },
+      "rejected_action_rate": 0.15837937384898712,
+      "by_task_type": {
+        "look_at_obj_in_light": {
+          "n": 5,
+          "successes": 5,
+          "success_rate": 1.0
+        },
+        "pick_and_place_simple": {
+          "n": 5,
+          "successes": 5,
+          "success_rate": 1.0
+        },
+        "pick_clean_then_place_in_recep": {
+          "n": 5,
+          "successes": 4,
+          "success_rate": 0.8
+        },
+        "pick_cool_then_place_in_recep": {
+          "n": 5,
+          "successes": 5,
+          "success_rate": 1.0
+        },
+        "pick_heat_then_place_in_recep": {
+          "n": 5,
+          "successes": 5,
+          "success_rate": 1.0
+        },
+        "pick_two_obj_and_place": {
+          "n": 5,
+          "successes": 3,
+          "success_rate": 0.6
+        }
+      }
+    },
+    "event": {
+      "episodes": 30,
+      "successes": 28,
+      "success_rate": 0.9333333333333333,
+      "success_rate_ci95": [
+        0.7867654163738362,
+        0.981522976208729
+      ],
+      "technical_errors": 0,
+      "llm_calls_total": 393,
+      "llm_calls_avg": 13.1,
+      "steps_avg": 16.233333333333334,
+      "latency_total": 601.1147478150015,
+      "latency_avg_per_episode": 20.03715826050005,
+      "prompt_tokens_total": 641124,
+      "completion_tokens_total": 17275,
+      "trigger_counts": {
+        "initial_plan": 30,
+        "plan_exhausted": 196,
+        "T2_target_discovered": 28,
+        "T5_not_admissible": 65,
+        "T6_plan_contract": 1,
+        "T4_no_progress": 73
+      },
+      "event_counts": {
+        "initial_plan": 30,
+        "plan_exhausted": 250,
+        "T2_target_discovered": 31,
+        "T5_not_admissible": 112,
+        "T6_plan_contract": 1,
+        "T4_no_progress": 73
+      },
+      "validation_counts": {},
+      "rejected_action_rate": 0.0,
+      "by_task_type": {
+        "look_at_obj_in_light": {
+          "n": 5,
+          "successes": 5,
+          "success_rate": 1.0
+        },
+        "pick_and_place_simple": {
+          "n": 5,
+          "successes": 5,
+          "success_rate": 1.0
+        },
+        "pick_clean_then_place_in_recep": {
+          "n": 5,
+          "successes": 5,
+          "success_rate": 1.0
+        },
+        "pick_cool_then_place_in_recep": {
+          "n": 5,
+          "successes": 5,
+          "success_rate": 1.0
+        },
+        "pick_heat_then_place_in_recep": {
+          "n": 5,
+          "successes": 5,
+          "success_rate": 1.0
+        },
+        "pick_two_obj_and_place": {
+          "n": 5,
+          "successes": 3,
+          "success_rate": 0.6
+        }
+      }
+    }
+  },
+  "paired_vs_react": {
+    "fixed_k3": {
+      "success_delta": 0.033333333333333326,
+      "success_delta_ci95": [
+        -0.06666666666666667,
+        0.13333333333333333
+      ],
+      "call_saving_fraction": 0.3885918003565062,
+      "call_saving_ci95": [
+        0.265919377652051,
+        0.5093528902734509
+      ],
+      "mcnemar_exact_p": 1.0,
+      "reference_only_success": 1,
+      "new_only_success": 2,
+      "bootstrap_repeats": 5000,
+      "bootstrap_seed": 20261118
+    },
+    "event": {
+      "success_delta": 0.06666666666666665,
+      "success_delta_ci95": [
+        0.0,
+        0.16666666666666666
+      ],
+      "call_saving_fraction": 0.2994652406417112,
+      "call_saving_ci95": [
+        0.1807228915662651,
+        0.45541766234347203
+      ],
+      "mcnemar_exact_p": 0.5,
+      "reference_only_success": 0,
+      "new_only_success": 2,
+      "bootstrap_repeats": 5000,
+      "bootstrap_seed": 20261118
+    }
+  },
+  "protocol": {
+    "out_dir": "results/final_unseen",
+    "manifest": "configs/manifests/unseen_test.json",
+    "model": "qwen2.5:7b-instruct",
+    "conditions": [
+      {
+        "name": "react",
+        "strategy": "react"
+      },
+      {
+        "name": "fixed_k3",
+        "strategy": "fixed",
+        "args": {
+          "k": 3
+        }
+      },
+      {
+        "name": "event",
+        "strategy": "event"
+      }
+    ]
+  },
+  "notes": [
+    "Paired bootstrap uses the same task indices for both methods.",
+    "McNemar p values are exploratory, unadjusted; do not overstate significance.",
+    "Latency excludes separately recorded warmup. Prompt caching can affect latency; calls and tokens are also reported."
+  ]
+}

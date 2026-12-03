@@ -1,0 +1,421 @@
+{
+  "status": "FROZEN before any final-suite outcomes",
+  "model": {
+    "name": "qwen2.5:7b-instruct",
+    "model": "qwen2.5:7b-instruct",
+    "modified_at": "2026-11-17T12:18:17.6603001Z",
+    "size": 4683087332,
+    "digest": "845dbda0ea48ed749caafd9e6037047aa19acfcfd82e704d7ca97d631a0b697e",
+    "details": {
+      "parent_model": "",
+      "format": "gguf",
+      "family": "qwen2",
+      "families": [
+        "qwen2"
+      ],
+      "parameter_size": "7.6B",
+      "quantization_level": "Q4_K_M"
+    }
+  },
+  "model_server": {
+    "version": "0.5.13"
+  },
+  "loaded_models": [
+    {
+      "name": "qwen2.5:7b-instruct",
+      "model": "qwen2.5:7b-instruct",
+      "size": 5560907776,
+      "digest": "845dbda0ea48ed749caafd9e6037047aa19acfcfd82e704d7ca97d631a0b697e",
+      "details": {
+        "parent_model": "",
+        "format": "gguf",
+        "family": "qwen2",
+        "families": [
+          "qwen2"
+        ],
+        "parameter_size": "7.6B",
+        "quantization_level": "Q4_K_M"
+      },
+      "size_vram": 5560907776
+    }
+  ],
+  "hardware": {
+    "cpu": "13th Gen Intel Core i9-13900H",
+    "gpu": "NVIDIA GeForce RTX 4060 Laptop GPU",
+    "vram_mib": 8188,
+    "driver": "537.70",
+    "ram_gib": 15.7
+  },
+  "image_ids": {
+    "lab": "sha256:ca09475c2a658eaa83856f681001fbd4f06bc1510d464914f6127318af8f31be",
+    "python": "sha256:07d4824036af339fa1b6ef769cc99d9c10a141769538b52b3b597c84f7a7b535",
+    "ollama": "sha256:a79fc15cecf33ed3b05c09a28415db7291c85c4c9d5945f4597317ca02456532"
+  },
+  "temperature": 0,
+  "max_tokens": 256,
+  "model_seed": 42,
+  "max_steps": 50,
+  "no_progress_limit": 6,
+  "artifact_hashes": {
+    "Dockerfile": "16a918f03ea01047d17829cd1bf0b87330c9c23859768c42b6041022031e54be",
+    "compose.yaml": "899673e610bcaf23d5fdd76c5f2ae50d5c2c70ed9e0f7d5b820afe1df4210303",
+    "requirements-linux.lock.txt": "e93ffdcd27fd9cc6d811ea964af2a0e1ee21000d6330fb1f2ab475a578686599",
+    "configs/base_config.yaml": "446a7e577929978c38ce8f444052e9cb2421f43c4a596480ede21e86bffce8df",
+    "prompts/unified.txt": "74c66375b47e35bfa29ece7bf999d678ed69537a77b3986a5bfe3f99c06febe1",
+    "configs/manifests/dev.json": "92c9759fd41bf8b817164ca3e3c1832bad98c0c20ac94004f84326d012cb3333",
+    "configs/manifests/seen_test.json": "65772a404d3d3ef3140c14bc01ddcbbfa745046321133328eae6caf8a4d43d85",
+    "configs/manifests/unseen_test.json": "f8fdbb72446a1b5437f6506c8986b42d57f027f3eb3af54d7b8545ee020dc8d4",
+    "configs/manifests/seen_ablation.json": "8bacc5a7c3cf7975c2f1537c95895aa2d13addfe4dcd4873d94d49519980ba46",
+    "configs\\suites\\ablation.json": "4725680d54c7e2560e1c0124675b371366e986cafefb443efbe0db5f5e5fb4da",
+    "configs\\suites\\dev.json": "2f763932b7d2c147a485db3dc3c5ee66a108fc4b968a3d7fcd6075aacddf09cc",
+    "configs\\suites\\seen.json": "f09b812fffe6c2e9ee236aa96f0fd37b1a03c51e6adad5d616deb442cd0ca13e",
+    "configs\\suites\\sensitivity.json": "dfe6565480d15d4fca8410a0d5175199e11c507677ad7d8b8ee528771c8fe709",
+    "configs\\suites\\unseen.json": "4f23255e56002c7f68f61a37459575714936ce932eb9cf113cd3d838a90cfd60"
+  },
+  "note": "Runtime pip freeze compared exactly equal to requirements-linux.lock.txt before pinning build recipe. Existing running experiment image was not rebuilt or restarted.",
+  "frozen_at": "2026-11-18T07:28:52.117883+08:00",
+  "source_hashes": {
+    "action_parser.py": "8de5bb84bf302c8ffffbb99e8727b15620abbcfafb4d142d488ef41ac9e5d455",
+    "agent_base.py": "2fd86b7a8d7145c8116d83a051b667deaf97f2dcce4d238fe16ec71b5bd8160a",
+    "agent_loop.py": "b419411871b31684040fd292f33c7a938f8d76905ac1715f42ee5c2b69975c7b",
+    "evaluate.py": "0d94f9c1361f4bc0a260c4079f76dff7e25b8957f6cbbf8cda25b844fb486076",
+    "llm.py": "a69d356d68d1d076c1e077dff2a0d57cbf41453bef3ca96b3e2d3b0f99bdb2b4",
+    "memory.py": "ad62ce1d4aa29bc2ad8918b51316ff44e9908aa82bfa20503e26e727d759f82e",
+    "metrics.py": "1c497790177ad93ed393e6465a41f7a112f20a196543d10f3e7ea3d830c3b516",
+    "prompts/plan.txt": "2975ea067a24662f503deb179b8f4181d05c18c8e95568519556f4b0d275efda",
+    "prompts/react_step.txt": "b2bc8e52469661b1586ebd813a3583c660041d4c8b05884ebf2fad5d9706cb8d",
+    "prompts/unified.txt": "74c66375b47e35bfa29ece7bf999d678ed69537a77b3986a5bfe3f99c06febe1",
+    "run_experiment.py": "42bd35619a2325731713a152280567e3c468e43cf10821c160c57e2e8593d8f4",
+    "strategies/__init__.py": "f04e7845c7ef2bf62d1a097b2f2fa4af7460e51faf8970ad55e548e3dad17b7a",
+    "strategies/base.py": "0bd44a939287af72336424715272f843c9439af1e3bbd58a59379c7b934650b2",
+    "strategies/event_triggered.py": "7250e22545e5d76cb2743ce3edab16ac9b7f114ae5087b2104da8cbb86188388",
+    "strategies/fixed_interval.py": "c358b5f7c691d13d0994bd1ab3e94e2d04b2c510cb7d1c6a23be13785b2abda9",
+    "strategies/react.py": "2aafd1d6f4aaabf410684b12737eda19e68530c3b9a331f16fb859cab6a02d2a",
+    "tools/analyze_results.py": "cef7c9f1306cd2d6e8795bf7feb7fceda3119cf018b99f39b75c0fcb9a7803bf",
+    "tools/archive_run.py": "fa49799f53a5cb4fd615441adf6c01afe2598b674c65c75b4f1d8d67036651ab",
+    "tools/check_environment.py": "5f4f4158b02c6718caad5b6d6c69f684e0452741fe5638485542e86e63d67322",
+    "tools/download_data.py": "b1ace6f15757d2b7d3231c45ab517253ad4d65d7904a92091806f235ab1f1dd4",
+    "tools/make_manifest.py": "87d6716b9d59695dc69132839129afa2b56e9a9e757ee2f69ee7a3f537cbc497",
+    "tools/play.py": "9993b394f780daa31941ab46d41a26ff2469c60e32cff09e12e0d3bf7d9619a6",
+    "tools/run_suite.py": "3ee2b77e70ce5a49a5a79652d4911d4a074e130947b965d499f422edf1360110"
+  },
+  "development_results": {
+    "event": {
+      "episodes": 12,
+      "successes": 12,
+      "success_rate": 1.0,
+      "success_rate_ci95": [
+        0.7575059933447693,
+        1.0
+      ],
+      "technical_errors": 0,
+      "llm_calls_total": 120,
+      "llm_calls_avg": 10.0,
+      "steps_avg": 13.333333333333334,
+      "latency_total": 175.54065318201538,
+      "latency_avg_per_episode": 14.628387765167949,
+      "prompt_tokens_total": 181319,
+      "completion_tokens_total": 4590,
+      "trigger_counts": {
+        "initial_plan": 12,
+        "plan_exhausted": 86,
+        "T2_target_discovered": 12,
+        "T5_not_admissible": 9,
+        "T6_plan_contract": 1
+      },
+      "event_counts": {
+        "initial_plan": 12,
+        "plan_exhausted": 98,
+        "T2_target_discovered": 12,
+        "T5_not_admissible": 9,
+        "T6_plan_contract": 1
+      },
+      "validation_counts": {},
+      "rejected_action_rate": 0.0,
+      "by_task_type": {
+        "look_at_obj_in_light": {
+          "n": 2,
+          "successes": 2,
+          "success_rate": 1.0
+        },
+        "pick_and_place_simple": {
+          "n": 2,
+          "successes": 2,
+          "success_rate": 1.0
+        },
+        "pick_clean_then_place_in_recep": {
+          "n": 2,
+          "successes": 2,
+          "success_rate": 1.0
+        },
+        "pick_cool_then_place_in_recep": {
+          "n": 2,
+          "successes": 2,
+          "success_rate": 1.0
+        },
+        "pick_heat_then_place_in_recep": {
+          "n": 2,
+          "successes": 2,
+          "success_rate": 1.0
+        },
+        "pick_two_obj_and_place": {
+          "n": 2,
+          "successes": 2,
+          "success_rate": 1.0
+        }
+      }
+    },
+    "react": {
+      "episodes": 12,
+      "successes": 10,
+      "success_rate": 0.8333333333333334,
+      "success_rate_ci95": [
+        0.5519691377470349,
+        0.9530348578161448
+      ],
+      "technical_errors": 0,
+      "llm_calls_total": 246,
+      "llm_calls_avg": 20.5,
+      "steps_avg": 20.5,
+      "latency_total": 391.01945148199593,
+      "latency_avg_per_episode": 32.58495429016633,
+      "prompt_tokens_total": 388381,
+      "completion_tokens_total": 10033,
+      "trigger_counts": {},
+      "event_counts": {},
+      "validation_counts": {},
+      "rejected_action_rate": 0.0,
+      "by_task_type": {
+        "look_at_obj_in_light": {
+          "n": 2,
+          "successes": 2,
+          "success_rate": 1.0
+        },
+        "pick_and_place_simple": {
+          "n": 2,
+          "successes": 2,
+          "success_rate": 1.0
+        },
+        "pick_clean_then_place_in_recep": {
+          "n": 2,
+          "successes": 2,
+          "success_rate": 1.0
+        },
+        "pick_cool_then_place_in_recep": {
+          "n": 2,
+          "successes": 2,
+          "success_rate": 1.0
+        },
+        "pick_heat_then_place_in_recep": {
+          "n": 2,
+          "successes": 2,
+          "success_rate": 1.0
+        },
+        "pick_two_obj_and_place": {
+          "n": 2,
+          "successes": 0,
+          "success_rate": 0.0
+        }
+      }
+    },
+    "fixed_k3": {
+      "episodes": 12,
+      "successes": 12,
+      "success_rate": 1.0,
+      "success_rate_ci95": [
+        0.7575059933447693,
+        1.0
+      ],
+      "technical_errors": 0,
+      "llm_calls_total": 131,
+      "llm_calls_avg": 10.916666666666666,
+      "steps_avg": 15.916666666666666,
+      "latency_total": 202.23855238700708,
+      "latency_avg_per_episode": 16.853212698917257,
+      "prompt_tokens_total": 199584,
+      "completion_tokens_total": 5288,
+      "trigger_counts": {
+        "initial_plan": 12,
+        "plan_exhausted": 98,
+        "fixed_interval": 21
+      },
+      "event_counts": {},
+      "validation_counts": {
+        "rejected_semantic_mismatch": 17
+      },
+      "rejected_action_rate": 0.08900523560209424,
+      "by_task_type": {
+        "look_at_obj_in_light": {
+          "n": 2,
+          "successes": 2,
+          "success_rate": 1.0
+        },
+        "pick_and_place_simple": {
+          "n": 2,
+          "successes": 2,
+          "success_rate": 1.0
+        },
+        "pick_clean_then_place_in_recep": {
+          "n": 2,
+          "successes": 2,
+          "success_rate": 1.0
+        },
+        "pick_cool_then_place_in_recep": {
+          "n": 2,
+          "successes": 2,
+          "success_rate": 1.0
+        },
+        "pick_heat_then_place_in_recep": {
+          "n": 2,
+          "successes": 2,
+          "success_rate": 1.0
+        },
+        "pick_two_obj_and_place": {
+          "n": 2,
+          "successes": 2,
+          "success_rate": 1.0
+        }
+      }
+    },
+    "fixed_k5": {
+      "episodes": 12,
+      "successes": 11,
+      "success_rate": 0.9166666666666666,
+      "success_rate_ci95": [
+        0.646120088858892,
+        0.9851349055950824
+      ],
+      "technical_errors": 0,
+      "llm_calls_total": 136,
+      "llm_calls_avg": 11.333333333333334,
+      "steps_avg": 18.333333333333332,
+      "latency_total": 207.95789238397265,
+      "latency_avg_per_episode": 17.329824365331053,
+      "prompt_tokens_total": 208088,
+      "completion_tokens_total": 5424,
+      "trigger_counts": {
+        "initial_plan": 12,
+        "plan_exhausted": 117,
+        "fixed_interval": 7
+      },
+      "event_counts": {},
+      "validation_counts": {
+        "rejected_semantic_mismatch": 30
+      },
+      "rejected_action_rate": 0.13636363636363635,
+      "by_task_type": {
+        "look_at_obj_in_light": {
+          "n": 2,
+          "successes": 1,
+          "success_rate": 0.5
+        },
+        "pick_and_place_simple": {
+          "n": 2,
+          "successes": 2,
+          "success_rate": 1.0
+        },
+        "pick_clean_then_place_in_recep": {
+          "n": 2,
+          "successes": 2,
+          "success_rate": 1.0
+        },
+        "pick_cool_then_place_in_recep": {
+          "n": 2,
+          "successes": 2,
+          "success_rate": 1.0
+        },
+        "pick_heat_then_place_in_recep": {
+          "n": 2,
+          "successes": 2,
+          "success_rate": 1.0
+        },
+        "pick_two_obj_and_place": {
+          "n": 2,
+          "successes": 2,
+          "success_rate": 1.0
+        }
+      }
+    },
+    "naive_event": {
+      "episodes": 12,
+      "successes": 12,
+      "success_rate": 1.0,
+      "success_rate_ci95": [
+        0.7575059933447693,
+        1.0
+      ],
+      "technical_errors": 0,
+      "llm_calls_total": 142,
+      "llm_calls_avg": 11.833333333333334,
+      "steps_avg": 13.416666666666666,
+      "latency_total": 219.24688442802653,
+      "latency_avg_per_episode": 18.270573702335543,
+      "prompt_tokens_total": 216806,
+      "completion_tokens_total": 5729,
+      "trigger_counts": {
+        "initial_plan": 12,
+        "plan_exhausted": 58,
+        "T4_no_progress": 4,
+        "T3_subgoal_done": 47,
+        "T5_not_admissible": 9,
+        "T2_target_discovered": 12
+      },
+      "event_counts": {
+        "initial_plan": 12,
+        "plan_exhausted": 99,
+        "T4_no_progress": 4,
+        "T2_target_discovered": 13,
+        "T3_subgoal_done": 51,
+        "T5_not_admissible": 9
+      },
+      "validation_counts": {},
+      "rejected_action_rate": 0.0,
+      "by_task_type": {
+        "look_at_obj_in_light": {
+          "n": 2,
+          "successes": 2,
+          "success_rate": 1.0
+        },
+        "pick_and_place_simple": {
+          "n": 2,
+          "successes": 2,
+          "success_rate": 1.0
+        },
+        "pick_clean_then_place_in_recep": {
+          "n": 2,
+          "successes": 2,
+          "success_rate": 1.0
+        },
+        "pick_cool_then_place_in_recep": {
+          "n": 2,
+          "successes": 2,
+          "success_rate": 1.0
+        },
+        "pick_heat_then_place_in_recep": {
+          "n": 2,
+          "successes": 2,
+          "success_rate": 1.0
+        },
+        "pick_two_obj_and_place": {
+          "n": 2,
+          "successes": 2,
+          "success_rate": 1.0
+        }
+      }
+    }
+  },
+  "development_statistics_sha256": "43ef9692d270c43368939a39e6890d47daeb3764a42a3dc1c9de24a1ab19fe7f",
+  "final_suites": [
+    "seen",
+    "unseen",
+    "ablation",
+    "sensitivity"
+  ],
+  "additional_predeclared_analyses": [
+    "common-success paired cost",
+    "calls per environment step and step/call-frequency decomposition",
+    "ablation paired versus full event",
+    "room-cluster bootstrap sensitivity",
+    "repeat consistency: main event subset versus ablation full event"
+  ]
+}

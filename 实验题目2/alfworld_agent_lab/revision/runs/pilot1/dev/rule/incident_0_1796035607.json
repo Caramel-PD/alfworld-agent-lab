@@ -1,0 +1,7 @@
+{
+  "game": "/data/alfworld/json_2.1.1/valid_seen/pick_two_obj_and_place-Book-None-Desk-302/trial_T20190906_181233_363875/game.tw-pddl",
+  "step": 2,
+  "attempts": 4,
+  "error": "JSONDecodeError('Expecting value: line 1 column 1 (char 0)')",
+  "when": "2026-11-30T10:46:47.866253+00:00"
+}

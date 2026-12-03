@@ -1,0 +1,1014 @@
+{
+  "scope": "Development public states replayed with identical observations and decisions; no LLM calls",
+  "episodes": 12,
+  "public_states": 160,
+  "iterations": 300,
+  "batches": 5,
+  "python": "3.11.18",
+  "platform": "Linux-6.6.114.1-microsoft-standard-WSL2-x86_64-with-glibc2.41",
+  "source_hashes": {
+    "action_parser.py": "8de5bb84bf302c8ffffbb99e8727b15620abbcfafb4d142d488ef41ac9e5d455",
+    "agent_base.py": "2fd86b7a8d7145c8116d83a051b667deaf97f2dcce4d238fe16ec71b5bd8160a",
+    "agent_loop.py": "b419411871b31684040fd292f33c7a938f8d76905ac1715f42ee5c2b69975c7b",
+    "evaluate.py": "0d94f9c1361f4bc0a260c4079f76dff7e25b8957f6cbbf8cda25b844fb486076",
+    "llm.py": "a69d356d68d1d076c1e077dff2a0d57cbf41453bef3ca96b3e2d3b0f99bdb2b4",
+    "memory.py": "ad62ce1d4aa29bc2ad8918b51316ff44e9908aa82bfa20503e26e727d759f82e",
+    "metrics.py": "1c497790177ad93ed393e6465a41f7a112f20a196543d10f3e7ea3d830c3b516",
+    "prompts/plan.txt": "2975ea067a24662f503deb179b8f4181d05c18c8e95568519556f4b0d275efda",
+    "prompts/react_step.txt": "b2bc8e52469661b1586ebd813a3583c660041d4c8b05884ebf2fad5d9706cb8d",
+    "prompts/unified.txt": "74c66375b47e35bfa29ece7bf999d678ed69537a77b3986a5bfe3f99c06febe1",
+    "run_experiment.py": "42bd35619a2325731713a152280567e3c468e43cf10821c160c57e2e8593d8f4",
+    "strategies/__init__.py": "f04e7845c7ef2bf62d1a097b2f2fa4af7460e51faf8970ad55e548e3dad17b7a",
+    "strategies/base.py": "0bd44a939287af72336424715272f843c9439af1e3bbd58a59379c7b934650b2",
+    "strategies/event_triggered.py": "7250e22545e5d76cb2743ce3edab16ac9b7f114ae5087b2104da8cbb86188388",
+    "strategies/fixed_interval.py": "c358b5f7c691d13d0994bd1ab3e94e2d04b2c510cb7d1c6a23be13785b2abda9",
+    "strategies/react.py": "2aafd1d6f4aaabf410684b12737eda19e68530c3b9a331f16fb859cab6a02d2a",
+    "tools/analyze_results.py": "cef7c9f1306cd2d6e8795bf7feb7fceda3119cf018b99f39b75c0fcb9a7803bf",
+    "tools/archive_run.py": "fa49799f53a5cb4fd615441adf6c01afe2598b674c65c75b4f1d8d67036651ab",
+    "tools/check_environment.py": "5f4f4158b02c6718caad5b6d6c69f684e0452741fe5638485542e86e63d67322",
+    "tools/download_data.py": "b1ace6f15757d2b7d3231c45ab517253ad4d65d7904a92091806f235ab1f1dd4",
+    "tools/make_manifest.py": "87d6716b9d59695dc69132839129afa2b56e9a9e757ee2f69ee7a3f537cbc497",
+    "tools/play.py": "9993b394f780daa31941ab46d41a26ff2469c60e32cff09e12e0d3bf7d9619a6",
+    "tools/run_suite.py": "3ee2b77e70ce5a49a5a79652d4911d4a074e130947b965d499f422edf1360110"
+  },
+  "benchmark_sha256": "de24492b13f033123221169ca526d4be1330655a71a698ce94ec0a9ab62bf512",
+  "summary": {
+    "scheduler_us": {
+      "median_us": 1.8528483390885717,
+      "p95_context_median_us": 2.637868667079601,
+      "max_context_median_us": 3.7645233290580413
+    },
+    "candidate_filter_us": {
+      "median_us": 47.764166665729135,
+      "p95_context_median_us": 98.85589733736802,
+      "max_context_median_us": 103.83377333103758
+    }
+  },
+  "notes": [
+    "CPU kernel microbenchmark; does not measure the entire agent overhead.",
+    "Batch timing includes Python function and plan-index restoration overhead.",
+    "Context p95 is descriptive, not a statistical confidence interval."
+  ],
+  "contexts": [
+    {
+      "task": "/data/alfworld/json_2.1.1/valid_seen/pick_two_obj_and_place-Book-None-Desk-302/trial_T20190906_181233_363875/game.tw-pddl",
+      "step": 1,
+      "scheduler_us": 0.2858600055333227,
+      "candidate_filter_us": 41.393643332412466
+    },
+    {
+      "task": "/data/alfworld/json_2.1.1/valid_seen/pick_two_obj_and_place-Book-None-Desk-302/trial_T20190906_181233_363875/game.tw-pddl",
+      "step": 2,
+      "scheduler_us": 1.7124233393891093,
+      "candidate_filter_us": 47.94566333051383
+    },
+    {
+      "task": "/data/alfworld/json_2.1.1/valid_seen/pick_two_obj_and_place-Book-None-Desk-302/trial_T20190906_181233_363875/game.tw-pddl",
+      "step": 3,
+      "scheduler_us": 1.5131366671994328,
+      "candidate_filter_us": 36.86341333377641
+    },
+    {
+      "task": "/data/alfworld/json_2.1.1/valid_seen/pick_two_obj_and_place-Book-None-Desk-302/trial_T20190906_181233_363875/game.tw-pddl",
+      "step": 4,
+      "scheduler_us": 1.5317133268884693,
+      "candidate_filter_us": 36.291163341957144
+    },
+    {
+      "task": "/data/alfworld/json_2.1.1/valid_seen/pick_two_obj_and_place-Book-None-Desk-302/trial_T20190906_181233_363875/game.tw-pddl",
+      "step": 5,
+      "scheduler_us": 2.5123033386383518,
+      "candidate_filter_us": 42.11733000071642
+    },
+    {
+      "task": "/data/alfworld/json_2.1.1/valid_seen/pick_two_obj_and_place-Book-None-Desk-302/trial_T20190906_181233_363875/game.tw-pddl",
+      "step": 6,
+      "scheduler_us": 1.6558766704595957,
+      "candidate_filter_us": 31.263736673281528
+    },
+    {
+      "task": "/data/alfworld/json_2.1.1/valid_seen/pick_two_obj_and_place-Book-None-Desk-302/trial_T20190906_181233_363875/game.tw-pddl",
+      "step": 7,
+      "scheduler_us": 1.6937933348041647,
+      "candidate_filter_us": 30.54307666995252
+    },
+    {
+      "task": "/data/alfworld/json_2.1.1/valid_seen/pick_two_obj_and_place-Book-None-Desk-302/trial_T20190906_181233_363875/game.tw-pddl",
+      "step": 8,
+      "scheduler_us": 2.1383533385233022,
+      "candidate_filter_us": 48.58197666180786
+    },
+    {
+      "task": "/data/alfworld/json_2.1.1/valid_seen/pick_two_obj_and_place-Book-None-Desk-302/trial_T20190906_181233_363875/game.tw-pddl",
+      "step": 9,
+      "scheduler_us": 2.0671099991886877,
+      "candidate_filter_us": 42.08100333926268
+    },
+    {
+      "task": "/data/alfworld/json_2.1.1/valid_seen/pick_two_obj_and_place-Book-None-Desk-302/trial_T20190906_181233_363875/game.tw-pddl",
+      "step": 10,
+      "scheduler_us": 2.2044666669292687,
+      "candidate_filter_us": 42.464670004846994
+    },
+    {
+      "task": "/data/alfworld/json_2.1.1/valid_seen/pick_two_obj_and_place-Book-None-Desk-302/trial_T20190906_181233_363875/game.tw-pddl",
+      "step": 11,
+      "scheduler_us": 1.7398799900547601,
+      "candidate_filter_us": 40.148166663129814
+    },
+    {
+      "task": "/data/alfworld/json_2.1.1/valid_seen/pick_two_obj_and_place-Book-None-Desk-302/trial_T20190906_181233_363875/game.tw-pddl",
+      "step": 12,
+      "scheduler_us": 2.0372600071520237,
+      "candidate_filter_us": 42.30769999897651
+    },
+    {
+      "task": "/data/alfworld/json_2.1.1/valid_seen/pick_two_obj_and_place-Book-None-Desk-302/trial_T20190906_181233_363875/game.tw-pddl",
+      "step": 13,
+      "scheduler_us": 2.040356666839216,
+      "candidate_filter_us": 42.561253333891116
+    },
+    {
+      "task": "/data/alfworld/json_2.1.1/valid_seen/pick_two_obj_and_place-Book-None-Desk-302/trial_T20190906_181233_363875/game.tw-pddl",
+      "step": 14,
+      "scheduler_us": 1.6521999956845927,
+      "candidate_filter_us": 42.91954333893955
+    },
+    {
+      "task": "/data/alfworld/json_2.1.1/valid_seen/pick_clean_then_place_in_recep-DishSponge-None-Cart-401/trial_T20190907_024634_972453/game.tw-pddl",
+      "step": 1,
+      "scheduler_us": 0.2823899922077544,
+      "candidate_filter_us": 42.84754999389406
+    },
+    {
+      "task": "/data/alfworld/json_2.1.1/valid_seen/pick_clean_then_place_in_recep-DishSponge-None-Cart-401/trial_T20190907_024634_972453/game.tw-pddl",
+      "step": 2,
+      "scheduler_us": 1.4914966717090767,
+      "candidate_filter_us": 41.06140334139734
+    },
+    {
+      "task": "/data/alfworld/json_2.1.1/valid_seen/pick_clean_then_place_in_recep-DishSponge-None-Cart-401/trial_T20190907_024634_972453/game.tw-pddl",
+      "step": 3,
+      "scheduler_us": 1.8506800067067768,
+      "candidate_filter_us": 37.261790009021446
+    },
+    {
+      "task": "/data/alfworld/json_2.1.1/valid_seen/pick_clean_then_place_in_recep-DishSponge-None-Cart-401/trial_T20190907_024634_972453/game.tw-pddl",
+      "step": 4,
+      "scheduler_us": 2.09675999940373,
+      "candidate_filter_us": 39.957219996722415
+    },
+    {
+      "task": "/data/alfworld/json_2.1.1/valid_seen/pick_clean_then_place_in_recep-DishSponge-None-Cart-401/trial_T20190907_024634_972453/game.tw-pddl",
+      "step": 5,
+      "scheduler_us": 1.915166661395536,
+      "candidate_filter_us": 34.47090000311922
+    },
+    {
+      "task": "/data/alfworld/json_2.1.1/valid_seen/pick_clean_then_place_in_recep-DishSponge-None-Cart-401/trial_T20190907_024634_972453/game.tw-pddl",
+      "step": 6,
+      "scheduler_us": 2.530776667602671,
+      "candidate_filter_us": 54.12890333294248
+    },
+    {
+      "task": "/data/alfworld/json_2.1.1/valid_seen/pick_clean_then_place_in_recep-DishSponge-None-Cart-401/trial_T20190907_024634_972453/game.tw-pddl",
+      "step": 7,
+      "scheduler_us": 2.1860666674911045,
+      "candidate_filter_us": 43.88590665863982
+    },
+    {
+      "task": "/data/alfworld/json_2.1.1/valid_seen/pick_clean_then_place_in_recep-DishSponge-None-Cart-401/trial_T20190907_024634_972453/game.tw-pddl",
+      "step": 8,
+      "scheduler_us": 1.7840233340393752,
+      "candidate_filter_us": 44.60690666746814
+    },
+    {
+      "task": "/data/alfworld/json_2.1.1/valid_seen/pick_clean_then_place_in_recep-DishSponge-None-Cart-401/trial_T20190907_024634_972453/game.tw-pddl",
+      "step": 9,
+      "scheduler_us": 2.053876669378951,
+      "candidate_filter_us": 47.29978666243066
+    },
+    {
+      "task": "/data/alfworld/json_2.1.1/valid_seen/pick_clean_then_place_in_recep-DishSponge-None-Cart-401/trial_T20190907_024634_972453/game.tw-pddl",
+      "step": 10,
+      "scheduler_us": 2.084466662684766,
+      "candidate_filter_us": 46.43446999883357
+    },
+    {
+      "task": "/data/alfworld/json_2.1.1/valid_seen/pick_cool_then_place_in_recep-Tomato-None-GarbageCan-6/trial_T20190909_082934_483899/game.tw-pddl",
+      "step": 1,
+      "scheduler_us": 0.27672000821136555,
+      "candidate_filter_us": 94.21603999120029
+    },
+    {
+      "task": "/data/alfworld/json_2.1.1/valid_seen/pick_cool_then_place_in_recep-Tomato-None-GarbageCan-6/trial_T20190909_082934_483899/game.tw-pddl",
+      "step": 2,
+      "scheduler_us": 1.4356366591528058,
+      "candidate_filter_us": 92.06183000060264
+    },
+    {
+      "task": "/data/alfworld/json_2.1.1/valid_seen/pick_cool_then_place_in_recep-Tomato-None-GarbageCan-6/trial_T20190909_082934_483899/game.tw-pddl",
+      "step": 3,
+      "scheduler_us": 1.509789993482021,
+      "candidate_filter_us": 92.77460999631633
+    },
+    {
+      "task": "/data/alfworld/json_2.1.1/valid_seen/pick_cool_then_place_in_recep-Tomato-None-GarbageCan-6/trial_T20190909_082934_483899/game.tw-pddl",
+      "step": 4,
+      "scheduler_us": 1.90308665575382,
+      "candidate_filter_us": 91.24293334025424
+    },
+    {
+      "task": "/data/alfworld/json_2.1.1/valid_seen/pick_cool_then_place_in_recep-Tomato-None-GarbageCan-6/trial_T20190909_082934_483899/game.tw-pddl",
+      "step": 5,
+      "scheduler_us": 1.7928666663162098,
+      "candidate_filter_us": 16.94752666177616
+    },
+    {
+      "task": "/data/alfworld/json_2.1.1/valid_seen/pick_cool_then_place_in_recep-Tomato-None-GarbageCan-6/trial_T20190909_082934_483899/game.tw-pddl",
+      "step": 6,
+      "scheduler_us": 1.887153327212824,
+      "candidate_filter_us": 94.87790999022157
+    },
+    {
+      "task": "/data/alfworld/json_2.1.1/valid_seen/pick_cool_then_place_in_recep-Tomato-None-GarbageCan-6/trial_T20190909_082934_483899/game.tw-pddl",
+      "step": 7,
+      "scheduler_us": 1.938296663865913,
+      "candidate_filter_us": 100.12361999542918
+    },
+    {
+      "task": "/data/alfworld/json_2.1.1/valid_seen/pick_cool_then_place_in_recep-Tomato-None-GarbageCan-6/trial_T20190909_082934_483899/game.tw-pddl",
+      "step": 8,
+      "scheduler_us": 2.3742999959116178,
+      "candidate_filter_us": 94.69506666694845
+    },
+    {
+      "task": "/data/alfworld/json_2.1.1/valid_seen/pick_cool_then_place_in_recep-Tomato-None-GarbageCan-6/trial_T20190909_082934_483899/game.tw-pddl",
+      "step": 9,
+      "scheduler_us": 2.299820007465314,
+      "candidate_filter_us": 95.02963333943626
+    },
+    {
+      "task": "/data/alfworld/json_2.1.1/valid_seen/pick_cool_then_place_in_recep-Tomato-None-GarbageCan-6/trial_T20190909_082934_483899/game.tw-pddl",
+      "step": 10,
+      "scheduler_us": 1.9943466638020861,
+      "candidate_filter_us": 101.99635666746568
+    },
+    {
+      "task": "/data/alfworld/json_2.1.1/valid_seen/pick_cool_then_place_in_recep-Tomato-None-GarbageCan-6/trial_T20190909_082934_483899/game.tw-pddl",
+      "step": 11,
+      "scheduler_us": 3.2821333297761157,
+      "candidate_filter_us": 99.00024667634473
+    },
+    {
+      "task": "/data/alfworld/json_2.1.1/valid_seen/pick_cool_then_place_in_recep-Tomato-None-GarbageCan-6/trial_T20190909_082934_483899/game.tw-pddl",
+      "step": 12,
+      "scheduler_us": 2.659439996932633,
+      "candidate_filter_us": 95.53826667494529
+    },
+    {
+      "task": "/data/alfworld/json_2.1.1/valid_seen/look_at_obj_in_light-CD-None-DeskLamp-320/trial_T20190907_224451_655673/game.tw-pddl",
+      "step": 1,
+      "scheduler_us": 0.31253000391492003,
+      "candidate_filter_us": 28.42554333862305
+    },
+    {
+      "task": "/data/alfworld/json_2.1.1/valid_seen/look_at_obj_in_light-CD-None-DeskLamp-320/trial_T20190907_224451_655673/game.tw-pddl",
+      "step": 2,
+      "scheduler_us": 1.8093066682922654,
+      "candidate_filter_us": 30.055550002240732
+    },
+    {
+      "task": "/data/alfworld/json_2.1.1/valid_seen/look_at_obj_in_light-CD-None-DeskLamp-320/trial_T20190907_224451_655673/game.tw-pddl",
+      "step": 3,
+      "scheduler_us": 1.9310566737355352,
+      "candidate_filter_us": 26.266560004539013
+    },
+    {
+      "task": "/data/alfworld/json_2.1.1/valid_seen/look_at_obj_in_light-CD-None-DeskLamp-320/trial_T20190907_224451_655673/game.tw-pddl",
+      "step": 4,
+      "scheduler_us": 2.0337933286403618,
+      "candidate_filter_us": 25.181373324206408
+    },
+    {
+      "task": "/data/alfworld/json_2.1.1/valid_seen/look_at_obj_in_light-CD-None-DeskLamp-320/trial_T20190907_224451_655673/game.tw-pddl",
+      "step": 5,
+      "scheduler_us": 1.5964266640366986,
+      "candidate_filter_us": 22.6479100092547
+    },
+    {
+      "task": "/data/alfworld/json_2.1.1/valid_seen/look_at_obj_in_light-CD-None-DeskLamp-320/trial_T20190907_224451_655673/game.tw-pddl",
+      "step": 6,
+      "scheduler_us": 1.6263400054109902,
+      "candidate_filter_us": 20.40563333139289
+    },
+    {
+      "task": "/data/alfworld/json_2.1.1/valid_seen/look_at_obj_in_light-CD-None-DeskLamp-320/trial_T20190907_224451_655673/game.tw-pddl",
+      "step": 7,
+      "scheduler_us": 1.5599033334486496,
+      "candidate_filter_us": 29.445556671513863
+    },
+    {
+      "task": "/data/alfworld/json_2.1.1/valid_seen/look_at_obj_in_light-CD-None-DeskLamp-320/trial_T20190907_224451_655673/game.tw-pddl",
+      "step": 8,
+      "scheduler_us": 1.8706766665369892,
+      "candidate_filter_us": 26.456603336555418
+    },
+    {
+      "task": "/data/alfworld/json_2.1.1/valid_seen/look_at_obj_in_light-CD-None-DeskLamp-320/trial_T20190907_224451_655673/game.tw-pddl",
+      "step": 9,
+      "scheduler_us": 2.0072766589388875,
+      "candidate_filter_us": 30.82190666949221
+    },
+    {
+      "task": "/data/alfworld/json_2.1.1/valid_seen/pick_heat_then_place_in_recep-Mug-None-Cabinet-3/trial_T20190909_014639_335717/game.tw-pddl",
+      "step": 1,
+      "scheduler_us": 0.2802999976362723,
+      "candidate_filter_us": 71.86802333308151
+    },
+    {
+      "task": "/data/alfworld/json_2.1.1/valid_seen/pick_heat_then_place_in_recep-Mug-None-Cabinet-3/trial_T20190909_014639_335717/game.tw-pddl",
+      "step": 2,
+      "scheduler_us": 2.3135766726530465,
+      "candidate_filter_us": 83.56802999818076
+    },
+    {
+      "task": "/data/alfworld/json_2.1.1/valid_seen/pick_heat_then_place_in_recep-Mug-None-Cabinet-3/trial_T20190909_014639_335717/game.tw-pddl",
+      "step": 3,
+      "scheduler_us": 2.103510002295176,
+      "candidate_filter_us": 71.5576900014033
+    },
+    {
+      "task": "/data/alfworld/json_2.1.1/valid_seen/pick_heat_then_place_in_recep-Mug-None-Cabinet-3/trial_T20190909_014639_335717/game.tw-pddl",
+      "step": 4,
+      "scheduler_us": 2.0568633408402093,
+      "candidate_filter_us": 68.80011000854817
+    },
+    {
+      "task": "/data/alfworld/json_2.1.1/valid_seen/pick_heat_then_place_in_recep-Mug-None-Cabinet-3/trial_T20190909_014639_335717/game.tw-pddl",
+      "step": 5,
+      "scheduler_us": 2.00716000108514,
+      "candidate_filter_us": 69.31140333714818
+    },
+    {
+      "task": "/data/alfworld/json_2.1.1/valid_seen/pick_heat_then_place_in_recep-Mug-None-Cabinet-3/trial_T20190909_014639_335717/game.tw-pddl",
+      "step": 6,
+      "scheduler_us": 2.2837600045022555,
+      "candidate_filter_us": 66.74758333247155
+    },
+    {
+      "task": "/data/alfworld/json_2.1.1/valid_seen/pick_heat_then_place_in_recep-Mug-None-Cabinet-3/trial_T20190909_014639_335717/game.tw-pddl",
+      "step": 7,
+      "scheduler_us": 2.5229433352554524,
+      "candidate_filter_us": 69.6032733321772
+    },
+    {
+      "task": "/data/alfworld/json_2.1.1/valid_seen/pick_cool_then_place_in_recep-Lettuce-None-CounterTop-1/trial_T20190908_042713_075616/game.tw-pddl",
+      "step": 1,
+      "scheduler_us": 0.3072766655047114,
+      "candidate_filter_us": 98.42149999409837
+    },
+    {
+      "task": "/data/alfworld/json_2.1.1/valid_seen/pick_cool_then_place_in_recep-Lettuce-None-CounterTop-1/trial_T20190908_042713_075616/game.tw-pddl",
+      "step": 2,
+      "scheduler_us": 1.470100008494531,
+      "candidate_filter_us": 91.90592000474376
+    },
+    {
+      "task": "/data/alfworld/json_2.1.1/valid_seen/pick_cool_then_place_in_recep-Lettuce-None-CounterTop-1/trial_T20190908_042713_075616/game.tw-pddl",
+      "step": 3,
+      "scheduler_us": 1.8680933377860736,
+      "candidate_filter_us": 101.02118000456053
+    },
+    {
+      "task": "/data/alfworld/json_2.1.1/valid_seen/pick_cool_then_place_in_recep-Lettuce-None-CounterTop-1/trial_T20190908_042713_075616/game.tw-pddl",
+      "step": 4,
+      "scheduler_us": 3.065310011152178,
+      "candidate_filter_us": 97.80476999973567
+    },
+    {
+      "task": "/data/alfworld/json_2.1.1/valid_seen/pick_cool_then_place_in_recep-Lettuce-None-CounterTop-1/trial_T20190908_042713_075616/game.tw-pddl",
+      "step": 5,
+      "scheduler_us": 2.38044334158379,
+      "candidate_filter_us": 95.43752999888966
+    },
+    {
+      "task": "/data/alfworld/json_2.1.1/valid_seen/pick_cool_then_place_in_recep-Lettuce-None-CounterTop-1/trial_T20190908_042713_075616/game.tw-pddl",
+      "step": 6,
+      "scheduler_us": 2.1276466698812633,
+      "candidate_filter_us": 98.84830000373768
+    },
+    {
+      "task": "/data/alfworld/json_2.1.1/valid_seen/pick_cool_then_place_in_recep-Lettuce-None-CounterTop-1/trial_T20190908_042713_075616/game.tw-pddl",
+      "step": 7,
+      "scheduler_us": 2.636733333929442,
+      "candidate_filter_us": 100.52191665939367
+    },
+    {
+      "task": "/data/alfworld/json_2.1.1/valid_seen/pick_cool_then_place_in_recep-Lettuce-None-CounterTop-1/trial_T20190908_042713_075616/game.tw-pddl",
+      "step": 8,
+      "scheduler_us": 2.4166466634293706,
+      "candidate_filter_us": 94.50700000646368
+    },
+    {
+      "task": "/data/alfworld/json_2.1.1/valid_seen/pick_and_place_simple-Candle-None-Toilet-407/trial_T20190909_055248_059513/game.tw-pddl",
+      "step": 1,
+      "scheduler_us": 0.2977699962987875,
+      "candidate_filter_us": 38.18226334260544
+    },
+    {
+      "task": "/data/alfworld/json_2.1.1/valid_seen/pick_and_place_simple-Candle-None-Toilet-407/trial_T20190909_055248_059513/game.tw-pddl",
+      "step": 2,
+      "scheduler_us": 2.0801400023628958,
+      "candidate_filter_us": 47.28619000767746
+    },
+    {
+      "task": "/data/alfworld/json_2.1.1/valid_seen/pick_and_place_simple-Candle-None-Toilet-407/trial_T20190909_055248_059513/game.tw-pddl",
+      "step": 3,
+      "scheduler_us": 2.7084599908751747,
+      "candidate_filter_us": 43.194429999857675
+    },
+    {
+      "task": "/data/alfworld/json_2.1.1/valid_seen/pick_and_place_simple-Candle-None-Toilet-407/trial_T20190909_055248_059513/game.tw-pddl",
+      "step": 4,
+      "scheduler_us": 2.227543336630333,
+      "candidate_filter_us": 46.483243337812986
+    },
+    {
+      "task": "/data/alfworld/json_2.1.1/valid_seen/pick_two_obj_and_place-SprayBottle-None-Toilet-402/trial_T20190910_222914_814642/game.tw-pddl",
+      "step": 1,
+      "scheduler_us": 0.2911500026433108,
+      "candidate_filter_us": 47.52515000291169
+    },
+    {
+      "task": "/data/alfworld/json_2.1.1/valid_seen/pick_two_obj_and_place-SprayBottle-None-Toilet-402/trial_T20190910_222914_814642/game.tw-pddl",
+      "step": 2,
+      "scheduler_us": 1.5734000044176355,
+      "candidate_filter_us": 44.02587333364257
+    },
+    {
+      "task": "/data/alfworld/json_2.1.1/valid_seen/pick_two_obj_and_place-SprayBottle-None-Toilet-402/trial_T20190910_222914_814642/game.tw-pddl",
+      "step": 3,
+      "scheduler_us": 1.493646668677684,
+      "candidate_filter_us": 45.15284334047465
+    },
+    {
+      "task": "/data/alfworld/json_2.1.1/valid_seen/pick_two_obj_and_place-SprayBottle-None-Toilet-402/trial_T20190910_222914_814642/game.tw-pddl",
+      "step": 4,
+      "scheduler_us": 1.5590600014547817,
+      "candidate_filter_us": 51.86754666889707
+    },
+    {
+      "task": "/data/alfworld/json_2.1.1/valid_seen/pick_two_obj_and_place-SprayBottle-None-Toilet-402/trial_T20190910_222914_814642/game.tw-pddl",
+      "step": 5,
+      "scheduler_us": 1.6257033348665573,
+      "candidate_filter_us": 14.50051999806116
+    },
+    {
+      "task": "/data/alfworld/json_2.1.1/valid_seen/pick_two_obj_and_place-SprayBottle-None-Toilet-402/trial_T20190910_222914_814642/game.tw-pddl",
+      "step": 6,
+      "scheduler_us": 2.043089989456348,
+      "candidate_filter_us": 41.3892199988671
+    },
+    {
+      "task": "/data/alfworld/json_2.1.1/valid_seen/pick_two_obj_and_place-SprayBottle-None-Toilet-402/trial_T20190910_222914_814642/game.tw-pddl",
+      "step": 7,
+      "scheduler_us": 1.7303933418588713,
+      "candidate_filter_us": 11.50132333956814
+    },
+    {
+      "task": "/data/alfworld/json_2.1.1/valid_seen/pick_two_obj_and_place-SprayBottle-None-Toilet-402/trial_T20190910_222914_814642/game.tw-pddl",
+      "step": 8,
+      "scheduler_us": 1.945589998892198,
+      "candidate_filter_us": 38.99590666454363
+    },
+    {
+      "task": "/data/alfworld/json_2.1.1/valid_seen/pick_two_obj_and_place-SprayBottle-None-Toilet-402/trial_T20190910_222914_814642/game.tw-pddl",
+      "step": 9,
+      "scheduler_us": 1.529033337040649,
+      "candidate_filter_us": 13.96264666254865
+    },
+    {
+      "task": "/data/alfworld/json_2.1.1/valid_seen/pick_two_obj_and_place-SprayBottle-None-Toilet-402/trial_T20190910_222914_814642/game.tw-pddl",
+      "step": 10,
+      "scheduler_us": 2.1803833321124935,
+      "candidate_filter_us": 56.844826673720185
+    },
+    {
+      "task": "/data/alfworld/json_2.1.1/valid_seen/pick_two_obj_and_place-SprayBottle-None-Toilet-402/trial_T20190910_222914_814642/game.tw-pddl",
+      "step": 11,
+      "scheduler_us": 2.2685366639052518,
+      "candidate_filter_us": 54.63326332877235
+    },
+    {
+      "task": "/data/alfworld/json_2.1.1/valid_seen/pick_two_obj_and_place-SprayBottle-None-Toilet-402/trial_T20190910_222914_814642/game.tw-pddl",
+      "step": 12,
+      "scheduler_us": 2.069996662612539,
+      "candidate_filter_us": 46.289760005796175
+    },
+    {
+      "task": "/data/alfworld/json_2.1.1/valid_seen/pick_two_obj_and_place-SprayBottle-None-Toilet-402/trial_T20190910_222914_814642/game.tw-pddl",
+      "step": 13,
+      "scheduler_us": 1.8126966582106736,
+      "candidate_filter_us": 32.62106667534681
+    },
+    {
+      "task": "/data/alfworld/json_2.1.1/valid_seen/pick_two_obj_and_place-SprayBottle-None-Toilet-402/trial_T20190910_222914_814642/game.tw-pddl",
+      "step": 14,
+      "scheduler_us": 3.7645233290580413,
+      "candidate_filter_us": 12.09578333752385
+    },
+    {
+      "task": "/data/alfworld/json_2.1.1/valid_seen/pick_two_obj_and_place-SprayBottle-None-Toilet-402/trial_T20190910_222914_814642/game.tw-pddl",
+      "step": 15,
+      "scheduler_us": 1.8522966759822643,
+      "candidate_filter_us": 34.009443334070966
+    },
+    {
+      "task": "/data/alfworld/json_2.1.1/valid_seen/pick_two_obj_and_place-SprayBottle-None-Toilet-402/trial_T20190910_222914_814642/game.tw-pddl",
+      "step": 16,
+      "scheduler_us": 2.0075400000981363,
+      "candidate_filter_us": 51.63680666252427
+    },
+    {
+      "task": "/data/alfworld/json_2.1.1/valid_seen/pick_two_obj_and_place-SprayBottle-None-Toilet-402/trial_T20190910_222914_814642/game.tw-pddl",
+      "step": 17,
+      "scheduler_us": 2.23618666495895,
+      "candidate_filter_us": 49.72609667068658
+    },
+    {
+      "task": "/data/alfworld/json_2.1.1/valid_seen/pick_two_obj_and_place-SprayBottle-None-Toilet-402/trial_T20190910_222914_814642/game.tw-pddl",
+      "step": 18,
+      "scheduler_us": 2.438126672738387,
+      "candidate_filter_us": 51.59087667076771
+    },
+    {
+      "task": "/data/alfworld/json_2.1.1/valid_seen/pick_heat_then_place_in_recep-Potato-None-Fridge-11/trial_T20190909_011341_436523/game.tw-pddl",
+      "step": 1,
+      "scheduler_us": 0.304830003490982,
+      "candidate_filter_us": 87.36940000138324
+    },
+    {
+      "task": "/data/alfworld/json_2.1.1/valid_seen/pick_heat_then_place_in_recep-Potato-None-Fridge-11/trial_T20190909_011341_436523/game.tw-pddl",
+      "step": 2,
+      "scheduler_us": 1.50346333005776,
+      "candidate_filter_us": 83.06789000926074
+    },
+    {
+      "task": "/data/alfworld/json_2.1.1/valid_seen/pick_heat_then_place_in_recep-Potato-None-Fridge-11/trial_T20190909_011341_436523/game.tw-pddl",
+      "step": 3,
+      "scheduler_us": 1.5082800018717535,
+      "candidate_filter_us": 83.8338599957448
+    },
+    {
+      "task": "/data/alfworld/json_2.1.1/valid_seen/pick_heat_then_place_in_recep-Potato-None-Fridge-11/trial_T20190909_011341_436523/game.tw-pddl",
+      "step": 4,
+      "scheduler_us": 1.5068133385890783,
+      "candidate_filter_us": 19.71972333800901
+    },
+    {
+      "task": "/data/alfworld/json_2.1.1/valid_seen/pick_heat_then_place_in_recep-Potato-None-Fridge-11/trial_T20190909_011341_436523/game.tw-pddl",
+      "step": 5,
+      "scheduler_us": 2.904893335653469,
+      "candidate_filter_us": 82.22701332366948
+    },
+    {
+      "task": "/data/alfworld/json_2.1.1/valid_seen/pick_heat_then_place_in_recep-Potato-None-Fridge-11/trial_T20190909_011341_436523/game.tw-pddl",
+      "step": 6,
+      "scheduler_us": 3.0805133307391466,
+      "candidate_filter_us": 93.23097667220281
+    },
+    {
+      "task": "/data/alfworld/json_2.1.1/valid_seen/pick_heat_then_place_in_recep-Potato-None-Fridge-11/trial_T20190909_011341_436523/game.tw-pddl",
+      "step": 7,
+      "scheduler_us": 2.3223799992895997,
+      "candidate_filter_us": 85.5717466644516
+    },
+    {
+      "task": "/data/alfworld/json_2.1.1/valid_seen/pick_heat_then_place_in_recep-Potato-None-Fridge-11/trial_T20190909_011341_436523/game.tw-pddl",
+      "step": 8,
+      "scheduler_us": 2.36433332853873,
+      "candidate_filter_us": 90.57169000395031
+    },
+    {
+      "task": "/data/alfworld/json_2.1.1/valid_seen/pick_heat_then_place_in_recep-Potato-None-Fridge-11/trial_T20190909_011341_436523/game.tw-pddl",
+      "step": 9,
+      "scheduler_us": 2.3795299906244813,
+      "candidate_filter_us": 97.89429666852811
+    },
+    {
+      "task": "/data/alfworld/json_2.1.1/valid_seen/pick_heat_then_place_in_recep-Potato-None-Fridge-11/trial_T20190909_011341_436523/game.tw-pddl",
+      "step": 10,
+      "scheduler_us": 2.3704866665260247,
+      "candidate_filter_us": 88.62036000209628
+    },
+    {
+      "task": "/data/alfworld/json_2.1.1/valid_seen/pick_heat_then_place_in_recep-Potato-None-Fridge-11/trial_T20190909_011341_436523/game.tw-pddl",
+      "step": 11,
+      "scheduler_us": 1.962590007072625,
+      "candidate_filter_us": 95.29279333946761
+    },
+    {
+      "task": "/data/alfworld/json_2.1.1/valid_seen/pick_clean_then_place_in_recep-Spatula-None-DiningTable-4/trial_T20190909_002804_564168/game.tw-pddl",
+      "step": 1,
+      "scheduler_us": 0.3214399960900967,
+      "candidate_filter_us": 64.11004667218852
+    },
+    {
+      "task": "/data/alfworld/json_2.1.1/valid_seen/pick_clean_then_place_in_recep-Spatula-None-DiningTable-4/trial_T20190909_002804_564168/game.tw-pddl",
+      "step": 2,
+      "scheduler_us": 1.5165966639566857,
+      "candidate_filter_us": 63.41979666710054
+    },
+    {
+      "task": "/data/alfworld/json_2.1.1/valid_seen/pick_clean_then_place_in_recep-Spatula-None-DiningTable-4/trial_T20190909_002804_564168/game.tw-pddl",
+      "step": 3,
+      "scheduler_us": 1.9046799934585579,
+      "candidate_filter_us": 65.55255332690042
+    },
+    {
+      "task": "/data/alfworld/json_2.1.1/valid_seen/pick_clean_then_place_in_recep-Spatula-None-DiningTable-4/trial_T20190909_002804_564168/game.tw-pddl",
+      "step": 4,
+      "scheduler_us": 2.1147566682581482,
+      "candidate_filter_us": 62.80473666265606
+    },
+    {
+      "task": "/data/alfworld/json_2.1.1/valid_seen/pick_clean_then_place_in_recep-Spatula-None-DiningTable-4/trial_T20190909_002804_564168/game.tw-pddl",
+      "step": 5,
+      "scheduler_us": 1.7933033329124253,
+      "candidate_filter_us": 65.10612999894268
+    },
+    {
+      "task": "/data/alfworld/json_2.1.1/valid_seen/pick_clean_then_place_in_recep-Spatula-None-DiningTable-4/trial_T20190909_002804_564168/game.tw-pddl",
+      "step": 6,
+      "scheduler_us": 2.1158833381681084,
+      "candidate_filter_us": 65.04431332966003
+    },
+    {
+      "task": "/data/alfworld/json_2.1.1/valid_seen/pick_clean_then_place_in_recep-Spatula-None-DiningTable-4/trial_T20190909_002804_564168/game.tw-pddl",
+      "step": 7,
+      "scheduler_us": 2.417579999018926,
+      "candidate_filter_us": 66.21356333198491
+    },
+    {
+      "task": "/data/alfworld/json_2.1.1/valid_seen/pick_and_place_simple-WineBottle-None-Shelf-7/trial_T20190907_200154_378982/game.tw-pddl",
+      "step": 1,
+      "scheduler_us": 0.2895599997524793,
+      "candidate_filter_us": 100.09507333355334
+    },
+    {
+      "task": "/data/alfworld/json_2.1.1/valid_seen/pick_and_place_simple-WineBottle-None-Shelf-7/trial_T20190907_200154_378982/game.tw-pddl",
+      "step": 2,
+      "scheduler_us": 1.4341900047535698,
+      "candidate_filter_us": 16.76493999790788
+    },
+    {
+      "task": "/data/alfworld/json_2.1.1/valid_seen/pick_and_place_simple-WineBottle-None-Shelf-7/trial_T20190907_200154_378982/game.tw-pddl",
+      "step": 3,
+      "scheduler_us": 1.773866667159988,
+      "candidate_filter_us": 98.52838333851346
+    },
+    {
+      "task": "/data/alfworld/json_2.1.1/valid_seen/pick_and_place_simple-WineBottle-None-Shelf-7/trial_T20190907_200154_378982/game.tw-pddl",
+      "step": 4,
+      "scheduler_us": 1.6254300013921845,
+      "candidate_filter_us": 19.932813326401327
+    },
+    {
+      "task": "/data/alfworld/json_2.1.1/valid_seen/pick_and_place_simple-WineBottle-None-Shelf-7/trial_T20190907_200154_378982/game.tw-pddl",
+      "step": 5,
+      "scheduler_us": 1.9270666719724736,
+      "candidate_filter_us": 99.34405999956653
+    },
+    {
+      "task": "/data/alfworld/json_2.1.1/valid_seen/pick_and_place_simple-WineBottle-None-Shelf-7/trial_T20190907_200154_378982/game.tw-pddl",
+      "step": 6,
+      "scheduler_us": 1.6035166724274554,
+      "candidate_filter_us": 17.66790999681689
+    },
+    {
+      "task": "/data/alfworld/json_2.1.1/valid_seen/pick_and_place_simple-WineBottle-None-Shelf-7/trial_T20190907_200154_378982/game.tw-pddl",
+      "step": 7,
+      "scheduler_us": 1.9152333334204739,
+      "candidate_filter_us": 93.65356998993472
+    },
+    {
+      "task": "/data/alfworld/json_2.1.1/valid_seen/pick_and_place_simple-WineBottle-None-Shelf-7/trial_T20190907_200154_378982/game.tw-pddl",
+      "step": 8,
+      "scheduler_us": 1.720863328955602,
+      "candidate_filter_us": 17.781599999580067
+    },
+    {
+      "task": "/data/alfworld/json_2.1.1/valid_seen/pick_and_place_simple-WineBottle-None-Shelf-7/trial_T20190907_200154_378982/game.tw-pddl",
+      "step": 9,
+      "scheduler_us": 1.9515399981173687,
+      "candidate_filter_us": 87.10622333940894
+    },
+    {
+      "task": "/data/alfworld/json_2.1.1/valid_seen/pick_and_place_simple-WineBottle-None-Shelf-7/trial_T20190907_200154_378982/game.tw-pddl",
+      "step": 10,
+      "scheduler_us": 1.651779991031314,
+      "candidate_filter_us": 19.329410000257973
+    },
+    {
+      "task": "/data/alfworld/json_2.1.1/valid_seen/pick_and_place_simple-WineBottle-None-Shelf-7/trial_T20190907_200154_378982/game.tw-pddl",
+      "step": 11,
+      "scheduler_us": 1.8534000021948789,
+      "candidate_filter_us": 88.42696667367514
+    },
+    {
+      "task": "/data/alfworld/json_2.1.1/valid_seen/pick_and_place_simple-WineBottle-None-Shelf-7/trial_T20190907_200154_378982/game.tw-pddl",
+      "step": 12,
+      "scheduler_us": 1.6207533311292839,
+      "candidate_filter_us": 16.658636668580584
+    },
+    {
+      "task": "/data/alfworld/json_2.1.1/valid_seen/pick_and_place_simple-WineBottle-None-Shelf-7/trial_T20190907_200154_378982/game.tw-pddl",
+      "step": 13,
+      "scheduler_us": 1.8366566655458882,
+      "candidate_filter_us": 85.31018000212498
+    },
+    {
+      "task": "/data/alfworld/json_2.1.1/valid_seen/pick_and_place_simple-WineBottle-None-Shelf-7/trial_T20190907_200154_378982/game.tw-pddl",
+      "step": 14,
+      "scheduler_us": 1.6863233395270072,
+      "candidate_filter_us": 17.734196662786417
+    },
+    {
+      "task": "/data/alfworld/json_2.1.1/valid_seen/pick_and_place_simple-WineBottle-None-Shelf-7/trial_T20190907_200154_378982/game.tw-pddl",
+      "step": 15,
+      "scheduler_us": 1.8269166685058735,
+      "candidate_filter_us": 83.39064333995339
+    },
+    {
+      "task": "/data/alfworld/json_2.1.1/valid_seen/pick_and_place_simple-WineBottle-None-Shelf-7/trial_T20190907_200154_378982/game.tw-pddl",
+      "step": 16,
+      "scheduler_us": 1.5891366638243198,
+      "candidate_filter_us": 72.09578000280695
+    },
+    {
+      "task": "/data/alfworld/json_2.1.1/valid_seen/pick_and_place_simple-WineBottle-None-Shelf-7/trial_T20190907_200154_378982/game.tw-pddl",
+      "step": 17,
+      "scheduler_us": 1.6406133363489062,
+      "candidate_filter_us": 18.37465000183632
+    },
+    {
+      "task": "/data/alfworld/json_2.1.1/valid_seen/pick_and_place_simple-WineBottle-None-Shelf-7/trial_T20190907_200154_378982/game.tw-pddl",
+      "step": 18,
+      "scheduler_us": 2.041033330897335,
+      "candidate_filter_us": 78.38854666867216
+    },
+    {
+      "task": "/data/alfworld/json_2.1.1/valid_seen/pick_and_place_simple-WineBottle-None-Shelf-7/trial_T20190907_200154_378982/game.tw-pddl",
+      "step": 19,
+      "scheduler_us": 1.6118666705248568,
+      "candidate_filter_us": 18.093813329566427
+    },
+    {
+      "task": "/data/alfworld/json_2.1.1/valid_seen/pick_and_place_simple-WineBottle-None-Shelf-7/trial_T20190907_200154_378982/game.tw-pddl",
+      "step": 20,
+      "scheduler_us": 1.7913766714627855,
+      "candidate_filter_us": 77.4234233297951
+    },
+    {
+      "task": "/data/alfworld/json_2.1.1/valid_seen/pick_and_place_simple-WineBottle-None-Shelf-7/trial_T20190907_200154_378982/game.tw-pddl",
+      "step": 21,
+      "scheduler_us": 1.8736566683704343,
+      "candidate_filter_us": 18.335949995768413
+    },
+    {
+      "task": "/data/alfworld/json_2.1.1/valid_seen/pick_and_place_simple-WineBottle-None-Shelf-7/trial_T20190907_200154_378982/game.tw-pddl",
+      "step": 22,
+      "scheduler_us": 1.806946675060317,
+      "candidate_filter_us": 74.09866000671173
+    },
+    {
+      "task": "/data/alfworld/json_2.1.1/valid_seen/pick_and_place_simple-WineBottle-None-Shelf-7/trial_T20190907_200154_378982/game.tw-pddl",
+      "step": 23,
+      "scheduler_us": 1.5759566667838953,
+      "candidate_filter_us": 17.561413333169185
+    },
+    {
+      "task": "/data/alfworld/json_2.1.1/valid_seen/pick_and_place_simple-WineBottle-None-Shelf-7/trial_T20190907_200154_378982/game.tw-pddl",
+      "step": 24,
+      "scheduler_us": 1.7998600014834665,
+      "candidate_filter_us": 87.59333000246747
+    },
+    {
+      "task": "/data/alfworld/json_2.1.1/valid_seen/pick_and_place_simple-WineBottle-None-Shelf-7/trial_T20190907_200154_378982/game.tw-pddl",
+      "step": 25,
+      "scheduler_us": 1.93076666619163,
+      "candidate_filter_us": 69.68353332922561
+    },
+    {
+      "task": "/data/alfworld/json_2.1.1/valid_seen/pick_and_place_simple-WineBottle-None-Shelf-7/trial_T20190907_200154_378982/game.tw-pddl",
+      "step": 26,
+      "scheduler_us": 1.5664633368335974,
+      "candidate_filter_us": 65.10089999210322
+    },
+    {
+      "task": "/data/alfworld/json_2.1.1/valid_seen/pick_and_place_simple-WineBottle-None-Shelf-7/trial_T20190907_200154_378982/game.tw-pddl",
+      "step": 27,
+      "scheduler_us": 2.018803328004045,
+      "candidate_filter_us": 18.951560001975544
+    },
+    {
+      "task": "/data/alfworld/json_2.1.1/valid_seen/pick_and_place_simple-WineBottle-None-Shelf-7/trial_T20190907_200154_378982/game.tw-pddl",
+      "step": 28,
+      "scheduler_us": 1.9708233351896827,
+      "candidate_filter_us": 65.19204999979895
+    },
+    {
+      "task": "/data/alfworld/json_2.1.1/valid_seen/pick_and_place_simple-WineBottle-None-Shelf-7/trial_T20190907_200154_378982/game.tw-pddl",
+      "step": 29,
+      "scheduler_us": 1.7488833327661268,
+      "candidate_filter_us": 17.4387966641613
+    },
+    {
+      "task": "/data/alfworld/json_2.1.1/valid_seen/pick_and_place_simple-WineBottle-None-Shelf-7/trial_T20190907_200154_378982/game.tw-pddl",
+      "step": 30,
+      "scheduler_us": 1.872670000011567,
+      "candidate_filter_us": 76.7394133314762
+    },
+    {
+      "task": "/data/alfworld/json_2.1.1/valid_seen/pick_and_place_simple-WineBottle-None-Shelf-7/trial_T20190907_200154_378982/game.tw-pddl",
+      "step": 31,
+      "scheduler_us": 1.7179133283207193,
+      "candidate_filter_us": 17.773229992599227
+    },
+    {
+      "task": "/data/alfworld/json_2.1.1/valid_seen/pick_and_place_simple-WineBottle-None-Shelf-7/trial_T20190907_200154_378982/game.tw-pddl",
+      "step": 32,
+      "scheduler_us": 1.9264300014280402,
+      "candidate_filter_us": 62.70107000697559
+    },
+    {
+      "task": "/data/alfworld/json_2.1.1/valid_seen/pick_and_place_simple-WineBottle-None-Shelf-7/trial_T20190907_200154_378982/game.tw-pddl",
+      "step": 33,
+      "scheduler_us": 2.1699166730589545,
+      "candidate_filter_us": 20.810016673446324
+    },
+    {
+      "task": "/data/alfworld/json_2.1.1/valid_seen/pick_and_place_simple-WineBottle-None-Shelf-7/trial_T20190907_200154_378982/game.tw-pddl",
+      "step": 34,
+      "scheduler_us": 1.9826066757862766,
+      "candidate_filter_us": 61.822433332660395
+    },
+    {
+      "task": "/data/alfworld/json_2.1.1/valid_seen/pick_and_place_simple-WineBottle-None-Shelf-7/trial_T20190907_200154_378982/game.tw-pddl",
+      "step": 35,
+      "scheduler_us": 1.6084699988520392,
+      "candidate_filter_us": 18.105290000676177
+    },
+    {
+      "task": "/data/alfworld/json_2.1.1/valid_seen/pick_and_place_simple-WineBottle-None-Shelf-7/trial_T20190907_200154_378982/game.tw-pddl",
+      "step": 36,
+      "scheduler_us": 1.8819666608275534,
+      "candidate_filter_us": 54.44224999034001
+    },
+    {
+      "task": "/data/alfworld/json_2.1.1/valid_seen/pick_and_place_simple-WineBottle-None-Shelf-7/trial_T20190907_200154_378982/game.tw-pddl",
+      "step": 37,
+      "scheduler_us": 1.6180733291548677,
+      "candidate_filter_us": 47.256750003725756
+    },
+    {
+      "task": "/data/alfworld/json_2.1.1/valid_seen/pick_and_place_simple-WineBottle-None-Shelf-7/trial_T20190907_200154_378982/game.tw-pddl",
+      "step": 38,
+      "scheduler_us": 1.6329300099945008,
+      "candidate_filter_us": 16.71228333483062
+    },
+    {
+      "task": "/data/alfworld/json_2.1.1/valid_seen/pick_and_place_simple-WineBottle-None-Shelf-7/trial_T20190907_200154_378982/game.tw-pddl",
+      "step": 39,
+      "scheduler_us": 1.839446667872835,
+      "candidate_filter_us": 51.40806665925387
+    },
+    {
+      "task": "/data/alfworld/json_2.1.1/valid_seen/pick_and_place_simple-WineBottle-None-Shelf-7/trial_T20190907_200154_378982/game.tw-pddl",
+      "step": 40,
+      "scheduler_us": 1.5683466699556448,
+      "candidate_filter_us": 16.739133340403594
+    },
+    {
+      "task": "/data/alfworld/json_2.1.1/valid_seen/pick_and_place_simple-WineBottle-None-Shelf-7/trial_T20190907_200154_378982/game.tw-pddl",
+      "step": 41,
+      "scheduler_us": 2.0034299935408244,
+      "candidate_filter_us": 47.15145999701538
+    },
+    {
+      "task": "/data/alfworld/json_2.1.1/valid_seen/pick_and_place_simple-WineBottle-None-Shelf-7/trial_T20190907_200154_378982/game.tw-pddl",
+      "step": 42,
+      "scheduler_us": 2.113116667411911,
+      "candidate_filter_us": 103.83377333103758
+    },
+    {
+      "task": "/data/alfworld/json_2.1.1/valid_seen/pick_and_place_simple-WineBottle-None-Shelf-7/trial_T20190907_200154_378982/game.tw-pddl",
+      "step": 43,
+      "scheduler_us": 2.684686672485744,
+      "candidate_filter_us": 98.37290666231031
+    },
+    {
+      "task": "/data/alfworld/json_2.1.1/valid_seen/pick_and_place_simple-WineBottle-None-Shelf-7/trial_T20190907_200154_378982/game.tw-pddl",
+      "step": 44,
+      "scheduler_us": 2.4295700010649552,
+      "candidate_filter_us": 89.86450000520563
+    },
+    {
+      "task": "/data/alfworld/json_2.1.1/valid_seen/look_at_obj_in_light-KeyChain-None-DeskLamp-327/trial_T20190906_202601_548273/game.tw-pddl",
+      "step": 1,
+      "scheduler_us": 0.3256166625457505,
+      "candidate_filter_us": 54.471300002963595
+    },
+    {
+      "task": "/data/alfworld/json_2.1.1/valid_seen/look_at_obj_in_light-KeyChain-None-DeskLamp-327/trial_T20190906_202601_548273/game.tw-pddl",
+      "step": 2,
+      "scheduler_us": 1.5046166663523763,
+      "candidate_filter_us": 11.399623326724395
+    },
+    {
+      "task": "/data/alfworld/json_2.1.1/valid_seen/look_at_obj_in_light-KeyChain-None-DeskLamp-327/trial_T20190906_202601_548273/game.tw-pddl",
+      "step": 3,
+      "scheduler_us": 1.8968233295405905,
+      "candidate_filter_us": 48.24632333717697
+    },
+    {
+      "task": "/data/alfworld/json_2.1.1/valid_seen/look_at_obj_in_light-KeyChain-None-DeskLamp-327/trial_T20190906_202601_548273/game.tw-pddl",
+      "step": 4,
+      "scheduler_us": 1.4691900044757253,
+      "candidate_filter_us": 47.58267000094444
+    },
+    {
+      "task": "/data/alfworld/json_2.1.1/valid_seen/look_at_obj_in_light-KeyChain-None-DeskLamp-327/trial_T20190906_202601_548273/game.tw-pddl",
+      "step": 5,
+      "scheduler_us": 1.5526333299931139,
+      "candidate_filter_us": 11.255896667231962
+    },
+    {
+      "task": "/data/alfworld/json_2.1.1/valid_seen/look_at_obj_in_light-KeyChain-None-DeskLamp-327/trial_T20190906_202601_548273/game.tw-pddl",
+      "step": 6,
+      "scheduler_us": 1.747786664054729,
+      "candidate_filter_us": 46.487123327096924
+    },
+    {
+      "task": "/data/alfworld/json_2.1.1/valid_seen/look_at_obj_in_light-KeyChain-None-DeskLamp-327/trial_T20190906_202601_548273/game.tw-pddl",
+      "step": 7,
+      "scheduler_us": 1.6142100018138688,
+      "candidate_filter_us": 14.862656668507649
+    },
+    {
+      "task": "/data/alfworld/json_2.1.1/valid_seen/look_at_obj_in_light-KeyChain-None-DeskLamp-327/trial_T20190906_202601_548273/game.tw-pddl",
+      "step": 8,
+      "scheduler_us": 1.819280005292967,
+      "candidate_filter_us": 41.99909333692631
+    },
+    {
+      "task": "/data/alfworld/json_2.1.1/valid_seen/look_at_obj_in_light-KeyChain-None-DeskLamp-327/trial_T20190906_202601_548273/game.tw-pddl",
+      "step": 9,
+      "scheduler_us": 1.9543566668289714,
+      "candidate_filter_us": 58.07452333101537
+    },
+    {
+      "task": "/data/alfworld/json_2.1.1/valid_seen/look_at_obj_in_light-KeyChain-None-DeskLamp-327/trial_T20190906_202601_548273/game.tw-pddl",
+      "step": 10,
+      "scheduler_us": 2.3695366689935327,
+      "candidate_filter_us": 40.558273334075544
+    },
+    {
+      "task": "/data/alfworld/json_2.1.1/valid_seen/look_at_obj_in_light-KeyChain-None-DeskLamp-327/trial_T20190906_202601_548273/game.tw-pddl",
+      "step": 11,
+      "scheduler_us": 1.5867666661506519,
+      "candidate_filter_us": 39.97870667565924
+    },
+    {
+      "task": "/data/alfworld/json_2.1.1/valid_seen/look_at_obj_in_light-KeyChain-None-DeskLamp-327/trial_T20190906_202601_548273/game.tw-pddl",
+      "step": 12,
+      "scheduler_us": 1.6287199953997817,
+      "candidate_filter_us": 35.882126661211565
+    },
+    {
+      "task": "/data/alfworld/json_2.1.1/valid_seen/look_at_obj_in_light-KeyChain-None-DeskLamp-327/trial_T20190906_202601_548273/game.tw-pddl",
+      "step": 13,
+      "scheduler_us": 1.5608900018075171,
+      "candidate_filter_us": 34.22217333233372
+    },
+    {
+      "task": "/data/alfworld/json_2.1.1/valid_seen/look_at_obj_in_light-KeyChain-None-DeskLamp-327/trial_T20190906_202601_548273/game.tw-pddl",
+      "step": 14,
+      "scheduler_us": 1.6761833345905568,
+      "candidate_filter_us": 34.83402332979798
+    },
+    {
+      "task": "/data/alfworld/json_2.1.1/valid_seen/look_at_obj_in_light-KeyChain-None-DeskLamp-327/trial_T20190906_202601_548273/game.tw-pddl",
+      "step": 15,
+      "scheduler_us": 1.6597366629866883,
+      "candidate_filter_us": 25.898036668271136
+    },
+    {
+      "task": "/data/alfworld/json_2.1.1/valid_seen/look_at_obj_in_light-KeyChain-None-DeskLamp-327/trial_T20190906_202601_548273/game.tw-pddl",
+      "step": 16,
+      "scheduler_us": 1.602856670312273,
+      "candidate_filter_us": 50.79064332676353
+    }
+  ]
+}

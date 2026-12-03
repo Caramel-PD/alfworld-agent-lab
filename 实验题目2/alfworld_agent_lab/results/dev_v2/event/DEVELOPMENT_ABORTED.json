@@ -1,0 +1,5 @@
+{
+  "reason": "repeated known-empty exploration",
+  "completed_episodes": 3,
+  "formal_evaluation": false
+}

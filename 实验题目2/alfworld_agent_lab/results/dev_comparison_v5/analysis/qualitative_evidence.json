@@ -1,0 +1,833 @@
+{
+  "matched_t3_next_action_unchanged": [
+    {
+      "game_file": "/data/alfworld/json_2.1.1/valid_seen/pick_two_obj_and_place-Book-None-Desk-302/trial_T20190906_181233_363875/game.tw-pddl",
+      "task": "find two book and put them in desk.",
+      "step": 9,
+      "identical_action_observation_prefix": 14,
+      "preceding_action": "take book 1 from bed 1",
+      "preceding_observation": "You pick up the book 1 from the bed 1.",
+      "old_naive_plan": [
+        "go to desk 1",
+        "move book 1 to desk 1"
+      ],
+      "executed_action": "go to desk 1",
+      "naive_events": [
+        "T3_subgoal_done"
+      ],
+      "event_events": [],
+      "naive_new_plan": [
+        "move book 1 to desk 1"
+      ],
+      "event_remaining_plan": [
+        "move book 1 to desk 1"
+      ],
+      "naive_model_output": "{\"thought\":\"Take the first book from the bed and place it at the desk destination.\",\"action\":\"go to desk 1\",\"plan\":[\"go to desk 1\",\"move book 1 to desk 1\"]}",
+      "naive_success": true,
+      "event_success": true,
+      "naive_calls": 12,
+      "event_calls": 11
+    },
+    {
+      "game_file": "/data/alfworld/json_2.1.1/valid_seen/pick_clean_then_place_in_recep-DishSponge-None-Cart-401/trial_T20190907_024634_972453/game.tw-pddl",
+      "task": "put a clean dishsponge in cart.",
+      "step": 7,
+      "identical_action_observation_prefix": 10,
+      "preceding_action": "take dishsponge 2 from bathtubbasin 1",
+      "preceding_observation": "You pick up the dishsponge 2 from the bathtubbasin 1.",
+      "old_naive_plan": [
+        "go to sinkbasin 1",
+        "clean dishsponge 2 with sinkbasin 1",
+        "go to cart 1",
+        "move dishsponge 2 to cart 1"
+      ],
+      "executed_action": "go to sinkbasin 1",
+      "naive_events": [
+        "T3_subgoal_done"
+      ],
+      "event_events": [],
+      "naive_new_plan": [
+        "clean dishsponge 2 with sinkbasin 1",
+        "go to cart 1",
+        "move dishsponge 2 to cart 1"
+      ],
+      "event_remaining_plan": [
+        "clean dishsponge 2 with sinkbasin 1",
+        "go to cart 1",
+        "move dishsponge 2 to cart 1"
+      ],
+      "naive_model_output": "{\"thought\":\"Clean the held dishsponge before placing it in the cart.\",\"action\":\"go to sinkbasin 1\",\"plan\":[\"go to sinkbasin 1\",\"clean dishsponge 2 with sinkbasin 1\",\"go to cart 1\",\"move dishsponge 2 to cart 1\"]}",
+      "naive_success": true,
+      "event_success": true,
+      "naive_calls": 8,
+      "event_calls": 6
+    },
+    {
+      "game_file": "/data/alfworld/json_2.1.1/valid_seen/pick_clean_then_place_in_recep-DishSponge-None-Cart-401/trial_T20190907_024634_972453/game.tw-pddl",
+      "task": "put a clean dishsponge in cart.",
+      "step": 9,
+      "identical_action_observation_prefix": 10,
+      "preceding_action": "clean dishsponge 2 with sinkbasin 1",
+      "preceding_observation": "You clean the dishsponge 2 using the sinkbasin 1.",
+      "old_naive_plan": [
+        "go to cart 1",
+        "move dishsponge 2 to cart 1"
+      ],
+      "executed_action": "go to cart 1",
+      "naive_events": [
+        "T3_subgoal_done"
+      ],
+      "event_events": [],
+      "naive_new_plan": [
+        "move dishsponge 2 to cart 1"
+      ],
+      "event_remaining_plan": [
+        "move dishsponge 2 to cart 1"
+      ],
+      "naive_model_output": "{\"thought\":\"The clean dishsponge needs to be placed in the cart.\",\"action\":\"go to cart 1\",\"plan\":[\"go to cart 1\",\"move dishsponge 2 to cart 1\"]}",
+      "naive_success": true,
+      "event_success": true,
+      "naive_calls": 8,
+      "event_calls": 6
+    },
+    {
+      "game_file": "/data/alfworld/json_2.1.1/valid_seen/pick_cool_then_place_in_recep-Tomato-None-GarbageCan-6/trial_T20190909_082934_483899/game.tw-pddl",
+      "task": "cool some tomato and put it in garbagecan.",
+      "step": 8,
+      "identical_action_observation_prefix": 8,
+      "preceding_action": "take tomato 2 from countertop 4",
+      "preceding_observation": "You pick up the tomato 2 from the countertop 4.",
+      "old_naive_plan": [
+        "go to fridge 1",
+        "open fridge 1",
+        "cool tomato 2 with fridge 1",
+        "go to garbagecan 1",
+        "move tomato 2 to garbagecan 1"
+      ],
+      "executed_action": "go to fridge 1",
+      "naive_events": [
+        "T3_subgoal_done"
+      ],
+      "event_events": [],
+      "naive_new_plan": [
+        "cool tomato 2 with fridge 1",
+        "go to garbagecan 1",
+        "move tomato 2 to garbagecan 1"
+      ],
+      "event_remaining_plan": [
+        "open fridge 1",
+        "cool tomato 2 with fridge 1",
+        "go to garbagecan 1",
+        "move tomato 2 to garbagecan 1"
+      ],
+      "naive_model_output": "{\"thought\":\"Cool the held tomato before placing it in the garbage can.\",\"action\":\"go to fridge 1\",\"plan\":[\"go to fridge 1\",\"cool tomato 2 with fridge 1\",\"go to garbagecan 1\",\"move tomato 2 to garbagecan 1\"]}",
+      "naive_success": true,
+      "event_success": true,
+      "naive_calls": 9,
+      "event_calls": 7
+    },
+    {
+      "game_file": "/data/alfworld/json_2.1.1/valid_seen/pick_heat_then_place_in_recep-Mug-None-Cabinet-3/trial_T20190909_014639_335717/game.tw-pddl",
+      "task": "put a hot mug in cabinet.",
+      "step": 3,
+      "identical_action_observation_prefix": 7,
+      "preceding_action": "take mug 1 from countertop 1",
+      "preceding_observation": "You pick up the mug 1 from the countertop 1.",
+      "old_naive_plan": [
+        "go to microwave 1",
+        "heat mug 1 with microwave 1",
+        "go to cabinet 1",
+        "open cabinet 1",
+        "move mug 1 to cabinet 1"
+      ],
+      "executed_action": "go to microwave 1",
+      "naive_events": [
+        "T3_subgoal_done"
+      ],
+      "event_events": [],
+      "naive_new_plan": [
+        "heat mug 1 with microwave 1",
+        "go to cabinet 1",
+        "open cabinet 1",
+        "move mug 1 to cabinet 1"
+      ],
+      "event_remaining_plan": [
+        "heat mug 1 with microwave 1",
+        "go to cabinet 1",
+        "open cabinet 1",
+        "move mug 1 to cabinet 1"
+      ],
+      "naive_model_output": "{\"thought\":\"Heat the held mug before placing it in the cabinet.\",\"action\":\"go to microwave 1\",\"plan\":[\"go to microwave 1\",\"heat mug 1 with microwave 1\",\"go to cabinet 1\",\"open cabinet 1\",\"move mug 1 to cabinet 1\"]}",
+      "naive_success": true,
+      "event_success": true,
+      "naive_calls": 5,
+      "event_calls": 2
+    },
+    {
+      "game_file": "/data/alfworld/json_2.1.1/valid_seen/pick_heat_then_place_in_recep-Mug-None-Cabinet-3/trial_T20190909_014639_335717/game.tw-pddl",
+      "task": "put a hot mug in cabinet.",
+      "step": 5,
+      "identical_action_observation_prefix": 7,
+      "preceding_action": "heat mug 1 with microwave 1",
+      "preceding_observation": "You heat the mug 1 using the microwave 1.",
+      "old_naive_plan": [
+        "go to cabinet 1",
+        "open cabinet 1",
+        "move mug 1 to cabinet 1"
+      ],
+      "executed_action": "go to cabinet 1",
+      "naive_events": [
+        "T3_subgoal_done"
+      ],
+      "event_events": [],
+      "naive_new_plan": [
+        "open cabinet 1",
+        "move mug 1 to cabinet 1"
+      ],
+      "event_remaining_plan": [
+        "open cabinet 1",
+        "move mug 1 to cabinet 1"
+      ],
+      "naive_model_output": "{\"thought\":\"The mug is already heated, so I need to place it in a cabinet.\",\"action\":\"go to cabinet 1\",\"plan\":[\"go to cabinet 1\",\"open cabinet 1\",\"move mug 1 to cabinet 1\"]}",
+      "naive_success": true,
+      "event_success": true,
+      "naive_calls": 5,
+      "event_calls": 2
+    },
+    {
+      "game_file": "/data/alfworld/json_2.1.1/valid_seen/pick_heat_then_place_in_recep-Mug-None-Cabinet-3/trial_T20190909_014639_335717/game.tw-pddl",
+      "task": "put a hot mug in cabinet.",
+      "step": 7,
+      "identical_action_observation_prefix": 7,
+      "preceding_action": "open cabinet 1",
+      "preceding_observation": "You open the cabinet 1. The cabinet 1 is open. In it, you see a plate 2, and a plate 1.",
+      "old_naive_plan": [
+        "move mug 1 to cabinet 1"
+      ],
+      "executed_action": "move mug 1 to cabinet 1",
+      "naive_events": [
+        "T3_subgoal_done"
+      ],
+      "event_events": [],
+      "naive_new_plan": [],
+      "event_remaining_plan": [],
+      "naive_model_output": "{\"thought\":\"The mug is already heated, so I need to place it in the cabinet.\",\"action\":\"move mug 1 to cabinet 1\",\"plan\":[\"move mug 1 to cabinet 1\"]}",
+      "naive_success": true,
+      "event_success": true,
+      "naive_calls": 5,
+      "event_calls": 2
+    },
+    {
+      "game_file": "/data/alfworld/json_2.1.1/valid_seen/pick_cool_then_place_in_recep-Lettuce-None-CounterTop-1/trial_T20190908_042713_075616/game.tw-pddl",
+      "task": "cool some lettuce and put it in countertop.",
+      "step": 4,
+      "identical_action_observation_prefix": 4,
+      "preceding_action": "take lettuce 1 from countertop 1",
+      "preceding_observation": "You pick up the lettuce 1 from the countertop 1.",
+      "old_naive_plan": [
+        "go to fridge 1",
+        "open fridge 1",
+        "cool lettuce 1 with fridge 1",
+        "go to countertop 1",
+        "move lettuce 1 to countertop 1"
+      ],
+      "executed_action": "go to fridge 1",
+      "naive_events": [
+        "T3_subgoal_done"
+      ],
+      "event_events": [],
+      "naive_new_plan": [
+        "cool lettuce 1 with fridge 1",
+        "go to countertop 1",
+        "move lettuce 1 to countertop 1"
+      ],
+      "event_remaining_plan": [
+        "open fridge 1",
+        "cool lettuce 1 with fridge 1",
+        "go to countertop 1",
+        "move lettuce 1 to countertop 1"
+      ],
+      "naive_model_output": "{\"thought\":\"Cool the held lettuce then deliver it to the countertop.\",\"action\":\"go to fridge 1\",\"plan\":[\"go to fridge 1\",\"cool lettuce 1 with fridge 1\",\"go to countertop 1\",\"move lettuce 1 to countertop 1\"]}",
+      "naive_success": true,
+      "event_success": true,
+      "naive_calls": 5,
+      "event_calls": 3
+    },
+    {
+      "game_file": "/data/alfworld/json_2.1.1/valid_seen/pick_and_place_simple-Candle-None-Toilet-407/trial_T20190909_055248_059513/game.tw-pddl",
+      "task": "put a candle in toilet.",
+      "step": 3,
+      "identical_action_observation_prefix": 4,
+      "preceding_action": "take candle 3 from countertop 1",
+      "preceding_observation": "You pick up the candle 3 from the countertop 1.",
+      "old_naive_plan": [
+        "go to toilet 1",
+        "move candle 3 to toilet 1"
+      ],
+      "executed_action": "go to toilet 1",
+      "naive_events": [
+        "T3_subgoal_done"
+      ],
+      "event_events": [],
+      "naive_new_plan": [
+        "move candle 3 to toilet 1"
+      ],
+      "event_remaining_plan": [
+        "move candle 3 to toilet 1"
+      ],
+      "naive_model_output": "{\"thought\":\"Take the target candle and deliver it to the toilet.\",\"action\":\"go to toilet 1\",\"plan\":[\"go to toilet 1\",\"move candle 3 to toilet 1\"]}",
+      "naive_success": true,
+      "event_success": true,
+      "naive_calls": 3,
+      "event_calls": 2
+    },
+    {
+      "game_file": "/data/alfworld/json_2.1.1/valid_seen/pick_heat_then_place_in_recep-Potato-None-Fridge-11/trial_T20190909_011341_436523/game.tw-pddl",
+      "task": "put a hot potato in fridge.",
+      "step": 7,
+      "identical_action_observation_prefix": 11,
+      "preceding_action": "take potato 1 from countertop 3",
+      "preceding_observation": "You pick up the potato 1 from the countertop 3.",
+      "old_naive_plan": [
+        "go to microwave 1",
+        "heat potato 1 with microwave 1",
+        "go to fridge 1",
+        "open fridge 1",
+        "move potato 1 to fridge 1"
+      ],
+      "executed_action": "go to microwave 1",
+      "naive_events": [
+        "T3_subgoal_done"
+      ],
+      "event_events": [],
+      "naive_new_plan": [
+        "heat potato 1 with microwave 1",
+        "go to fridge 1",
+        "open fridge 1",
+        "move potato 1 to fridge 1"
+      ],
+      "event_remaining_plan": [
+        "heat potato 1 with microwave 1",
+        "go to fridge 1",
+        "open fridge 1"
+      ],
+      "naive_model_output": "{\"thought\":\"Heat the held potato before placing it in the fridge.\",\"action\":\"go to microwave 1\",\"plan\":[\"go to microwave 1\",\"heat potato 1 with microwave 1\",\"go to fridge 1\",\"open fridge 1\",\"move potato 1 to fridge 1\"]}",
+      "naive_success": true,
+      "event_success": true,
+      "naive_calls": 9,
+      "event_calls": 6
+    },
+    {
+      "game_file": "/data/alfworld/json_2.1.1/valid_seen/pick_heat_then_place_in_recep-Potato-None-Fridge-11/trial_T20190909_011341_436523/game.tw-pddl",
+      "task": "put a hot potato in fridge.",
+      "step": 9,
+      "identical_action_observation_prefix": 11,
+      "preceding_action": "heat potato 1 with microwave 1",
+      "preceding_observation": "You heat the potato 1 using the microwave 1.",
+      "old_naive_plan": [
+        "go to fridge 1",
+        "open fridge 1",
+        "move potato 1 to fridge 1"
+      ],
+      "executed_action": "go to fridge 1",
+      "naive_events": [
+        "T3_subgoal_done"
+      ],
+      "event_events": [],
+      "naive_new_plan": [
+        "open fridge 1",
+        "move potato 1 to fridge 1"
+      ],
+      "event_remaining_plan": [
+        "open fridge 1"
+      ],
+      "naive_model_output": "{\"thought\":\"The potato has been heated and needs to be placed in the fridge.\",\"action\":\"go to fridge 1\",\"plan\":[\"go to fridge 1\",\"open fridge 1\",\"move potato 1 to fridge 1\"]}",
+      "naive_success": true,
+      "event_success": true,
+      "naive_calls": 9,
+      "event_calls": 6
+    },
+    {
+      "game_file": "/data/alfworld/json_2.1.1/valid_seen/pick_clean_then_place_in_recep-Spatula-None-DiningTable-4/trial_T20190909_002804_564168/game.tw-pddl",
+      "task": "clean some spatula and put it in diningtable.",
+      "step": 4,
+      "identical_action_observation_prefix": 7,
+      "preceding_action": "take spatula 1 from countertop 2",
+      "preceding_observation": "You pick up the spatula 1 from the countertop 2.",
+      "old_naive_plan": [
+        "go to sinkbasin 1",
+        "clean spatula 1 with sinkbasin 1",
+        "go to diningtable 1",
+        "move spatula 1 to diningtable 1"
+      ],
+      "executed_action": "go to sinkbasin 1",
+      "naive_events": [
+        "T3_subgoal_done"
+      ],
+      "event_events": [],
+      "naive_new_plan": [
+        "clean spatula 1 with sinkbasin 1",
+        "go to diningtable 1",
+        "move spatula 1 to diningtable 1"
+      ],
+      "event_remaining_plan": [
+        "clean spatula 1 with sinkbasin 1",
+        "go to diningtable 1",
+        "move spatula 1 to diningtable 1"
+      ],
+      "naive_model_output": "{\"thought\":\"The spatula is already held, so proceed to clean it with the sinkbasin and then place it on the diningtable.\",\"action\":\"go to sinkbasin 1\",\"plan\":[\"go to sinkbasin 1\",\"clean spatula 1 with sinkbasin 1\",\"go to diningtable 1\",\"move spatula 1 to diningtable 1\"]}",
+      "naive_success": true,
+      "event_success": true,
+      "naive_calls": 5,
+      "event_calls": 3
+    },
+    {
+      "game_file": "/data/alfworld/json_2.1.1/valid_seen/pick_clean_then_place_in_recep-Spatula-None-DiningTable-4/trial_T20190909_002804_564168/game.tw-pddl",
+      "task": "clean some spatula and put it in diningtable.",
+      "step": 6,
+      "identical_action_observation_prefix": 7,
+      "preceding_action": "clean spatula 1 with sinkbasin 1",
+      "preceding_observation": "You clean the spatula 1 using the sinkbasin 1.",
+      "old_naive_plan": [
+        "go to diningtable 1",
+        "move spatula 1 to diningtable 1"
+      ],
+      "executed_action": "go to diningtable 1",
+      "naive_events": [
+        "T3_subgoal_done"
+      ],
+      "event_events": [],
+      "naive_new_plan": [
+        "move spatula 1 to diningtable 1"
+      ],
+      "event_remaining_plan": [
+        "move spatula 1 to diningtable 1"
+      ],
+      "naive_model_output": "{\"thought\":\"The spatula is already cleaned, so I need to place it on the dining table.\",\"action\":\"go to diningtable 1\",\"plan\":[\"go to diningtable 1\",\"move spatula 1 to diningtable 1\"]}",
+      "naive_success": true,
+      "event_success": true,
+      "naive_calls": 5,
+      "event_calls": 3
+    },
+    {
+      "game_file": "/data/alfworld/json_2.1.1/valid_seen/pick_and_place_simple-WineBottle-None-Shelf-7/trial_T20190907_200154_378982/game.tw-pddl",
+      "task": "put some winebottle on shelf.",
+      "step": 43,
+      "identical_action_observation_prefix": 44,
+      "preceding_action": "take winebottle 1 from diningtable 1",
+      "preceding_observation": "You pick up the winebottle 1 from the diningtable 1.",
+      "old_naive_plan": [
+        "go to shelf 1",
+        "move winebottle 1 to shelf 1"
+      ],
+      "executed_action": "go to shelf 1",
+      "naive_events": [
+        "T3_subgoal_done"
+      ],
+      "event_events": [],
+      "naive_new_plan": [
+        "move winebottle 1 to shelf 1"
+      ],
+      "event_remaining_plan": [
+        "move winebottle 1 to shelf 1"
+      ],
+      "naive_model_output": "{\"thought\":\"Place the held winebottle on the shelf.\",\"action\":\"go to shelf 1\",\"plan\":[\"go to shelf 1\",\"move winebottle 1 to shelf 1\"]}",
+      "naive_success": true,
+      "event_success": true,
+      "naive_calls": 43,
+      "event_calls": 42
+    }
+  ],
+  "failed_episodes": [
+    {
+      "condition": "react",
+      "game_file": "/data/alfworld/json_2.1.1/valid_seen/pick_two_obj_and_place-Book-None-Desk-302/trial_T20190906_181233_363875/game.tw-pddl",
+      "task": "find two book and put them in desk.",
+      "steps": 50,
+      "calls": 50,
+      "tail_model_steps": 10,
+      "tail_trigger_events": {},
+      "repeated_processing_in_tail": {},
+      "tail": [
+        {
+          "step": 41,
+          "action": "go to drawer 1",
+          "observation": "You arrive at drawer 1. On the drawer 1, you see nothing.",
+          "llm_called": true,
+          "trigger": "",
+          "events": [],
+          "plan_remaining": [],
+          "raw_output": "{\"thought\":\"Search for a second book since the first one is already held.\",\"action\":\"go to drawer 1\",\"plan\":[\"go to drawer 1\"]}"
+        },
+        {
+          "step": 42,
+          "action": "go to shelf 1",
+          "observation": "You arrive at shelf 1. On the shelf 1, you see a keychain 3, and a pen 2.",
+          "llm_called": true,
+          "trigger": "",
+          "events": [],
+          "plan_remaining": [],
+          "raw_output": "{\"thought\":\"Search for a second book since the first one is already held.\",\"action\":\"go to shelf 1\",\"plan\":[\"go to shelf 1\"]}"
+        },
+        {
+          "step": 43,
+          "action": "go to bed 1",
+          "observation": "You arrive at bed 1. On the bed 1, you see a book 2, a pillow 1, and a teddybear 1.",
+          "llm_called": true,
+          "trigger": "",
+          "events": [],
+          "plan_remaining": [],
+          "raw_output": "{\"thought\":\"Search for a second book since the first one is already held.\",\"action\":\"go to bed 1\",\"plan\":[\"go to bed 1\"]}"
+        },
+        {
+          "step": 44,
+          "action": "go to shelf 1",
+          "observation": "You arrive at shelf 1. On the shelf 1, you see a keychain 3, and a pen 2.",
+          "llm_called": true,
+          "trigger": "",
+          "events": [],
+          "plan_remaining": [],
+          "raw_output": "{\"thought\":\"Search for a second book since the first one is already held.\",\"action\":\"go to shelf 1\",\"plan\":[\"go to shelf 1\"]}"
+        },
+        {
+          "step": 45,
+          "action": "go to bed 1",
+          "observation": "You arrive at bed 1. On the bed 1, you see a book 2, a pillow 1, and a teddybear 1.",
+          "llm_called": true,
+          "trigger": "",
+          "events": [],
+          "plan_remaining": [],
+          "raw_output": "{\"thought\":\"Search for a second book since the first one is already held.\",\"action\":\"go to bed 1\",\"plan\":[\"go to bed 1\"]}"
+        },
+        {
+          "step": 46,
+          "action": "go to shelf 1",
+          "observation": "You arrive at shelf 1. On the shelf 1, you see a keychain 3, and a pen 2.",
+          "llm_called": true,
+          "trigger": "",
+          "events": [],
+          "plan_remaining": [],
+          "raw_output": "{\"thought\":\"Search for a second book since the first one is already held.\",\"action\":\"go to shelf 1\",\"plan\":[\"go to shelf 1\"]}"
+        },
+        {
+          "step": 47,
+          "action": "go to bed 1",
+          "observation": "You arrive at bed 1. On the bed 1, you see a book 2, a pillow 1, and a teddybear 1.",
+          "llm_called": true,
+          "trigger": "",
+          "events": [],
+          "plan_remaining": [],
+          "raw_output": "{\"thought\":\"Search for a second book since the first one is already held.\",\"action\":\"go to bed 1\",\"plan\":[\"go to bed 1\"]}"
+        },
+        {
+          "step": 48,
+          "action": "go to drawer 1",
+          "observation": "You arrive at drawer 1. On the drawer 1, you see nothing.",
+          "llm_called": true,
+          "trigger": "",
+          "events": [],
+          "plan_remaining": [],
+          "raw_output": "{\"thought\":\"Search for a second book since the first one is already held.\",\"action\":\"go to drawer 1\",\"plan\":[\"go to drawer 1\"]}"
+        },
+        {
+          "step": 49,
+          "action": "go to shelf 1",
+          "observation": "You arrive at shelf 1. On the shelf 1, you see a keychain 3, and a pen 2.",
+          "llm_called": true,
+          "trigger": "",
+          "events": [],
+          "plan_remaining": [],
+          "raw_output": "{\"thought\":\"Search for a second book since the first one is already held.\",\"action\":\"go to shelf 1\",\"plan\":[\"go to shelf 1\"]}"
+        },
+        {
+          "step": 50,
+          "action": "go to bed 1",
+          "observation": "You arrive at bed 1. On the bed 1, you see a book 2, a pillow 1, and a teddybear 1.",
+          "llm_called": true,
+          "trigger": "",
+          "events": [],
+          "plan_remaining": [],
+          "raw_output": "{\"thought\":\"Search for a second book since the first one is already held.\",\"action\":\"go to bed 1\",\"plan\":[\"go to bed 1\"]}"
+        }
+      ]
+    },
+    {
+      "condition": "react",
+      "game_file": "/data/alfworld/json_2.1.1/valid_seen/pick_two_obj_and_place-SprayBottle-None-Toilet-402/trial_T20190910_222914_814642/game.tw-pddl",
+      "task": "find two spraybottle and put them in toilet.",
+      "steps": 50,
+      "calls": 50,
+      "tail_model_steps": 10,
+      "tail_trigger_events": {},
+      "repeated_processing_in_tail": {},
+      "tail": [
+        {
+          "step": 41,
+          "action": "go to shelf 1",
+          "observation": "You arrive at shelf 1. On the shelf 1, you see a cloth 1, a soapbottle 1, a tissuebox 1, and a toiletpaper 1.",
+          "llm_called": true,
+          "trigger": "",
+          "events": [],
+          "plan_remaining": [],
+          "raw_output": "{\"thought\":\"Search for the second spraybottle as the first one is already held.\",\"action\":\"go to shelf 1\",\"plan\":[\"go to shelf 1\"]}"
+        },
+        {
+          "step": 42,
+          "action": "go to countertop 1",
+          "observation": "You arrive at countertop 1. On the countertop 1, you see a candle 3, a candle 1, and a soapbottle 2.",
+          "llm_called": true,
+          "trigger": "",
+          "events": [],
+          "plan_remaining": [],
+          "raw_output": "{\"thought\":\"Search for the second spraybottle as the first one is already held.\",\"action\":\"go to countertop 1\",\"plan\":[\"go to countertop 1\"]}"
+        },
+        {
+          "step": 43,
+          "action": "go to shelf 1",
+          "observation": "You arrive at shelf 1. On the shelf 1, you see a cloth 1, a soapbottle 1, a tissuebox 1, and a toiletpaper 1.",
+          "llm_called": true,
+          "trigger": "",
+          "events": [],
+          "plan_remaining": [],
+          "raw_output": "{\"thought\":\"Search for the second spraybottle as the first one is already held.\",\"action\":\"go to shelf 1\",\"plan\":[\"go to shelf 1\"]}"
+        },
+        {
+          "step": 44,
+          "action": "go to countertop 1",
+          "observation": "You arrive at countertop 1. On the countertop 1, you see a candle 3, a candle 1, and a soapbottle 2.",
+          "llm_called": true,
+          "trigger": "",
+          "events": [],
+          "plan_remaining": [],
+          "raw_output": "{\"thought\":\"Search for the second spraybottle as the first one is already held.\",\"action\":\"go to countertop 1\",\"plan\":[\"go to countertop 1\"]}"
+        },
+        {
+          "step": 45,
+          "action": "go to shelf 1",
+          "observation": "You arrive at shelf 1. On the shelf 1, you see a cloth 1, a soapbottle 1, a tissuebox 1, and a toiletpaper 1.",
+          "llm_called": true,
+          "trigger": "",
+          "events": [],
+          "plan_remaining": [],
+          "raw_output": "{\"thought\":\"Search for the second spraybottle as the first one is already held.\",\"action\":\"go to shelf 1\",\"plan\":[\"go to shelf 1\"]}"
+        },
+        {
+          "step": 46,
+          "action": "go to countertop 1",
+          "observation": "You arrive at countertop 1. On the countertop 1, you see a candle 3, a candle 1, and a soapbottle 2.",
+          "llm_called": true,
+          "trigger": "",
+          "events": [],
+          "plan_remaining": [],
+          "raw_output": "{\"thought\":\"Search for the second spraybottle as the first one is already held.\",\"action\":\"go to countertop 1\",\"plan\":[\"go to countertop 1\"]}"
+        },
+        {
+          "step": 47,
+          "action": "go to shelf 1",
+          "observation": "You arrive at shelf 1. On the shelf 1, you see a cloth 1, a soapbottle 1, a tissuebox 1, and a toiletpaper 1.",
+          "llm_called": true,
+          "trigger": "",
+          "events": [],
+          "plan_remaining": [],
+          "raw_output": "{\"thought\":\"Search for a second spraybottle since the first one is already being held.\",\"action\":\"go to shelf 1\",\"plan\":[\"go to shelf 1\"]}"
+        },
+        {
+          "step": 48,
+          "action": "go to countertop 1",
+          "observation": "You arrive at countertop 1. On the countertop 1, you see a candle 3, a candle 1, and a soapbottle 2.",
+          "llm_called": true,
+          "trigger": "",
+          "events": [],
+          "plan_remaining": [],
+          "raw_output": "{\"thought\":\"Search for the second spraybottle as the first one is already held.\",\"action\":\"go to countertop 1\",\"plan\":[\"go to countertop 1\"]}"
+        },
+        {
+          "step": 49,
+          "action": "go to shelf 1",
+          "observation": "You arrive at shelf 1. On the shelf 1, you see a cloth 1, a soapbottle 1, a tissuebox 1, and a toiletpaper 1.",
+          "llm_called": true,
+          "trigger": "",
+          "events": [],
+          "plan_remaining": [],
+          "raw_output": "{\"thought\":\"Search for a second spraybottle on unsearched locations.\",\"action\":\"go to shelf 1\",\"plan\":[\"go to shelf 1\"]}"
+        },
+        {
+          "step": 50,
+          "action": "go to countertop 1",
+          "observation": "You arrive at countertop 1. On the countertop 1, you see a candle 3, a candle 1, and a soapbottle 2.",
+          "llm_called": true,
+          "trigger": "",
+          "events": [],
+          "plan_remaining": [],
+          "raw_output": "{\"thought\":\"Search for the second spraybottle as the first one is already held.\",\"action\":\"go to countertop 1\",\"plan\":[\"go to countertop 1\"]}"
+        }
+      ]
+    },
+    {
+      "condition": "fixed_k5",
+      "game_file": "/data/alfworld/json_2.1.1/valid_seen/look_at_obj_in_light-KeyChain-None-DeskLamp-327/trial_T20190906_202601_548273/game.tw-pddl",
+      "task": "examine the keychain with the desklamp.",
+      "steps": 50,
+      "calls": 28,
+      "tail_model_steps": 4,
+      "tail_trigger_events": {},
+      "repeated_processing_in_tail": {},
+      "tail": [
+        {
+          "step": 41,
+          "action": "go to desk 1",
+          "observation": "You arrive at desk 1. On the desk 1, you see a book 1, and a laptop 1.",
+          "llm_called": false,
+          "trigger": "",
+          "events": [],
+          "plan_remaining": [
+            "use desklamp 1"
+          ],
+          "raw_output": ""
+        },
+        {
+          "step": 42,
+          "action": "look",
+          "observation": "You are facing the desk 1. Next to it, you see nothing.",
+          "llm_called": false,
+          "trigger": "",
+          "events": [],
+          "plan_remaining": [],
+          "raw_output": ""
+        },
+        {
+          "step": 43,
+          "action": "go to drawer 7",
+          "observation": "You arrive at drawer 7. On the drawer 7, you see a cd 2, and a keychain 4.",
+          "llm_called": true,
+          "trigger": "plan_exhausted",
+          "events": [],
+          "plan_remaining": [
+            "use desklamp 4"
+          ],
+          "raw_output": "{\"thought\":\"The keychain is already in hand, need to find a desklamp to examine it.\",\"action\":\"go to drawer 7\",\"plan\":[\"go to drawer 7\",\"use desklamp 4\"]}"
+        },
+        {
+          "step": 44,
+          "action": "look",
+          "observation": "You are facing the drawer 7, and dresser 1. Next to it, you see nothing.",
+          "llm_called": false,
+          "trigger": "",
+          "events": [],
+          "plan_remaining": [],
+          "raw_output": ""
+        },
+        {
+          "step": 45,
+          "action": "go to desk 1",
+          "observation": "You arrive at desk 1. On the desk 1, you see a book 1, and a laptop 1.",
+          "llm_called": true,
+          "trigger": "plan_exhausted",
+          "events": [],
+          "plan_remaining": [
+            "use desklamp 1"
+          ],
+          "raw_output": "{\"thought\":\"Bring the held keychain to the known lamp location.\",\"action\":\"go to desk 1\",\"plan\":[\"go to desk 1\",\"use desklamp 1\"]}"
+        },
+        {
+          "step": 46,
+          "action": "look",
+          "observation": "You are facing the desk 1. Next to it, you see nothing.",
+          "llm_called": false,
+          "trigger": "",
+          "events": [],
+          "plan_remaining": [],
+          "raw_output": ""
+        },
+        {
+          "step": 47,
+          "action": "go to drawer 7",
+          "observation": "You arrive at drawer 7. On the drawer 7, you see a cd 2, and a keychain 4.",
+          "llm_called": true,
+          "trigger": "plan_exhausted",
+          "events": [],
+          "plan_remaining": [
+            "use desklamp 4"
+          ],
+          "raw_output": "{\"thought\":\"The keychain is already in hand, need to find a desklamp to examine it.\",\"action\":\"go to drawer 7\",\"plan\":[\"go to drawer 7\",\"use desklamp 4\"]}"
+        },
+        {
+          "step": 48,
+          "action": "look",
+          "observation": "You are facing the drawer 7, and dresser 1. Next to it, you see nothing.",
+          "llm_called": false,
+          "trigger": "",
+          "events": [],
+          "plan_remaining": [],
+          "raw_output": ""
+        },
+        {
+          "step": 49,
+          "action": "go to desk 1",
+          "observation": "You arrive at desk 1. On the desk 1, you see a book 1, and a laptop 1.",
+          "llm_called": true,
+          "trigger": "plan_exhausted",
+          "events": [],
+          "plan_remaining": [
+            "use desklamp 1"
+          ],
+          "raw_output": "{\"thought\":\"The keychain is in drawer 7, need to use desklamp 1 to examine it.\",\"action\":\"go to desk 1\",\"plan\":[\"go to desk 1\",\"use desklamp 1\"]}"
+        },
+        {
+          "step": 50,
+          "action": "look",
+          "observation": "You are facing the desk 1. Next to it, you see nothing.",
+          "llm_called": false,
+          "trigger": "",
+          "events": [],
+          "plan_remaining": [],
+          "raw_output": ""
+        }
+      ]
+    }
+  ],
+  "planning_format": {
+    "event": {
+      "logical_outputs": 120,
+      "non_json_objects": 0,
+      "action_plan_head_mismatches": 0,
+      "max_raw_plan_length": 6,
+      "max_refreshed_buffer_length": 6
+    },
+    "react": {
+      "logical_outputs": 246,
+      "non_json_objects": 0,
+      "action_plan_head_mismatches": 5,
+      "max_raw_plan_length": 6,
+      "max_refreshed_buffer_length": 6
+    },
+    "fixed_k3": {
+      "logical_outputs": 131,
+      "non_json_objects": 0,
+      "action_plan_head_mismatches": 0,
+      "max_raw_plan_length": 6,
+      "max_refreshed_buffer_length": 6
+    },
+    "fixed_k5": {
+      "logical_outputs": 136,
+      "non_json_objects": 0,
+      "action_plan_head_mismatches": 0,
+      "max_raw_plan_length": 6,
+      "max_refreshed_buffer_length": 6
+    },
+    "naive_event": {
+      "logical_outputs": 142,
+      "non_json_objects": 0,
+      "action_plan_head_mismatches": 0,
+      "max_raw_plan_length": 6,
+      "max_refreshed_buffer_length": 6
+    }
+  },
+  "notes": [
+    "Descriptive post-evaluation trace review; no additional model calls or new significance tests.",
+    "Identical action-observation prefixes establish comparable public histories for the chosen local step.",
+    "Unchanged next action is a candidate excess refresh; the refreshed future plan could still be useful.",
+    "Failure with frequent refreshes is not by itself evidence of a missed trigger."
+  ],
+  "analysis_sha256": "50ef7854e0e2a950d1a09880acd6145e01581971e35459d6afd5f401aa27c804"
+}

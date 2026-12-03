@@ -1,0 +1,4 @@
+*
+!Dockerfile
+!requirements-env.txt
+!requirements-linux.lock.txt

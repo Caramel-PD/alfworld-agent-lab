@@ -1,0 +1,23 @@
+{
+  "development": false,
+  "seen_episodes": 60,
+  "suites": {
+    "seen": {
+      "directory": "results\\final_seen",
+      "n_per_condition": 60
+    },
+    "unseen": {
+      "directory": "results\\final_unseen",
+      "n_per_condition": 30
+    },
+    "ablation": {
+      "directory": "results\\final_ablation",
+      "n_per_condition": 30
+    },
+    "sensitivity": {
+      "directory": "results\\sensitivity_dev",
+      "n_per_condition": 12
+    }
+  },
+  "explanatory_case_index": 57
+}

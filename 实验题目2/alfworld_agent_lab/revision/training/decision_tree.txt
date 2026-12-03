@@ -1,0 +1,16 @@
+|--- plan_left <= 0.50
+|   |--- class: 0
+|--- plan_left >  0.50
+|   |--- deviation <= 0.50
+|   |   |--- plan_left <= 2.50
+|   |   |   |--- since_call <= 1.50
+|   |   |   |   |--- class: 0
+|   |   |   |--- since_call >  1.50
+|   |   |   |   |--- class: 0
+|   |   |--- plan_left >  2.50
+|   |   |   |--- plan_left <= 4.50
+|   |   |   |   |--- class: 0
+|   |   |   |--- plan_left >  4.50
+|   |   |   |   |--- class: 0
+|   |--- deviation >  0.50
+|   |   |--- class: 1

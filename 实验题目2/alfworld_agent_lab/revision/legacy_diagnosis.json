@@ -1,0 +1,22 @@
+{
+  "event": {
+    "pre_take_steps": 674,
+    "pre_take_calls": 659,
+    "call_open_immediately_after_arrival_closed": 184,
+    "pre_take_call_open_after_closed": 177,
+    "delivery_steps": 373,
+    "delivery_calls": 209,
+    "delivery_call_open_after_closed": 7
+  },
+  "react_agreement": {
+    "pre_take_transitions": 614,
+    "pre_take_available": 137,
+    "pre_take_same": 15,
+    "pre_take_different_destination": 7,
+    "delivery_transitions": 436,
+    "delivery_available": 316,
+    "delivery_same": 162,
+    "delivery_different_destination": 16
+  },
+  "phase": "pre_take includes first successful take; raw ReAct plan tails evaluated only where available; absent tails separately counted"
+}

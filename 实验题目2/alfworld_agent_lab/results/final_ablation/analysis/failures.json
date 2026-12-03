@@ -1,0 +1,1622 @@
+{
+  "event": [
+    {
+      "game_file": "/data/alfworld/json_2.1.1/valid_seen/pick_clean_then_place_in_recep-Ladle-None-DiningTable-16/trial_T20190909_183724_205399/game.tw-pddl",
+      "task": "put a clean ladle in diningtable.",
+      "steps": 50,
+      "calls": 50,
+      "validation_counts": {},
+      "tail": [
+        {
+          "step": 45,
+          "thought": "Search for a ladle in unsearched locations.",
+          "action": "go to cabinet 4",
+          "observation": "You arrive at cabinet 4. The cabinet 4 is closed.",
+          "llm_called": true,
+          "trigger": "T5_not_admissible",
+          "latency": 1.913996766001219,
+          "raw_output": "{\"thought\":\"Search for a ladle in unsearched locations.\",\"action\":\"go to cabinet 4\",\"plan\":[\"go to cabinet 4\"]}",
+          "requested_action": "go to cabinet 4",
+          "validation": "",
+          "plan_version": 45,
+          "plan_remaining": [],
+          "events": [
+            "T5_not_admissible"
+          ],
+          "prompt_tokens": 2061,
+          "completion_tokens": 31
+        },
+        {
+          "step": 46,
+          "thought": "Search for a ladle in the unsearched locations.",
+          "action": "open cabinet 4",
+          "observation": "You open the cabinet 4. The cabinet 4 is open. In it, you see nothing.",
+          "llm_called": true,
+          "trigger": "plan_exhausted",
+          "latency": 1.7305081220038119,
+          "raw_output": "{\"thought\":\"Search for a ladle in the unsearched locations.\",\"action\":\"open cabinet 4\",\"plan\":[\"open cabinet 4\"]}",
+          "requested_action": "open cabinet 4",
+          "validation": "",
+          "plan_version": 46,
+          "plan_remaining": [],
+          "events": [
+            "plan_exhausted"
+          ],
+          "prompt_tokens": 1871,
+          "completion_tokens": 30
+        },
+        {
+          "step": 47,
+          "thought": "Search for a ladle in unsearched locations.",
+          "action": "go to cabinet 5",
+          "observation": "You arrive at cabinet 5. The cabinet 5 is closed.",
+          "llm_called": true,
+          "trigger": "plan_exhausted",
+          "latency": 1.9279033549973974,
+          "raw_output": "{\"thought\":\"Search for a ladle in unsearched locations.\",\"action\":\"go to cabinet 5\",\"plan\":[\"go to cabinet 5\"]}",
+          "requested_action": "go to cabinet 5",
+          "validation": "",
+          "plan_version": 47,
+          "plan_remaining": [],
+          "events": [
+            "plan_exhausted"
+          ],
+          "prompt_tokens": 2040,
+          "completion_tokens": 31
+        },
+        {
+          "step": 48,
+          "thought": "Open cabinet 5 to search for a ladle.",
+          "action": "open cabinet 5",
+          "observation": "You open the cabinet 5. The cabinet 5 is open. In it, you see nothing.",
+          "llm_called": true,
+          "trigger": "plan_exhausted",
+          "latency": 1.6919965330016566,
+          "raw_output": "{\"thought\":\"Open cabinet 5 to search for a ladle.\",\"action\":\"open cabinet 5\",\"plan\":[\"open cabinet 5\"]}",
+          "requested_action": "open cabinet 5",
+          "validation": "",
+          "plan_version": 48,
+          "plan_remaining": [],
+          "events": [
+            "plan_exhausted"
+          ],
+          "prompt_tokens": 1874,
+          "completion_tokens": 29
+        },
+        {
+          "step": 49,
+          "thought": "Search for a ladle in unsearched locations.",
+          "action": "go to cabinet 6",
+          "observation": "You arrive at cabinet 6. The cabinet 6 is closed.",
+          "llm_called": true,
+          "trigger": "plan_exhausted",
+          "latency": 1.9046166209955118,
+          "raw_output": "{\"thought\":\"Search for a ladle in unsearched locations.\",\"action\":\"go to cabinet 6\",\"plan\":[\"go to cabinet 6\"]}",
+          "requested_action": "go to cabinet 6",
+          "validation": "",
+          "plan_version": 49,
+          "plan_remaining": [],
+          "events": [
+            "plan_exhausted"
+          ],
+          "prompt_tokens": 2040,
+          "completion_tokens": 31
+        },
+        {
+          "step": 50,
+          "thought": "Open cabinet 6 to search for a ladle.",
+          "action": "open cabinet 6",
+          "observation": "You open the cabinet 6. The cabinet 6 is open. In it, you see nothing.",
+          "llm_called": true,
+          "trigger": "plan_exhausted",
+          "latency": 1.68939754999883,
+          "raw_output": "{\"thought\":\"Open cabinet 6 to search for a ladle.\",\"action\":\"open cabinet 6\",\"plan\":[\"open cabinet 6\"]}",
+          "requested_action": "open cabinet 6",
+          "validation": "",
+          "plan_version": 50,
+          "plan_remaining": [],
+          "events": [
+            "plan_exhausted"
+          ],
+          "prompt_tokens": 1883,
+          "completion_tokens": 29
+        }
+      ]
+    },
+    {
+      "game_file": "/data/alfworld/json_2.1.1/valid_seen/pick_two_obj_and_place-Glassbottle-None-Shelf-1/trial_T20190907_122204_941737/game.tw-pddl",
+      "task": "find two glassbottle and put them in shelf.",
+      "steps": 50,
+      "calls": 49,
+      "validation_counts": {},
+      "tail": [
+        {
+          "step": 45,
+          "thought": "Search for a second glassbottle on unsearched locations.",
+          "action": "go to countertop 1",
+          "observation": "You arrive at countertop 1. On the countertop 1, you see a glassbottle 2, a lettuce 1, a mug 2, and a vase 2.",
+          "llm_called": true,
+          "trigger": "T4_no_progress",
+          "latency": 2.0769499269954395,
+          "raw_output": "{\"thought\":\"Search for a second glassbottle on unsearched locations.\",\"action\":\"go to countertop 1\",\"plan\":[\"go to countertop 1\"]}",
+          "requested_action": "go to countertop 1",
+          "validation": "",
+          "plan_version": 44,
+          "plan_remaining": [],
+          "events": [
+            "T4_no_progress",
+            "plan_exhausted"
+          ],
+          "prompt_tokens": 2127,
+          "completion_tokens": 35
+        },
+        {
+          "step": 46,
+          "thought": "Search for a second glassbottle since the first one is already held.",
+          "action": "go to countertop 2",
+          "observation": "You arrive at countertop 2. On the countertop 2, you see a bread 2, a fork 3, a fork 2, a houseplant 1, a lettuce 2, a pan 1, a papertowelroll 1, a pot 1, a spoon 2, and a tomato 1.",
+          "llm_called": true,
+          "trigger": "T4_no_progress",
+          "latency": 2.115671277999354,
+          "raw_output": "{\"thought\":\"Search for a second glassbottle since the first one is already held.\",\"action\":\"go to countertop 2\",\"plan\":[\"go to countertop 2\"]}",
+          "requested_action": "go to countertop 2",
+          "validation": "",
+          "plan_version": 45,
+          "plan_remaining": [],
+          "events": [
+            "T4_no_progress",
+            "plan_exhausted"
+          ],
+          "prompt_tokens": 2095,
+          "completion_tokens": 37
+        },
+        {
+          "step": 47,
+          "thought": "Search for a second glassbottle on unsearched locations.",
+          "action": "go to countertop 1",
+          "observation": "You arrive at countertop 1. On the countertop 1, you see a glassbottle 2, a lettuce 1, a mug 2, and a vase 2.",
+          "llm_called": true,
+          "trigger": "T4_no_progress",
+          "latency": 2.0784360230027232,
+          "raw_output": "{\"thought\":\"Search for a second glassbottle on unsearched locations.\",\"action\":\"go to countertop 1\",\"plan\":[\"go to countertop 1\"]}",
+          "requested_action": "go to countertop 1",
+          "validation": "",
+          "plan_version": 46,
+          "plan_remaining": [],
+          "events": [
+            "T4_no_progress",
+            "plan_exhausted"
+          ],
+          "prompt_tokens": 2127,
+          "completion_tokens": 35
+        },
+        {
+          "step": 48,
+          "thought": "Search for a second glassbottle since the first one is already held.",
+          "action": "go to countertop 2",
+          "observation": "You arrive at countertop 2. On the countertop 2, you see a bread 2, a fork 3, a fork 2, a houseplant 1, a lettuce 2, a pan 1, a papertowelroll 1, a pot 1, a spoon 2, and a tomato 1.",
+          "llm_called": true,
+          "trigger": "T4_no_progress",
+          "latency": 2.1277528409991646,
+          "raw_output": "{\"thought\":\"Search for a second glassbottle since the first one is already held.\",\"action\":\"go to countertop 2\",\"plan\":[\"go to countertop 2\"]}",
+          "requested_action": "go to countertop 2",
+          "validation": "",
+          "plan_version": 47,
+          "plan_remaining": [],
+          "events": [
+            "T4_no_progress",
+            "plan_exhausted"
+          ],
+          "prompt_tokens": 2095,
+          "completion_tokens": 37
+        },
+        {
+          "step": 49,
+          "thought": "Search for a second glassbottle on unsearched locations.",
+          "action": "go to countertop 3",
+          "observation": "You arrive at countertop 3. On the countertop 3, you see a apple 2, a book 1, a bread 1, a butterknife 1, a fork 1, a knife 3, a knife 2, a knife 1, a lettuce 3, a peppershaker 1, a plate 3, a spoon 1, and a statue 2.",
+          "llm_called": true,
+          "trigger": "T4_no_progress",
+          "latency": 2.073073675004707,
+          "raw_output": "{\"thought\":\"Search for a second glassbottle on unsearched locations.\",\"action\":\"go to countertop 3\",\"plan\":[\"go to countertop 3\"]}",
+          "requested_action": "go to countertop 3",
+          "validation": "",
+          "plan_version": 48,
+          "plan_remaining": [],
+          "events": [
+            "T4_no_progress",
+            "plan_exhausted"
+          ],
+          "prompt_tokens": 2127,
+          "completion_tokens": 35
+        },
+        {
+          "step": 50,
+          "thought": "Search for a second glassbottle since the first one is already held.",
+          "action": "go to countertop 1",
+          "observation": "You arrive at countertop 1. On the countertop 1, you see a glassbottle 2, a lettuce 1, a mug 2, and a vase 2.",
+          "llm_called": true,
+          "trigger": "T4_no_progress",
+          "latency": 2.180461803000071,
+          "raw_output": "{\"thought\":\"Search for a second glassbottle since the first one is already held.\",\"action\":\"go to countertop 1\",\"plan\":[\"go to countertop 1\"]}",
+          "requested_action": "go to countertop 1",
+          "validation": "",
+          "plan_version": 49,
+          "plan_remaining": [],
+          "events": [
+            "T4_no_progress",
+            "plan_exhausted"
+          ],
+          "prompt_tokens": 2185,
+          "completion_tokens": 37
+        }
+      ]
+    },
+    {
+      "game_file": "/data/alfworld/json_2.1.1/valid_seen/pick_cool_then_place_in_recep-Lettuce-None-CounterTop-11/trial_T20190908_222555_651605/game.tw-pddl",
+      "task": "put a cool lettuce in countertop.",
+      "steps": 50,
+      "calls": 48,
+      "validation_counts": {},
+      "tail": [
+        {
+          "step": 45,
+          "thought": "Cool means fridge, not microwave or sink.",
+          "action": "go to fridge 1",
+          "observation": "You arrive at fridge 1. The fridge 1 is open. In it, you see a bowl 2, a bowl 1, a cup 2, a cup 1, a egg 1, a plate 1, and a tomato 1.",
+          "llm_called": true,
+          "trigger": "T4_no_progress",
+          "latency": 2.6893883049997385,
+          "raw_output": "{\"thought\":\"Cool means fridge, not microwave or sink.\",\"action\":\"go to fridge 1\",\"plan\":[\"go to fridge 1\",\"cool lettuce 1 with fridge 1\",\"go to countertop 1\",\"move lettuce 1 to countertop 1\"]}",
+          "requested_action": "go to fridge 1",
+          "validation": "",
+          "plan_version": 43,
+          "plan_remaining": [
+            "cool lettuce 1 with fridge 1",
+            "go to countertop 1",
+            "move lettuce 1 to countertop 1"
+          ],
+          "events": [
+            "T4_no_progress",
+            "plan_exhausted"
+          ],
+          "prompt_tokens": 1994,
+          "completion_tokens": 55
+        },
+        {
+          "step": 46,
+          "thought": "Cool the held lettuce then deliver it.",
+          "action": "go to sinkbasin 1",
+          "observation": "You arrive at sinkbasin 1. On the sinkbasin 1, you see a apple 1.",
+          "llm_called": true,
+          "trigger": "T4_no_progress",
+          "latency": 2.9591110039982595,
+          "raw_output": "{\"thought\":\"Cool the held lettuce then deliver it.\",\"action\":\"go to sinkbasin 1\",\"plan\":[\"go to sinkbasin 1\",\"cool lettuce 1 with sinkbasin 1\",\"go to countertop 3\",\"move lettuce 1 to countertop 3\"]}",
+          "requested_action": "go to sinkbasin 1",
+          "validation": "",
+          "plan_version": 44,
+          "plan_remaining": [
+            "cool lettuce 1 with sinkbasin 1",
+            "go to countertop 3",
+            "move lettuce 1 to countertop 3"
+          ],
+          "events": [
+            "T4_no_progress",
+            "T5_not_admissible"
+          ],
+          "prompt_tokens": 2007,
+          "completion_tokens": 60
+        },
+        {
+          "step": 47,
+          "thought": "Cool means fridge, not microwave or sink.",
+          "action": "go to fridge 1",
+          "observation": "You arrive at fridge 1. The fridge 1 is open. In it, you see a bowl 2, a bowl 1, a cup 2, a cup 1, a egg 1, a plate 1, and a tomato 1.",
+          "llm_called": true,
+          "trigger": "T4_no_progress",
+          "latency": 2.666953050000302,
+          "raw_output": "{\"thought\":\"Cool means fridge, not microwave or sink.\",\"action\":\"go to fridge 1\",\"plan\":[\"go to fridge 1\",\"cool lettuce 1 with fridge 1\",\"go to countertop 3\",\"move lettuce 1 to countertop 3\"]}",
+          "requested_action": "go to fridge 1",
+          "validation": "",
+          "plan_version": 45,
+          "plan_remaining": [
+            "cool lettuce 1 with fridge 1",
+            "go to countertop 3",
+            "move lettuce 1 to countertop 3"
+          ],
+          "events": [
+            "T4_no_progress",
+            "T5_not_admissible"
+          ],
+          "prompt_tokens": 1942,
+          "completion_tokens": 55
+        },
+        {
+          "step": 48,
+          "thought": "Cool the held lettuce then deliver it.",
+          "action": "go to sinkbasin 1",
+          "observation": "You arrive at sinkbasin 1. On the sinkbasin 1, you see a apple 1.",
+          "llm_called": true,
+          "trigger": "T4_no_progress",
+          "latency": 2.9687102219977533,
+          "raw_output": "{\"thought\":\"Cool the held lettuce then deliver it.\",\"action\":\"go to sinkbasin 1\",\"plan\":[\"go to sinkbasin 1\",\"cool lettuce 1 with sinkbasin 1\",\"go to countertop 3\",\"move lettuce 1 to countertop 3\"]}",
+          "requested_action": "go to sinkbasin 1",
+          "validation": "",
+          "plan_version": 46,
+          "plan_remaining": [
+            "cool lettuce 1 with sinkbasin 1",
+            "go to countertop 3",
+            "move lettuce 1 to countertop 3"
+          ],
+          "events": [
+            "T4_no_progress",
+            "T5_not_admissible"
+          ],
+          "prompt_tokens": 2007,
+          "completion_tokens": 60
+        },
+        {
+          "step": 49,
+          "thought": "The target lettuce is on countertop 3, I need to take it and cool it before placing it on the countertop.",
+          "action": "go to countertop 3",
+          "observation": "You arrive at countertop 3. On the countertop 3, you see a bread 1, a butterknife 2, a dishsponge 1, a fork 1, a lettuce 1, a plate 3, a sink 1, a spatula 2, and a spoon 2.",
+          "llm_called": true,
+          "trigger": "T4_no_progress",
+          "latency": 3.757576211995911,
+          "raw_output": "{\"thought\":\"The target lettuce is on countertop 3, I need to take it and cool it before placing it on the countertop.\",\"action\":\"go to countertop 3\",\"plan\":[\"go to countertop 3\",\"take lettuce 1 from countertop 3\",\"go to fridge 1\",\"open fridge 1\",\"cool lettuce 1 with fridge 1\",\"go to countertop 1\"]}",
+          "requested_action": "go to countertop 3",
+          "validation": "",
+          "plan_version": 47,
+          "plan_remaining": [
+            "take lettuce 1 from countertop 3",
+            "go to fridge 1",
+            "open fridge 1",
+            "cool lettuce 1 with fridge 1",
+            "go to countertop 1"
+          ],
+          "events": [
+            "T4_no_progress",
+            "T5_not_admissible"
+          ],
+          "prompt_tokens": 1942,
+          "completion_tokens": 85
+        },
+        {
+          "step": 50,
+          "thought": "Cool the held lettuce then deliver it to the countertop.",
+          "action": "go to fridge 1",
+          "observation": "You arrive at fridge 1. The fridge 1 is open. In it, you see a bowl 2, a bowl 1, a cup 2, a cup 1, a egg 1, a plate 1, and a tomato 1.",
+          "llm_called": true,
+          "trigger": "T4_no_progress",
+          "latency": 2.8477962980032316,
+          "raw_output": "{\"thought\":\"Cool the held lettuce then deliver it to the countertop.\",\"action\":\"go to fridge 1\",\"plan\":[\"go to fridge 1\",\"cool lettuce 1 with fridge 1\",\"go to countertop 3\",\"move lettuce 1 to countertop 3\"]}",
+          "requested_action": "go to fridge 1",
+          "validation": "",
+          "plan_version": 48,
+          "plan_remaining": [
+            "cool lettuce 1 with fridge 1",
+            "go to countertop 3",
+            "move lettuce 1 to countertop 3"
+          ],
+          "events": [
+            "T4_no_progress"
+          ],
+          "prompt_tokens": 2035,
+          "completion_tokens": 58
+        }
+      ]
+    }
+  ],
+  "without_target_discovery": [
+    {
+      "game_file": "/data/alfworld/json_2.1.1/valid_seen/pick_clean_then_place_in_recep-Ladle-None-DiningTable-16/trial_T20190909_183724_205399/game.tw-pddl",
+      "task": "put a clean ladle in diningtable.",
+      "steps": 50,
+      "calls": 50,
+      "validation_counts": {},
+      "tail": [
+        {
+          "step": 45,
+          "thought": "Search for a ladle in unsearched locations.",
+          "action": "go to cabinet 4",
+          "observation": "You arrive at cabinet 4. The cabinet 4 is closed.",
+          "llm_called": true,
+          "trigger": "T5_not_admissible",
+          "latency": 1.8878772630050662,
+          "raw_output": "{\"thought\":\"Search for a ladle in unsearched locations.\",\"action\":\"go to cabinet 4\",\"plan\":[\"go to cabinet 4\"]}",
+          "requested_action": "go to cabinet 4",
+          "validation": "",
+          "plan_version": 45,
+          "plan_remaining": [],
+          "events": [
+            "T5_not_admissible"
+          ],
+          "prompt_tokens": 2061,
+          "completion_tokens": 31
+        },
+        {
+          "step": 46,
+          "thought": "Search for a ladle in the unsearched locations.",
+          "action": "open cabinet 4",
+          "observation": "You open the cabinet 4. The cabinet 4 is open. In it, you see nothing.",
+          "llm_called": true,
+          "trigger": "plan_exhausted",
+          "latency": 1.6952782789958292,
+          "raw_output": "{\"thought\":\"Search for a ladle in the unsearched locations.\",\"action\":\"open cabinet 4\",\"plan\":[\"open cabinet 4\"]}",
+          "requested_action": "open cabinet 4",
+          "validation": "",
+          "plan_version": 46,
+          "plan_remaining": [],
+          "events": [
+            "plan_exhausted"
+          ],
+          "prompt_tokens": 1871,
+          "completion_tokens": 30
+        },
+        {
+          "step": 47,
+          "thought": "Search for a ladle in unsearched locations.",
+          "action": "go to cabinet 5",
+          "observation": "You arrive at cabinet 5. The cabinet 5 is closed.",
+          "llm_called": true,
+          "trigger": "plan_exhausted",
+          "latency": 8.626891895997687,
+          "raw_output": "{\"thought\":\"Search for a ladle in unsearched locations.\",\"action\":\"go to cabinet 5\",\"plan\":[\"go to cabinet 5\"]}",
+          "requested_action": "go to cabinet 5",
+          "validation": "",
+          "plan_version": 47,
+          "plan_remaining": [],
+          "events": [
+            "plan_exhausted"
+          ],
+          "prompt_tokens": 2040,
+          "completion_tokens": 31
+        },
+        {
+          "step": 48,
+          "thought": "Open cabinet 5 to search for a ladle.",
+          "action": "open cabinet 5",
+          "observation": "You open the cabinet 5. The cabinet 5 is open. In it, you see nothing.",
+          "llm_called": true,
+          "trigger": "plan_exhausted",
+          "latency": 3.7579149619996315,
+          "raw_output": "{\"thought\":\"Open cabinet 5 to search for a ladle.\",\"action\":\"open cabinet 5\",\"plan\":[\"open cabinet 5\"]}",
+          "requested_action": "open cabinet 5",
+          "validation": "",
+          "plan_version": 48,
+          "plan_remaining": [],
+          "events": [
+            "plan_exhausted"
+          ],
+          "prompt_tokens": 1874,
+          "completion_tokens": 29
+        },
+        {
+          "step": 49,
+          "thought": "Search for a ladle in unsearched locations.",
+          "action": "go to cabinet 6",
+          "observation": "You arrive at cabinet 6. The cabinet 6 is closed.",
+          "llm_called": true,
+          "trigger": "plan_exhausted",
+          "latency": 3.113950777995342,
+          "raw_output": "{\"thought\":\"Search for a ladle in unsearched locations.\",\"action\":\"go to cabinet 6\",\"plan\":[\"go to cabinet 6\"]}",
+          "requested_action": "go to cabinet 6",
+          "validation": "",
+          "plan_version": 49,
+          "plan_remaining": [],
+          "events": [
+            "plan_exhausted"
+          ],
+          "prompt_tokens": 2040,
+          "completion_tokens": 31
+        },
+        {
+          "step": 50,
+          "thought": "Open cabinet 6 to search for a ladle.",
+          "action": "open cabinet 6",
+          "observation": "You open the cabinet 6. The cabinet 6 is open. In it, you see nothing.",
+          "llm_called": true,
+          "trigger": "plan_exhausted",
+          "latency": 2.4682007470037206,
+          "raw_output": "{\"thought\":\"Open cabinet 6 to search for a ladle.\",\"action\":\"open cabinet 6\",\"plan\":[\"open cabinet 6\"]}",
+          "requested_action": "open cabinet 6",
+          "validation": "",
+          "plan_version": 50,
+          "plan_remaining": [],
+          "events": [
+            "plan_exhausted"
+          ],
+          "prompt_tokens": 1883,
+          "completion_tokens": 29
+        }
+      ]
+    },
+    {
+      "game_file": "/data/alfworld/json_2.1.1/valid_seen/pick_two_obj_and_place-Glassbottle-None-Shelf-1/trial_T20190907_122204_941737/game.tw-pddl",
+      "task": "find two glassbottle and put them in shelf.",
+      "steps": 50,
+      "calls": 49,
+      "validation_counts": {},
+      "tail": [
+        {
+          "step": 45,
+          "thought": "Search for a second glassbottle on unsearched locations.",
+          "action": "go to countertop 1",
+          "observation": "You arrive at countertop 1. On the countertop 1, you see a glassbottle 2, a lettuce 1, a mug 2, and a vase 2.",
+          "llm_called": true,
+          "trigger": "T4_no_progress",
+          "latency": 2.071278228002484,
+          "raw_output": "{\"thought\":\"Search for a second glassbottle on unsearched locations.\",\"action\":\"go to countertop 1\",\"plan\":[\"go to countertop 1\"]}",
+          "requested_action": "go to countertop 1",
+          "validation": "",
+          "plan_version": 44,
+          "plan_remaining": [],
+          "events": [
+            "T4_no_progress",
+            "plan_exhausted"
+          ],
+          "prompt_tokens": 2127,
+          "completion_tokens": 35
+        },
+        {
+          "step": 46,
+          "thought": "Search for a second glassbottle since the first one is already held.",
+          "action": "go to countertop 2",
+          "observation": "You arrive at countertop 2. On the countertop 2, you see a bread 2, a fork 3, a fork 2, a houseplant 1, a lettuce 2, a pan 1, a papertowelroll 1, a pot 1, a spoon 2, and a tomato 1.",
+          "llm_called": true,
+          "trigger": "T4_no_progress",
+          "latency": 2.0994867119952687,
+          "raw_output": "{\"thought\":\"Search for a second glassbottle since the first one is already held.\",\"action\":\"go to countertop 2\",\"plan\":[\"go to countertop 2\"]}",
+          "requested_action": "go to countertop 2",
+          "validation": "",
+          "plan_version": 45,
+          "plan_remaining": [],
+          "events": [
+            "T4_no_progress",
+            "plan_exhausted"
+          ],
+          "prompt_tokens": 2095,
+          "completion_tokens": 37
+        },
+        {
+          "step": 47,
+          "thought": "Search for a second glassbottle on unsearched locations.",
+          "action": "go to countertop 1",
+          "observation": "You arrive at countertop 1. On the countertop 1, you see a glassbottle 2, a lettuce 1, a mug 2, and a vase 2.",
+          "llm_called": true,
+          "trigger": "T4_no_progress",
+          "latency": 2.075783259999298,
+          "raw_output": "{\"thought\":\"Search for a second glassbottle on unsearched locations.\",\"action\":\"go to countertop 1\",\"plan\":[\"go to countertop 1\"]}",
+          "requested_action": "go to countertop 1",
+          "validation": "",
+          "plan_version": 46,
+          "plan_remaining": [],
+          "events": [
+            "T4_no_progress",
+            "plan_exhausted"
+          ],
+          "prompt_tokens": 2127,
+          "completion_tokens": 35
+        },
+        {
+          "step": 48,
+          "thought": "Search for a second glassbottle since the first one is already held.",
+          "action": "go to countertop 2",
+          "observation": "You arrive at countertop 2. On the countertop 2, you see a bread 2, a fork 3, a fork 2, a houseplant 1, a lettuce 2, a pan 1, a papertowelroll 1, a pot 1, a spoon 2, and a tomato 1.",
+          "llm_called": true,
+          "trigger": "T4_no_progress",
+          "latency": 2.098033497997676,
+          "raw_output": "{\"thought\":\"Search for a second glassbottle since the first one is already held.\",\"action\":\"go to countertop 2\",\"plan\":[\"go to countertop 2\"]}",
+          "requested_action": "go to countertop 2",
+          "validation": "",
+          "plan_version": 47,
+          "plan_remaining": [],
+          "events": [
+            "T4_no_progress",
+            "plan_exhausted"
+          ],
+          "prompt_tokens": 2095,
+          "completion_tokens": 37
+        },
+        {
+          "step": 49,
+          "thought": "Search for a second glassbottle on unsearched locations.",
+          "action": "go to countertop 3",
+          "observation": "You arrive at countertop 3. On the countertop 3, you see a apple 2, a book 1, a bread 1, a butterknife 1, a fork 1, a knife 3, a knife 2, a knife 1, a lettuce 3, a peppershaker 1, a plate 3, a spoon 1, and a statue 2.",
+          "llm_called": true,
+          "trigger": "T4_no_progress",
+          "latency": 2.0617896300027496,
+          "raw_output": "{\"thought\":\"Search for a second glassbottle on unsearched locations.\",\"action\":\"go to countertop 3\",\"plan\":[\"go to countertop 3\"]}",
+          "requested_action": "go to countertop 3",
+          "validation": "",
+          "plan_version": 48,
+          "plan_remaining": [],
+          "events": [
+            "T4_no_progress",
+            "plan_exhausted"
+          ],
+          "prompt_tokens": 2127,
+          "completion_tokens": 35
+        },
+        {
+          "step": 50,
+          "thought": "Search for a second glassbottle since the first one is already held.",
+          "action": "go to countertop 1",
+          "observation": "You arrive at countertop 1. On the countertop 1, you see a glassbottle 2, a lettuce 1, a mug 2, and a vase 2.",
+          "llm_called": true,
+          "trigger": "T4_no_progress",
+          "latency": 2.197352821000095,
+          "raw_output": "{\"thought\":\"Search for a second glassbottle since the first one is already held.\",\"action\":\"go to countertop 1\",\"plan\":[\"go to countertop 1\"]}",
+          "requested_action": "go to countertop 1",
+          "validation": "",
+          "plan_version": 49,
+          "plan_remaining": [],
+          "events": [
+            "T4_no_progress",
+            "plan_exhausted"
+          ],
+          "prompt_tokens": 2185,
+          "completion_tokens": 37
+        }
+      ]
+    },
+    {
+      "game_file": "/data/alfworld/json_2.1.1/valid_seen/pick_cool_then_place_in_recep-Lettuce-None-CounterTop-11/trial_T20190908_222555_651605/game.tw-pddl",
+      "task": "put a cool lettuce in countertop.",
+      "steps": 50,
+      "calls": 48,
+      "validation_counts": {},
+      "tail": [
+        {
+          "step": 45,
+          "thought": "Cool means fridge, not microwave or sink.",
+          "action": "go to fridge 1",
+          "observation": "You arrive at fridge 1. The fridge 1 is open. In it, you see a bowl 2, a bowl 1, a cup 2, a cup 1, a egg 1, a plate 1, and a tomato 1.",
+          "llm_called": true,
+          "trigger": "T4_no_progress",
+          "latency": 2.6527611469937256,
+          "raw_output": "{\"thought\":\"Cool means fridge, not microwave or sink.\",\"action\":\"go to fridge 1\",\"plan\":[\"go to fridge 1\",\"cool lettuce 1 with fridge 1\",\"go to countertop 1\",\"move lettuce 1 to countertop 1\"]}",
+          "requested_action": "go to fridge 1",
+          "validation": "",
+          "plan_version": 43,
+          "plan_remaining": [
+            "cool lettuce 1 with fridge 1",
+            "go to countertop 1",
+            "move lettuce 1 to countertop 1"
+          ],
+          "events": [
+            "T4_no_progress",
+            "plan_exhausted"
+          ],
+          "prompt_tokens": 1994,
+          "completion_tokens": 55
+        },
+        {
+          "step": 46,
+          "thought": "Cool the held lettuce then deliver it.",
+          "action": "go to sinkbasin 1",
+          "observation": "You arrive at sinkbasin 1. On the sinkbasin 1, you see a apple 1.",
+          "llm_called": true,
+          "trigger": "T4_no_progress",
+          "latency": 2.9981084510000073,
+          "raw_output": "{\"thought\":\"Cool the held lettuce then deliver it.\",\"action\":\"go to sinkbasin 1\",\"plan\":[\"go to sinkbasin 1\",\"cool lettuce 1 with sinkbasin 1\",\"go to countertop 3\",\"move lettuce 1 to countertop 3\"]}",
+          "requested_action": "go to sinkbasin 1",
+          "validation": "",
+          "plan_version": 44,
+          "plan_remaining": [
+            "cool lettuce 1 with sinkbasin 1",
+            "go to countertop 3",
+            "move lettuce 1 to countertop 3"
+          ],
+          "events": [
+            "T4_no_progress",
+            "T5_not_admissible"
+          ],
+          "prompt_tokens": 2007,
+          "completion_tokens": 60
+        },
+        {
+          "step": 47,
+          "thought": "Cool means fridge, not microwave or sink.",
+          "action": "go to fridge 1",
+          "observation": "You arrive at fridge 1. The fridge 1 is open. In it, you see a bowl 2, a bowl 1, a cup 2, a cup 1, a egg 1, a plate 1, and a tomato 1.",
+          "llm_called": true,
+          "trigger": "T4_no_progress",
+          "latency": 2.6268084490002366,
+          "raw_output": "{\"thought\":\"Cool means fridge, not microwave or sink.\",\"action\":\"go to fridge 1\",\"plan\":[\"go to fridge 1\",\"cool lettuce 1 with fridge 1\",\"go to countertop 3\",\"move lettuce 1 to countertop 3\"]}",
+          "requested_action": "go to fridge 1",
+          "validation": "",
+          "plan_version": 45,
+          "plan_remaining": [
+            "cool lettuce 1 with fridge 1",
+            "go to countertop 3",
+            "move lettuce 1 to countertop 3"
+          ],
+          "events": [
+            "T4_no_progress",
+            "T5_not_admissible"
+          ],
+          "prompt_tokens": 1942,
+          "completion_tokens": 55
+        },
+        {
+          "step": 48,
+          "thought": "Cool the held lettuce then deliver it.",
+          "action": "go to sinkbasin 1",
+          "observation": "You arrive at sinkbasin 1. On the sinkbasin 1, you see a apple 1.",
+          "llm_called": true,
+          "trigger": "T4_no_progress",
+          "latency": 2.9493564410004183,
+          "raw_output": "{\"thought\":\"Cool the held lettuce then deliver it.\",\"action\":\"go to sinkbasin 1\",\"plan\":[\"go to sinkbasin 1\",\"cool lettuce 1 with sinkbasin 1\",\"go to countertop 3\",\"move lettuce 1 to countertop 3\"]}",
+          "requested_action": "go to sinkbasin 1",
+          "validation": "",
+          "plan_version": 46,
+          "plan_remaining": [
+            "cool lettuce 1 with sinkbasin 1",
+            "go to countertop 3",
+            "move lettuce 1 to countertop 3"
+          ],
+          "events": [
+            "T4_no_progress",
+            "T5_not_admissible"
+          ],
+          "prompt_tokens": 2007,
+          "completion_tokens": 60
+        },
+        {
+          "step": 49,
+          "thought": "The target lettuce is on countertop 3, I need to take it and cool it before placing it on the countertop.",
+          "action": "go to countertop 3",
+          "observation": "You arrive at countertop 3. On the countertop 3, you see a bread 1, a butterknife 2, a dishsponge 1, a fork 1, a lettuce 1, a plate 3, a sink 1, a spatula 2, and a spoon 2.",
+          "llm_called": true,
+          "trigger": "T4_no_progress",
+          "latency": 3.814622475998476,
+          "raw_output": "{\"thought\":\"The target lettuce is on countertop 3, I need to take it and cool it before placing it on the countertop.\",\"action\":\"go to countertop 3\",\"plan\":[\"go to countertop 3\",\"take lettuce 1 from countertop 3\",\"go to fridge 1\",\"open fridge 1\",\"cool lettuce 1 with fridge 1\",\"go to countertop 1\"]}",
+          "requested_action": "go to countertop 3",
+          "validation": "",
+          "plan_version": 47,
+          "plan_remaining": [
+            "take lettuce 1 from countertop 3",
+            "go to fridge 1",
+            "open fridge 1",
+            "cool lettuce 1 with fridge 1",
+            "go to countertop 1"
+          ],
+          "events": [
+            "T4_no_progress",
+            "T5_not_admissible"
+          ],
+          "prompt_tokens": 1942,
+          "completion_tokens": 85
+        },
+        {
+          "step": 50,
+          "thought": "Cool the held lettuce then deliver it to the countertop.",
+          "action": "go to fridge 1",
+          "observation": "You arrive at fridge 1. The fridge 1 is open. In it, you see a bowl 2, a bowl 1, a cup 2, a cup 1, a egg 1, a plate 1, and a tomato 1.",
+          "llm_called": true,
+          "trigger": "T4_no_progress",
+          "latency": 2.7983844769987627,
+          "raw_output": "{\"thought\":\"Cool the held lettuce then deliver it to the countertop.\",\"action\":\"go to fridge 1\",\"plan\":[\"go to fridge 1\",\"cool lettuce 1 with fridge 1\",\"go to countertop 3\",\"move lettuce 1 to countertop 3\"]}",
+          "requested_action": "go to fridge 1",
+          "validation": "",
+          "plan_version": 48,
+          "plan_remaining": [
+            "cool lettuce 1 with fridge 1",
+            "go to countertop 3",
+            "move lettuce 1 to countertop 3"
+          ],
+          "events": [
+            "T4_no_progress"
+          ],
+          "prompt_tokens": 2035,
+          "completion_tokens": 58
+        }
+      ]
+    }
+  ],
+  "without_no_progress": [
+    {
+      "game_file": "/data/alfworld/json_2.1.1/valid_seen/pick_clean_then_place_in_recep-Ladle-None-DiningTable-16/trial_T20190909_183724_205399/game.tw-pddl",
+      "task": "put a clean ladle in diningtable.",
+      "steps": 50,
+      "calls": 50,
+      "validation_counts": {},
+      "tail": [
+        {
+          "step": 45,
+          "thought": "Search for a ladle in unsearched locations.",
+          "action": "go to cabinet 4",
+          "observation": "You arrive at cabinet 4. The cabinet 4 is closed.",
+          "llm_called": true,
+          "trigger": "T5_not_admissible",
+          "latency": 1.875169769002241,
+          "raw_output": "{\"thought\":\"Search for a ladle in unsearched locations.\",\"action\":\"go to cabinet 4\",\"plan\":[\"go to cabinet 4\"]}",
+          "requested_action": "go to cabinet 4",
+          "validation": "",
+          "plan_version": 45,
+          "plan_remaining": [],
+          "events": [
+            "T5_not_admissible"
+          ],
+          "prompt_tokens": 2061,
+          "completion_tokens": 31
+        },
+        {
+          "step": 46,
+          "thought": "Search for a ladle in the unsearched locations.",
+          "action": "open cabinet 4",
+          "observation": "You open the cabinet 4. The cabinet 4 is open. In it, you see nothing.",
+          "llm_called": true,
+          "trigger": "plan_exhausted",
+          "latency": 1.69630475500162,
+          "raw_output": "{\"thought\":\"Search for a ladle in the unsearched locations.\",\"action\":\"open cabinet 4\",\"plan\":[\"open cabinet 4\"]}",
+          "requested_action": "open cabinet 4",
+          "validation": "",
+          "plan_version": 46,
+          "plan_remaining": [],
+          "events": [
+            "plan_exhausted"
+          ],
+          "prompt_tokens": 1871,
+          "completion_tokens": 30
+        },
+        {
+          "step": 47,
+          "thought": "Search for a ladle in unsearched locations.",
+          "action": "go to cabinet 5",
+          "observation": "You arrive at cabinet 5. The cabinet 5 is closed.",
+          "llm_called": true,
+          "trigger": "plan_exhausted",
+          "latency": 1.8661207089971867,
+          "raw_output": "{\"thought\":\"Search for a ladle in unsearched locations.\",\"action\":\"go to cabinet 5\",\"plan\":[\"go to cabinet 5\"]}",
+          "requested_action": "go to cabinet 5",
+          "validation": "",
+          "plan_version": 47,
+          "plan_remaining": [],
+          "events": [
+            "plan_exhausted"
+          ],
+          "prompt_tokens": 2040,
+          "completion_tokens": 31
+        },
+        {
+          "step": 48,
+          "thought": "Open cabinet 5 to search for a ladle.",
+          "action": "open cabinet 5",
+          "observation": "You open the cabinet 5. The cabinet 5 is open. In it, you see nothing.",
+          "llm_called": true,
+          "trigger": "plan_exhausted",
+          "latency": 1.6776273450013832,
+          "raw_output": "{\"thought\":\"Open cabinet 5 to search for a ladle.\",\"action\":\"open cabinet 5\",\"plan\":[\"open cabinet 5\"]}",
+          "requested_action": "open cabinet 5",
+          "validation": "",
+          "plan_version": 48,
+          "plan_remaining": [],
+          "events": [
+            "plan_exhausted"
+          ],
+          "prompt_tokens": 1874,
+          "completion_tokens": 29
+        },
+        {
+          "step": 49,
+          "thought": "Search for a ladle in unsearched locations.",
+          "action": "go to cabinet 6",
+          "observation": "You arrive at cabinet 6. The cabinet 6 is closed.",
+          "llm_called": true,
+          "trigger": "plan_exhausted",
+          "latency": 1.8882090219995007,
+          "raw_output": "{\"thought\":\"Search for a ladle in unsearched locations.\",\"action\":\"go to cabinet 6\",\"plan\":[\"go to cabinet 6\"]}",
+          "requested_action": "go to cabinet 6",
+          "validation": "",
+          "plan_version": 49,
+          "plan_remaining": [],
+          "events": [
+            "plan_exhausted"
+          ],
+          "prompt_tokens": 2040,
+          "completion_tokens": 31
+        },
+        {
+          "step": 50,
+          "thought": "Open cabinet 6 to search for a ladle.",
+          "action": "open cabinet 6",
+          "observation": "You open the cabinet 6. The cabinet 6 is open. In it, you see nothing.",
+          "llm_called": true,
+          "trigger": "plan_exhausted",
+          "latency": 1.6729534629994305,
+          "raw_output": "{\"thought\":\"Open cabinet 6 to search for a ladle.\",\"action\":\"open cabinet 6\",\"plan\":[\"open cabinet 6\"]}",
+          "requested_action": "open cabinet 6",
+          "validation": "",
+          "plan_version": 50,
+          "plan_remaining": [],
+          "events": [
+            "plan_exhausted"
+          ],
+          "prompt_tokens": 1883,
+          "completion_tokens": 29
+        }
+      ]
+    },
+    {
+      "game_file": "/data/alfworld/json_2.1.1/valid_seen/pick_two_obj_and_place-Glassbottle-None-Shelf-1/trial_T20190907_122204_941737/game.tw-pddl",
+      "task": "find two glassbottle and put them in shelf.",
+      "steps": 50,
+      "calls": 49,
+      "validation_counts": {},
+      "tail": [
+        {
+          "step": 45,
+          "thought": "Search for a second glassbottle on unsearched locations.",
+          "action": "go to countertop 1",
+          "observation": "You arrive at countertop 1. On the countertop 1, you see a glassbottle 2, a lettuce 1, a mug 2, and a vase 2.",
+          "llm_called": true,
+          "trigger": "plan_exhausted",
+          "latency": 2.088801855999918,
+          "raw_output": "{\"thought\":\"Search for a second glassbottle on unsearched locations.\",\"action\":\"go to countertop 1\",\"plan\":[\"go to countertop 1\"]}",
+          "requested_action": "go to countertop 1",
+          "validation": "",
+          "plan_version": 44,
+          "plan_remaining": [],
+          "events": [
+            "plan_exhausted"
+          ],
+          "prompt_tokens": 2127,
+          "completion_tokens": 35
+        },
+        {
+          "step": 46,
+          "thought": "Search for a second glassbottle since the first one is already held.",
+          "action": "go to countertop 2",
+          "observation": "You arrive at countertop 2. On the countertop 2, you see a bread 2, a fork 3, a fork 2, a houseplant 1, a lettuce 2, a pan 1, a papertowelroll 1, a pot 1, a spoon 2, and a tomato 1.",
+          "llm_called": true,
+          "trigger": "plan_exhausted",
+          "latency": 2.140267689996108,
+          "raw_output": "{\"thought\":\"Search for a second glassbottle since the first one is already held.\",\"action\":\"go to countertop 2\",\"plan\":[\"go to countertop 2\"]}",
+          "requested_action": "go to countertop 2",
+          "validation": "",
+          "plan_version": 45,
+          "plan_remaining": [],
+          "events": [
+            "plan_exhausted"
+          ],
+          "prompt_tokens": 2095,
+          "completion_tokens": 37
+        },
+        {
+          "step": 47,
+          "thought": "Search for a second glassbottle on unsearched locations.",
+          "action": "go to countertop 1",
+          "observation": "You arrive at countertop 1. On the countertop 1, you see a glassbottle 2, a lettuce 1, a mug 2, and a vase 2.",
+          "llm_called": true,
+          "trigger": "plan_exhausted",
+          "latency": 2.0868490760040004,
+          "raw_output": "{\"thought\":\"Search for a second glassbottle on unsearched locations.\",\"action\":\"go to countertop 1\",\"plan\":[\"go to countertop 1\"]}",
+          "requested_action": "go to countertop 1",
+          "validation": "",
+          "plan_version": 46,
+          "plan_remaining": [],
+          "events": [
+            "plan_exhausted"
+          ],
+          "prompt_tokens": 2127,
+          "completion_tokens": 35
+        },
+        {
+          "step": 48,
+          "thought": "Search for a second glassbottle since the first one is already held.",
+          "action": "go to countertop 2",
+          "observation": "You arrive at countertop 2. On the countertop 2, you see a bread 2, a fork 3, a fork 2, a houseplant 1, a lettuce 2, a pan 1, a papertowelroll 1, a pot 1, a spoon 2, and a tomato 1.",
+          "llm_called": true,
+          "trigger": "plan_exhausted",
+          "latency": 2.1308206929970765,
+          "raw_output": "{\"thought\":\"Search for a second glassbottle since the first one is already held.\",\"action\":\"go to countertop 2\",\"plan\":[\"go to countertop 2\"]}",
+          "requested_action": "go to countertop 2",
+          "validation": "",
+          "plan_version": 47,
+          "plan_remaining": [],
+          "events": [
+            "plan_exhausted"
+          ],
+          "prompt_tokens": 2095,
+          "completion_tokens": 37
+        },
+        {
+          "step": 49,
+          "thought": "Search for a second glassbottle on unsearched locations.",
+          "action": "go to countertop 3",
+          "observation": "You arrive at countertop 3. On the countertop 3, you see a apple 2, a book 1, a bread 1, a butterknife 1, a fork 1, a knife 3, a knife 2, a knife 1, a lettuce 3, a peppershaker 1, a plate 3, a spoon 1, and a statue 2.",
+          "llm_called": true,
+          "trigger": "plan_exhausted",
+          "latency": 2.0973588890046813,
+          "raw_output": "{\"thought\":\"Search for a second glassbottle on unsearched locations.\",\"action\":\"go to countertop 3\",\"plan\":[\"go to countertop 3\"]}",
+          "requested_action": "go to countertop 3",
+          "validation": "",
+          "plan_version": 48,
+          "plan_remaining": [],
+          "events": [
+            "plan_exhausted"
+          ],
+          "prompt_tokens": 2127,
+          "completion_tokens": 35
+        },
+        {
+          "step": 50,
+          "thought": "Search for a second glassbottle since the first one is already held.",
+          "action": "go to countertop 1",
+          "observation": "You arrive at countertop 1. On the countertop 1, you see a glassbottle 2, a lettuce 1, a mug 2, and a vase 2.",
+          "llm_called": true,
+          "trigger": "plan_exhausted",
+          "latency": 2.197385084000416,
+          "raw_output": "{\"thought\":\"Search for a second glassbottle since the first one is already held.\",\"action\":\"go to countertop 1\",\"plan\":[\"go to countertop 1\"]}",
+          "requested_action": "go to countertop 1",
+          "validation": "",
+          "plan_version": 49,
+          "plan_remaining": [],
+          "events": [
+            "plan_exhausted"
+          ],
+          "prompt_tokens": 2185,
+          "completion_tokens": 37
+        }
+      ]
+    },
+    {
+      "game_file": "/data/alfworld/json_2.1.1/valid_seen/pick_cool_then_place_in_recep-Lettuce-None-CounterTop-11/trial_T20190908_222555_651605/game.tw-pddl",
+      "task": "put a cool lettuce in countertop.",
+      "steps": 50,
+      "calls": 47,
+      "validation_counts": {},
+      "tail": [
+        {
+          "step": 45,
+          "thought": "Cool means fridge, not microwave or sink.",
+          "action": "go to fridge 1",
+          "observation": "You arrive at fridge 1. The fridge 1 is open. In it, you see a bowl 2, a bowl 1, a cup 2, a cup 1, a egg 1, a plate 1, and a tomato 1.",
+          "llm_called": true,
+          "trigger": "plan_exhausted",
+          "latency": 2.0131960619983147,
+          "raw_output": "{\"thought\":\"Cool means fridge, not microwave or sink.\",\"action\":\"go to fridge 1\",\"plan\":[\"go to fridge 1\",\"cool lettuce 1 with fridge 1\",\"go to countertop 1\",\"move lettuce 1 to countertop 1\"]}",
+          "requested_action": "go to fridge 1",
+          "validation": "",
+          "plan_version": 43,
+          "plan_remaining": [
+            "cool lettuce 1 with fridge 1",
+            "go to countertop 1",
+            "move lettuce 1 to countertop 1"
+          ],
+          "events": [
+            "plan_exhausted"
+          ],
+          "prompt_tokens": 1994,
+          "completion_tokens": 55
+        },
+        {
+          "step": 46,
+          "thought": "Cool the held lettuce then deliver it.",
+          "action": "go to sinkbasin 1",
+          "observation": "You arrive at sinkbasin 1. On the sinkbasin 1, you see a apple 1.",
+          "llm_called": true,
+          "trigger": "T5_not_admissible",
+          "latency": 2.1697806009979104,
+          "raw_output": "{\"thought\":\"Cool the held lettuce then deliver it.\",\"action\":\"go to sinkbasin 1\",\"plan\":[\"go to sinkbasin 1\",\"cool lettuce 1 with sinkbasin 1\",\"go to countertop 3\",\"move lettuce 1 to countertop 3\"]}",
+          "requested_action": "go to sinkbasin 1",
+          "validation": "",
+          "plan_version": 44,
+          "plan_remaining": [
+            "cool lettuce 1 with sinkbasin 1",
+            "go to countertop 3",
+            "move lettuce 1 to countertop 3"
+          ],
+          "events": [
+            "T5_not_admissible"
+          ],
+          "prompt_tokens": 2007,
+          "completion_tokens": 60
+        },
+        {
+          "step": 47,
+          "thought": "Cool means fridge, not microwave or sink.",
+          "action": "go to fridge 1",
+          "observation": "You arrive at fridge 1. The fridge 1 is open. In it, you see a bowl 2, a bowl 1, a cup 2, a cup 1, a egg 1, a plate 1, and a tomato 1.",
+          "llm_called": true,
+          "trigger": "T5_not_admissible",
+          "latency": 1.983530161996896,
+          "raw_output": "{\"thought\":\"Cool means fridge, not microwave or sink.\",\"action\":\"go to fridge 1\",\"plan\":[\"go to fridge 1\",\"cool lettuce 1 with fridge 1\",\"go to countertop 3\",\"move lettuce 1 to countertop 3\"]}",
+          "requested_action": "go to fridge 1",
+          "validation": "",
+          "plan_version": 45,
+          "plan_remaining": [
+            "cool lettuce 1 with fridge 1",
+            "go to countertop 3",
+            "move lettuce 1 to countertop 3"
+          ],
+          "events": [
+            "T5_not_admissible"
+          ],
+          "prompt_tokens": 1942,
+          "completion_tokens": 55
+        },
+        {
+          "step": 48,
+          "thought": "Cool the held lettuce then deliver it.",
+          "action": "go to sinkbasin 1",
+          "observation": "You arrive at sinkbasin 1. On the sinkbasin 1, you see a apple 1.",
+          "llm_called": true,
+          "trigger": "T5_not_admissible",
+          "latency": 2.189811803000339,
+          "raw_output": "{\"thought\":\"Cool the held lettuce then deliver it.\",\"action\":\"go to sinkbasin 1\",\"plan\":[\"go to sinkbasin 1\",\"cool lettuce 1 with sinkbasin 1\",\"go to countertop 3\",\"move lettuce 1 to countertop 3\"]}",
+          "requested_action": "go to sinkbasin 1",
+          "validation": "",
+          "plan_version": 46,
+          "plan_remaining": [
+            "cool lettuce 1 with sinkbasin 1",
+            "go to countertop 3",
+            "move lettuce 1 to countertop 3"
+          ],
+          "events": [
+            "T5_not_admissible"
+          ],
+          "prompt_tokens": 2007,
+          "completion_tokens": 60
+        },
+        {
+          "step": 49,
+          "thought": "The target lettuce is on countertop 3, I need to take it and cool it before placing it on the countertop.",
+          "action": "go to countertop 3",
+          "observation": "You arrive at countertop 3. On the countertop 3, you see a bread 1, a butterknife 2, a dishsponge 1, a fork 1, a lettuce 1, a plate 3, a sink 1, a spatula 2, and a spoon 2.",
+          "llm_called": true,
+          "trigger": "T5_not_admissible",
+          "latency": 2.731120196003758,
+          "raw_output": "{\"thought\":\"The target lettuce is on countertop 3, I need to take it and cool it before placing it on the countertop.\",\"action\":\"go to countertop 3\",\"plan\":[\"go to countertop 3\",\"take lettuce 1 from countertop 3\",\"go to fridge 1\",\"open fridge 1\",\"cool lettuce 1 with fridge 1\",\"go to countertop 1\"]}",
+          "requested_action": "go to countertop 3",
+          "validation": "",
+          "plan_version": 47,
+          "plan_remaining": [
+            "take lettuce 1 from countertop 3",
+            "go to fridge 1",
+            "open fridge 1",
+            "cool lettuce 1 with fridge 1",
+            "go to countertop 1"
+          ],
+          "events": [
+            "T5_not_admissible"
+          ],
+          "prompt_tokens": 1942,
+          "completion_tokens": 85
+        },
+        {
+          "step": 50,
+          "thought": "",
+          "action": "take lettuce 1 from countertop 3",
+          "observation": "You pick up the lettuce 1 from the countertop 3.",
+          "llm_called": false,
+          "trigger": "",
+          "latency": 0.0,
+          "raw_output": "",
+          "requested_action": "take lettuce 1 from countertop 3",
+          "validation": "",
+          "plan_version": 47,
+          "plan_remaining": [
+            "go to fridge 1",
+            "open fridge 1",
+            "cool lettuce 1 with fridge 1",
+            "go to countertop 1"
+          ],
+          "events": [],
+          "prompt_tokens": 0,
+          "completion_tokens": 0
+        }
+      ]
+    }
+  ],
+  "without_plan_contract": [
+    {
+      "game_file": "/data/alfworld/json_2.1.1/valid_seen/pick_clean_then_place_in_recep-Ladle-None-DiningTable-16/trial_T20190909_183724_205399/game.tw-pddl",
+      "task": "put a clean ladle in diningtable.",
+      "steps": 50,
+      "calls": 50,
+      "validation_counts": {},
+      "tail": [
+        {
+          "step": 45,
+          "thought": "Search for a ladle in unsearched locations.",
+          "action": "go to cabinet 4",
+          "observation": "You arrive at cabinet 4. The cabinet 4 is closed.",
+          "llm_called": true,
+          "trigger": "T5_not_admissible",
+          "latency": 1.4508024410024518,
+          "raw_output": "{\"thought\":\"Search for a ladle in unsearched locations.\",\"action\":\"go to cabinet 4\",\"plan\":[\"go to cabinet 4\"]}",
+          "requested_action": "go to cabinet 4",
+          "validation": "",
+          "plan_version": 45,
+          "plan_remaining": [],
+          "events": [
+            "T5_not_admissible"
+          ],
+          "prompt_tokens": 2061,
+          "completion_tokens": 31
+        },
+        {
+          "step": 46,
+          "thought": "Search for a ladle in the unsearched locations.",
+          "action": "open cabinet 4",
+          "observation": "You open the cabinet 4. The cabinet 4 is open. In it, you see nothing.",
+          "llm_called": true,
+          "trigger": "plan_exhausted",
+          "latency": 1.340324363001855,
+          "raw_output": "{\"thought\":\"Search for a ladle in the unsearched locations.\",\"action\":\"open cabinet 4\",\"plan\":[\"open cabinet 4\"]}",
+          "requested_action": "open cabinet 4",
+          "validation": "",
+          "plan_version": 46,
+          "plan_remaining": [],
+          "events": [
+            "plan_exhausted"
+          ],
+          "prompt_tokens": 1871,
+          "completion_tokens": 30
+        },
+        {
+          "step": 47,
+          "thought": "Search for a ladle in unsearched locations.",
+          "action": "go to cabinet 5",
+          "observation": "You arrive at cabinet 5. The cabinet 5 is closed.",
+          "llm_called": true,
+          "trigger": "plan_exhausted",
+          "latency": 1.4356969670043327,
+          "raw_output": "{\"thought\":\"Search for a ladle in unsearched locations.\",\"action\":\"go to cabinet 5\",\"plan\":[\"go to cabinet 5\"]}",
+          "requested_action": "go to cabinet 5",
+          "validation": "",
+          "plan_version": 47,
+          "plan_remaining": [],
+          "events": [
+            "plan_exhausted"
+          ],
+          "prompt_tokens": 2040,
+          "completion_tokens": 31
+        },
+        {
+          "step": 48,
+          "thought": "Open cabinet 5 to search for a ladle.",
+          "action": "open cabinet 5",
+          "observation": "You open the cabinet 5. The cabinet 5 is open. In it, you see nothing.",
+          "llm_called": true,
+          "trigger": "plan_exhausted",
+          "latency": 1.2867255259989179,
+          "raw_output": "{\"thought\":\"Open cabinet 5 to search for a ladle.\",\"action\":\"open cabinet 5\",\"plan\":[\"open cabinet 5\"]}",
+          "requested_action": "open cabinet 5",
+          "validation": "",
+          "plan_version": 48,
+          "plan_remaining": [],
+          "events": [
+            "plan_exhausted"
+          ],
+          "prompt_tokens": 1874,
+          "completion_tokens": 29
+        },
+        {
+          "step": 49,
+          "thought": "Search for a ladle in unsearched locations.",
+          "action": "go to cabinet 6",
+          "observation": "You arrive at cabinet 6. The cabinet 6 is closed.",
+          "llm_called": true,
+          "trigger": "plan_exhausted",
+          "latency": 1.4416637620015536,
+          "raw_output": "{\"thought\":\"Search for a ladle in unsearched locations.\",\"action\":\"go to cabinet 6\",\"plan\":[\"go to cabinet 6\"]}",
+          "requested_action": "go to cabinet 6",
+          "validation": "",
+          "plan_version": 49,
+          "plan_remaining": [],
+          "events": [
+            "plan_exhausted"
+          ],
+          "prompt_tokens": 2040,
+          "completion_tokens": 31
+        },
+        {
+          "step": 50,
+          "thought": "Open cabinet 6 to search for a ladle.",
+          "action": "open cabinet 6",
+          "observation": "You open the cabinet 6. The cabinet 6 is open. In it, you see nothing.",
+          "llm_called": true,
+          "trigger": "plan_exhausted",
+          "latency": 1.2848568670015084,
+          "raw_output": "{\"thought\":\"Open cabinet 6 to search for a ladle.\",\"action\":\"open cabinet 6\",\"plan\":[\"open cabinet 6\"]}",
+          "requested_action": "open cabinet 6",
+          "validation": "",
+          "plan_version": 50,
+          "plan_remaining": [],
+          "events": [
+            "plan_exhausted"
+          ],
+          "prompt_tokens": 1883,
+          "completion_tokens": 29
+        }
+      ]
+    },
+    {
+      "game_file": "/data/alfworld/json_2.1.1/valid_seen/pick_two_obj_and_place-Glassbottle-None-Shelf-1/trial_T20190907_122204_941737/game.tw-pddl",
+      "task": "find two glassbottle and put them in shelf.",
+      "steps": 50,
+      "calls": 49,
+      "validation_counts": {},
+      "tail": [
+        {
+          "step": 45,
+          "thought": "Search for a second glassbottle on unsearched locations.",
+          "action": "go to countertop 1",
+          "observation": "You arrive at countertop 1. On the countertop 1, you see a glassbottle 2, a lettuce 1, a mug 2, and a vase 2.",
+          "llm_called": true,
+          "trigger": "T4_no_progress",
+          "latency": 1.5688474600028712,
+          "raw_output": "{\"thought\":\"Search for a second glassbottle on unsearched locations.\",\"action\":\"go to countertop 1\",\"plan\":[\"go to countertop 1\"]}",
+          "requested_action": "go to countertop 1",
+          "validation": "",
+          "plan_version": 44,
+          "plan_remaining": [],
+          "events": [
+            "T4_no_progress",
+            "plan_exhausted"
+          ],
+          "prompt_tokens": 2127,
+          "completion_tokens": 35
+        },
+        {
+          "step": 46,
+          "thought": "Search for a second glassbottle since the first one is already held.",
+          "action": "go to countertop 2",
+          "observation": "You arrive at countertop 2. On the countertop 2, you see a bread 2, a fork 3, a fork 2, a houseplant 1, a lettuce 2, a pan 1, a papertowelroll 1, a pot 1, a spoon 2, and a tomato 1.",
+          "llm_called": true,
+          "trigger": "T4_no_progress",
+          "latency": 1.6035505819963873,
+          "raw_output": "{\"thought\":\"Search for a second glassbottle since the first one is already held.\",\"action\":\"go to countertop 2\",\"plan\":[\"go to countertop 2\"]}",
+          "requested_action": "go to countertop 2",
+          "validation": "",
+          "plan_version": 45,
+          "plan_remaining": [],
+          "events": [
+            "T4_no_progress",
+            "plan_exhausted"
+          ],
+          "prompt_tokens": 2095,
+          "completion_tokens": 37
+        },
+        {
+          "step": 47,
+          "thought": "Search for a second glassbottle on unsearched locations.",
+          "action": "go to countertop 1",
+          "observation": "You arrive at countertop 1. On the countertop 1, you see a glassbottle 2, a lettuce 1, a mug 2, and a vase 2.",
+          "llm_called": true,
+          "trigger": "T4_no_progress",
+          "latency": 1.5749318720045267,
+          "raw_output": "{\"thought\":\"Search for a second glassbottle on unsearched locations.\",\"action\":\"go to countertop 1\",\"plan\":[\"go to countertop 1\"]}",
+          "requested_action": "go to countertop 1",
+          "validation": "",
+          "plan_version": 46,
+          "plan_remaining": [],
+          "events": [
+            "T4_no_progress",
+            "plan_exhausted"
+          ],
+          "prompt_tokens": 2127,
+          "completion_tokens": 35
+        },
+        {
+          "step": 48,
+          "thought": "Search for a second glassbottle since the first one is already held.",
+          "action": "go to countertop 2",
+          "observation": "You arrive at countertop 2. On the countertop 2, you see a bread 2, a fork 3, a fork 2, a houseplant 1, a lettuce 2, a pan 1, a papertowelroll 1, a pot 1, a spoon 2, and a tomato 1.",
+          "llm_called": true,
+          "trigger": "T4_no_progress",
+          "latency": 1.595958823003457,
+          "raw_output": "{\"thought\":\"Search for a second glassbottle since the first one is already held.\",\"action\":\"go to countertop 2\",\"plan\":[\"go to countertop 2\"]}",
+          "requested_action": "go to countertop 2",
+          "validation": "",
+          "plan_version": 47,
+          "plan_remaining": [],
+          "events": [
+            "T4_no_progress",
+            "plan_exhausted"
+          ],
+          "prompt_tokens": 2095,
+          "completion_tokens": 37
+        },
+        {
+          "step": 49,
+          "thought": "Search for a second glassbottle on unsearched locations.",
+          "action": "go to countertop 3",
+          "observation": "You arrive at countertop 3. On the countertop 3, you see a apple 2, a book 1, a bread 1, a butterknife 1, a fork 1, a knife 3, a knife 2, a knife 1, a lettuce 3, a peppershaker 1, a plate 3, a spoon 1, and a statue 2.",
+          "llm_called": true,
+          "trigger": "T4_no_progress",
+          "latency": 1.5894736900008866,
+          "raw_output": "{\"thought\":\"Search for a second glassbottle on unsearched locations.\",\"action\":\"go to countertop 3\",\"plan\":[\"go to countertop 3\"]}",
+          "requested_action": "go to countertop 3",
+          "validation": "",
+          "plan_version": 48,
+          "plan_remaining": [],
+          "events": [
+            "T4_no_progress",
+            "plan_exhausted"
+          ],
+          "prompt_tokens": 2127,
+          "completion_tokens": 35
+        },
+        {
+          "step": 50,
+          "thought": "Search for a second glassbottle since the first one is already held.",
+          "action": "go to countertop 1",
+          "observation": "You arrive at countertop 1. On the countertop 1, you see a glassbottle 2, a lettuce 1, a mug 2, and a vase 2.",
+          "llm_called": true,
+          "trigger": "T4_no_progress",
+          "latency": 1.67638287400041,
+          "raw_output": "{\"thought\":\"Search for a second glassbottle since the first one is already held.\",\"action\":\"go to countertop 1\",\"plan\":[\"go to countertop 1\"]}",
+          "requested_action": "go to countertop 1",
+          "validation": "",
+          "plan_version": 49,
+          "plan_remaining": [],
+          "events": [
+            "T4_no_progress",
+            "plan_exhausted"
+          ],
+          "prompt_tokens": 2185,
+          "completion_tokens": 37
+        }
+      ]
+    },
+    {
+      "game_file": "/data/alfworld/json_2.1.1/valid_seen/pick_cool_then_place_in_recep-Lettuce-None-CounterTop-11/trial_T20190908_222555_651605/game.tw-pddl",
+      "task": "put a cool lettuce in countertop.",
+      "steps": 50,
+      "calls": 48,
+      "validation_counts": {},
+      "tail": [
+        {
+          "step": 45,
+          "thought": "Cool means fridge, not microwave or sink.",
+          "action": "go to fridge 1",
+          "observation": "You arrive at fridge 1. The fridge 1 is open. In it, you see a bowl 2, a bowl 1, a cup 2, a cup 1, a egg 1, a plate 1, and a tomato 1.",
+          "llm_called": true,
+          "trigger": "T4_no_progress",
+          "latency": 1.9836206840045634,
+          "raw_output": "{\"thought\":\"Cool means fridge, not microwave or sink.\",\"action\":\"go to fridge 1\",\"plan\":[\"go to fridge 1\",\"cool lettuce 1 with fridge 1\",\"go to countertop 1\",\"move lettuce 1 to countertop 1\"]}",
+          "requested_action": "go to fridge 1",
+          "validation": "",
+          "plan_version": 43,
+          "plan_remaining": [
+            "cool lettuce 1 with fridge 1",
+            "go to countertop 1",
+            "move lettuce 1 to countertop 1"
+          ],
+          "events": [
+            "T4_no_progress",
+            "plan_exhausted"
+          ],
+          "prompt_tokens": 1994,
+          "completion_tokens": 55
+        },
+        {
+          "step": 46,
+          "thought": "Cool the held lettuce then deliver it.",
+          "action": "go to sinkbasin 1",
+          "observation": "You arrive at sinkbasin 1. On the sinkbasin 1, you see a apple 1.",
+          "llm_called": true,
+          "trigger": "T4_no_progress",
+          "latency": 2.1768204140025773,
+          "raw_output": "{\"thought\":\"Cool the held lettuce then deliver it.\",\"action\":\"go to sinkbasin 1\",\"plan\":[\"go to sinkbasin 1\",\"cool lettuce 1 with sinkbasin 1\",\"go to countertop 3\",\"move lettuce 1 to countertop 3\"]}",
+          "requested_action": "go to sinkbasin 1",
+          "validation": "",
+          "plan_version": 44,
+          "plan_remaining": [
+            "cool lettuce 1 with sinkbasin 1",
+            "go to countertop 3",
+            "move lettuce 1 to countertop 3"
+          ],
+          "events": [
+            "T4_no_progress",
+            "T5_not_admissible"
+          ],
+          "prompt_tokens": 2007,
+          "completion_tokens": 60
+        },
+        {
+          "step": 47,
+          "thought": "Cool means fridge, not microwave or sink.",
+          "action": "go to fridge 1",
+          "observation": "You arrive at fridge 1. The fridge 1 is open. In it, you see a bowl 2, a bowl 1, a cup 2, a cup 1, a egg 1, a plate 1, and a tomato 1.",
+          "llm_called": true,
+          "trigger": "T4_no_progress",
+          "latency": 1.9699136130002444,
+          "raw_output": "{\"thought\":\"Cool means fridge, not microwave or sink.\",\"action\":\"go to fridge 1\",\"plan\":[\"go to fridge 1\",\"cool lettuce 1 with fridge 1\",\"go to countertop 3\",\"move lettuce 1 to countertop 3\"]}",
+          "requested_action": "go to fridge 1",
+          "validation": "",
+          "plan_version": 45,
+          "plan_remaining": [
+            "cool lettuce 1 with fridge 1",
+            "go to countertop 3",
+            "move lettuce 1 to countertop 3"
+          ],
+          "events": [
+            "T4_no_progress",
+            "T5_not_admissible"
+          ],
+          "prompt_tokens": 1942,
+          "completion_tokens": 55
+        },
+        {
+          "step": 48,
+          "thought": "Cool the held lettuce then deliver it.",
+          "action": "go to sinkbasin 1",
+          "observation": "You arrive at sinkbasin 1. On the sinkbasin 1, you see a apple 1.",
+          "llm_called": true,
+          "trigger": "T4_no_progress",
+          "latency": 2.16017276099592,
+          "raw_output": "{\"thought\":\"Cool the held lettuce then deliver it.\",\"action\":\"go to sinkbasin 1\",\"plan\":[\"go to sinkbasin 1\",\"cool lettuce 1 with sinkbasin 1\",\"go to countertop 3\",\"move lettuce 1 to countertop 3\"]}",
+          "requested_action": "go to sinkbasin 1",
+          "validation": "",
+          "plan_version": 46,
+          "plan_remaining": [
+            "cool lettuce 1 with sinkbasin 1",
+            "go to countertop 3",
+            "move lettuce 1 to countertop 3"
+          ],
+          "events": [
+            "T4_no_progress",
+            "T5_not_admissible"
+          ],
+          "prompt_tokens": 2007,
+          "completion_tokens": 60
+        },
+        {
+          "step": 49,
+          "thought": "The target lettuce is on countertop 3, I need to take it and cool it before placing it on the countertop.",
+          "action": "go to countertop 3",
+          "observation": "You arrive at countertop 3. On the countertop 3, you see a bread 1, a butterknife 2, a dishsponge 1, a fork 1, a lettuce 1, a plate 3, a sink 1, a spatula 2, and a spoon 2.",
+          "llm_called": true,
+          "trigger": "T4_no_progress",
+          "latency": 2.765476544998819,
+          "raw_output": "{\"thought\":\"The target lettuce is on countertop 3, I need to take it and cool it before placing it on the countertop.\",\"action\":\"go to countertop 3\",\"plan\":[\"go to countertop 3\",\"take lettuce 1 from countertop 3\",\"go to fridge 1\",\"open fridge 1\",\"cool lettuce 1 with fridge 1\",\"go to countertop 1\"]}",
+          "requested_action": "go to countertop 3",
+          "validation": "",
+          "plan_version": 47,
+          "plan_remaining": [
+            "take lettuce 1 from countertop 3",
+            "go to fridge 1",
+            "open fridge 1",
+            "cool lettuce 1 with fridge 1",
+            "go to countertop 1"
+          ],
+          "events": [
+            "T4_no_progress",
+            "T5_not_admissible"
+          ],
+          "prompt_tokens": 1942,
+          "completion_tokens": 85
+        },
+        {
+          "step": 50,
+          "thought": "Cool the held lettuce then deliver it to the countertop.",
+          "action": "go to fridge 1",
+          "observation": "You arrive at fridge 1. The fridge 1 is open. In it, you see a bowl 2, a bowl 1, a cup 2, a cup 1, a egg 1, a plate 1, and a tomato 1.",
+          "llm_called": true,
+          "trigger": "T4_no_progress",
+          "latency": 2.114592434001679,
+          "raw_output": "{\"thought\":\"Cool the held lettuce then deliver it to the countertop.\",\"action\":\"go to fridge 1\",\"plan\":[\"go to fridge 1\",\"cool lettuce 1 with fridge 1\",\"go to countertop 3\",\"move lettuce 1 to countertop 3\"]}",
+          "requested_action": "go to fridge 1",
+          "validation": "",
+          "plan_version": 48,
+          "plan_remaining": [
+            "cool lettuce 1 with fridge 1",
+            "go to countertop 3",
+            "move lettuce 1 to countertop 3"
+          ],
+          "events": [
+            "T4_no_progress"
+          ],
+          "prompt_tokens": 2035,
+          "completion_tokens": 58
+        }
+      ]
+    }
+  ]
+}

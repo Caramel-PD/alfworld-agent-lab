@@ -1,0 +1,29 @@
+{
+  "episodes": 2,
+  "success_rate": 0.0,
+  "llm_calls_total": 100,
+  "llm_calls_avg": 50.0,
+  "steps_avg": 50.0,
+  "latency_total": 1.0000000000000004,
+  "latency_avg_per_episode": 0.5000000000000002,
+  "trigger_counts": {},
+  "by_task_type": {
+    "look_at_obj_in_light": {
+      "n": 1,
+      "success_rate": 0.0
+    },
+    "pick_and_place_simple": {
+      "n": 1,
+      "success_rate": 0.0
+    }
+  },
+  "strategy": "react",
+  "backend": "mock",
+  "model": "mock",
+  "k": null,
+  "llm_stats": {
+    "call_count": 100,
+    "total_latency": 0.0,
+    "avg_latency": 0.0
+  }
+}

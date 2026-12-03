@@ -1,0 +1,3 @@
+# Linux text-interface runtime. On Windows use launch.ps1 / Docker instead.
+# The original classroom requirements are preserved in alfworld_agent_lab.zip.
+-r requirements-env.txt

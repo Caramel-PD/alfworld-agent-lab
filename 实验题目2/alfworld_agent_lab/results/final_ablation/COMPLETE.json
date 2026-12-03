@@ -1,0 +1,21 @@
+{
+  "completed_at": 1794973354.3543289,
+  "conditions": [
+    {
+      "name": "event",
+      "complete": true
+    },
+    {
+      "name": "without_target_discovery",
+      "complete": true
+    },
+    {
+      "name": "without_no_progress",
+      "complete": true
+    },
+    {
+      "name": "without_plan_contract",
+      "complete": true
+    }
+  ]
+}

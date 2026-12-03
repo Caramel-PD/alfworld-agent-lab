@@ -1,0 +1,53 @@
+{
+  "identity": {
+    "args": {
+      "strategy": "event",
+      "k": 3,
+      "no_progress_limit": 9,
+      "disable_events": "",
+      "backend": "openai",
+      "base_url": "http://ollama:11434/v1",
+      "model": "qwen2.5:7b-instruct",
+      "config": "configs/base_config.yaml",
+      "split": "eval_in_distribution",
+      "n_games": 10,
+      "seed": 42,
+      "out_dir": "results/sensitivity_dev/limit_9",
+      "manifest": "configs/manifests/dev.json"
+    },
+    "split": "eval_in_distribution",
+    "source_hashes": {
+      "action_parser.py": "8de5bb84bf302c8ffffbb99e8727b15620abbcfafb4d142d488ef41ac9e5d455",
+      "agent_base.py": "2fd86b7a8d7145c8116d83a051b667deaf97f2dcce4d238fe16ec71b5bd8160a",
+      "agent_loop.py": "b419411871b31684040fd292f33c7a938f8d76905ac1715f42ee5c2b69975c7b",
+      "evaluate.py": "0d94f9c1361f4bc0a260c4079f76dff7e25b8957f6cbbf8cda25b844fb486076",
+      "llm.py": "a69d356d68d1d076c1e077dff2a0d57cbf41453bef3ca96b3e2d3b0f99bdb2b4",
+      "memory.py": "ad62ce1d4aa29bc2ad8918b51316ff44e9908aa82bfa20503e26e727d759f82e",
+      "metrics.py": "1c497790177ad93ed393e6465a41f7a112f20a196543d10f3e7ea3d830c3b516",
+      "prompts/plan.txt": "2975ea067a24662f503deb179b8f4181d05c18c8e95568519556f4b0d275efda",
+      "prompts/react_step.txt": "b2bc8e52469661b1586ebd813a3583c660041d4c8b05884ebf2fad5d9706cb8d",
+      "prompts/unified.txt": "74c66375b47e35bfa29ece7bf999d678ed69537a77b3986a5bfe3f99c06febe1",
+      "run_experiment.py": "42bd35619a2325731713a152280567e3c468e43cf10821c160c57e2e8593d8f4",
+      "strategies/__init__.py": "f04e7845c7ef2bf62d1a097b2f2fa4af7460e51faf8970ad55e548e3dad17b7a",
+      "strategies/base.py": "0bd44a939287af72336424715272f843c9439af1e3bbd58a59379c7b934650b2",
+      "strategies/event_triggered.py": "7250e22545e5d76cb2743ce3edab16ac9b7f114ae5087b2104da8cbb86188388",
+      "strategies/fixed_interval.py": "c358b5f7c691d13d0994bd1ab3e94e2d04b2c510cb7d1c6a23be13785b2abda9",
+      "strategies/react.py": "2aafd1d6f4aaabf410684b12737eda19e68530c3b9a331f16fb859cab6a02d2a",
+      "tools/analyze_results.py": "cef7c9f1306cd2d6e8795bf7feb7fceda3119cf018b99f39b75c0fcb9a7803bf",
+      "tools/archive_run.py": "fa49799f53a5cb4fd615441adf6c01afe2598b674c65c75b4f1d8d67036651ab",
+      "tools/check_environment.py": "5f4f4158b02c6718caad5b6d6c69f684e0452741fe5638485542e86e63d67322",
+      "tools/download_data.py": "b1ace6f15757d2b7d3231c45ab517253ad4d65d7904a92091806f235ab1f1dd4",
+      "tools/make_manifest.py": "87d6716b9d59695dc69132839129afa2b56e9a9e757ee2f69ee7a3f537cbc497",
+      "tools/play.py": "9993b394f780daa31941ab46d41a26ff2469c60e32cff09e12e0d3bf7d9619a6",
+      "tools/run_suite.py": "3ee2b77e70ce5a49a5a79652d4911d4a074e130947b965d499f422edf1360110"
+    },
+    "config_sha256": "446a7e577929978c38ce8f444052e9cb2421f43c4a596480ede21e86bffce8df",
+    "manifest_sha256": "92c9759fd41bf8b817164ca3e3c1832bad98c0c20ac94004f84326d012cb3333",
+    "temperature": 0,
+    "max_tokens": 256,
+    "model_seed": 42,
+    "protocol": "schema-public-memory-v2"
+  },
+  "started_at": 1794973728.7721126,
+  "python": "3.11.18"
+}

@@ -1,0 +1,28 @@
+{
+  "out_dir": "results/sensitivity_dev",
+  "manifest": "configs/manifests/dev.json",
+  "model": "qwen2.5:7b-instruct",
+  "conditions": [
+    {
+      "name": "limit_3",
+      "strategy": "event",
+      "args": {
+        "no-progress-limit": 3
+      }
+    },
+    {
+      "name": "limit_6",
+      "strategy": "event",
+      "args": {
+        "no-progress-limit": 6
+      }
+    },
+    {
+      "name": "limit_9",
+      "strategy": "event",
+      "args": {
+        "no-progress-limit": 9
+      }
+    }
+  ]
+}

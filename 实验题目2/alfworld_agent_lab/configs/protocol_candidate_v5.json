@@ -1,0 +1,71 @@
+{
+  "status": "candidate: await completion and audit of development suite before final freeze",
+  "model": {
+    "name": "qwen2.5:7b-instruct",
+    "model": "qwen2.5:7b-instruct",
+    "modified_at": "2026-11-17T12:18:17.6603001Z",
+    "size": 4683087332,
+    "digest": "845dbda0ea48ed749caafd9e6037047aa19acfcfd82e704d7ca97d631a0b697e",
+    "details": {
+      "parent_model": "",
+      "format": "gguf",
+      "family": "qwen2",
+      "families": [
+        "qwen2"
+      ],
+      "parameter_size": "7.6B",
+      "quantization_level": "Q4_K_M"
+    }
+  },
+  "model_server": {
+    "version": "0.5.13"
+  },
+  "loaded_models": [
+    {
+      "name": "qwen2.5:7b-instruct",
+      "model": "qwen2.5:7b-instruct",
+      "size": 5560907776,
+      "digest": "845dbda0ea48ed749caafd9e6037047aa19acfcfd82e704d7ca97d631a0b697e",
+      "details": {
+        "parent_model": "",
+        "format": "gguf",
+        "family": "qwen2",
+        "families": [
+          "qwen2"
+        ],
+        "parameter_size": "7.6B",
+        "quantization_level": "Q4_K_M"
+      },
+      "size_vram": 5560907776
+    }
+  ],
+  "hardware": {
+    "cpu": "13th Gen Intel Core i9-13900H",
+    "gpu": "NVIDIA GeForce RTX 4060 Laptop GPU",
+    "vram_mib": 8188,
+    "driver": "537.70",
+    "ram_gib": 15.7
+  },
+  "image_ids": {
+    "lab": "sha256:ca09475c2a658eaa83856f681001fbd4f06bc1510d464914f6127318af8f31be",
+    "python": "sha256:07d4824036af339fa1b6ef769cc99d9c10a141769538b52b3b597c84f7a7b535",
+    "ollama": "sha256:a79fc15cecf33ed3b05c09a28415db7291c85c4c9d5945f4597317ca02456532"
+  },
+  "temperature": 0,
+  "max_tokens": 256,
+  "model_seed": 42,
+  "max_steps": 50,
+  "no_progress_limit": 6,
+  "artifact_hashes": {
+    "Dockerfile": "16a918f03ea01047d17829cd1bf0b87330c9c23859768c42b6041022031e54be",
+    "compose.yaml": "899673e610bcaf23d5fdd76c5f2ae50d5c2c70ed9e0f7d5b820afe1df4210303",
+    "requirements-linux.lock.txt": "e93ffdcd27fd9cc6d811ea964af2a0e1ee21000d6330fb1f2ab475a578686599",
+    "configs/base_config.yaml": "446a7e577929978c38ce8f444052e9cb2421f43c4a596480ede21e86bffce8df",
+    "prompts/unified.txt": "74c66375b47e35bfa29ece7bf999d678ed69537a77b3986a5bfe3f99c06febe1",
+    "configs/manifests/dev.json": "92c9759fd41bf8b817164ca3e3c1832bad98c0c20ac94004f84326d012cb3333",
+    "configs/manifests/seen_test.json": "65772a404d3d3ef3140c14bc01ddcbbfa745046321133328eae6caf8a4d43d85",
+    "configs/manifests/unseen_test.json": "f8fdbb72446a1b5437f6506c8986b42d57f027f3eb3af54d7b8545ee020dc8d4",
+    "configs/manifests/seen_ablation.json": "8bacc5a7c3cf7975c2f1537c95895aa2d13addfe4dcd4873d94d49519980ba46"
+  },
+  "note": "Runtime pip freeze compared exactly equal to requirements-linux.lock.txt before pinning build recipe. Existing running experiment image was not rebuilt or restarted."
+}

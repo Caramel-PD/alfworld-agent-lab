@@ -1,0 +1,1735 @@
+{
+  "reference": null,
+  "pairs_vs_reference": {},
+  "event_vs_each": {},
+  "by_task_type": {
+    "limit_3": {
+      "pick_two_obj_and_place": {
+        "episodes": 2,
+        "successes": 2,
+        "success_rate": 1.0,
+        "success_rate_ci95": [
+          0.34238022750666547,
+          1.0
+        ],
+        "technical_errors": 0,
+        "llm_calls_total": 25,
+        "llm_calls_avg": 12.5,
+        "steps_avg": 16.0,
+        "latency_total": 32.413225796990446,
+        "latency_avg_per_episode": 16.206612898495223,
+        "prompt_tokens_total": 35682,
+        "completion_tokens_total": 963,
+        "trigger_counts": {
+          "initial_plan": 2,
+          "plan_exhausted": 18,
+          "T2_target_discovered": 3,
+          "T5_not_admissible": 2
+        },
+        "event_counts": {
+          "initial_plan": 2,
+          "plan_exhausted": 21,
+          "T2_target_discovered": 3,
+          "T5_not_admissible": 2
+        },
+        "validation_counts": {},
+        "rejected_action_rate": 0.0,
+        "by_task_type": {
+          "pick_two_obj_and_place": {
+            "n": 2,
+            "successes": 2,
+            "success_rate": 1.0
+          }
+        }
+      },
+      "pick_clean_then_place_in_recep": {
+        "episodes": 2,
+        "successes": 2,
+        "success_rate": 1.0,
+        "success_rate_ci95": [
+          0.34238022750666547,
+          1.0
+        ],
+        "technical_errors": 0,
+        "llm_calls_total": 9,
+        "llm_calls_avg": 4.5,
+        "steps_avg": 8.5,
+        "latency_total": 16.924221015011426,
+        "latency_avg_per_episode": 8.462110507505713,
+        "prompt_tokens_total": 12406,
+        "completion_tokens_total": 585,
+        "trigger_counts": {
+          "initial_plan": 2,
+          "plan_exhausted": 2,
+          "T5_not_admissible": 3,
+          "T2_target_discovered": 2
+        },
+        "event_counts": {
+          "initial_plan": 2,
+          "plan_exhausted": 4,
+          "T5_not_admissible": 3,
+          "T2_target_discovered": 2
+        },
+        "validation_counts": {},
+        "rejected_action_rate": 0.0,
+        "by_task_type": {
+          "pick_clean_then_place_in_recep": {
+            "n": 2,
+            "successes": 2,
+            "success_rate": 1.0
+          }
+        }
+      },
+      "pick_cool_then_place_in_recep": {
+        "episodes": 2,
+        "successes": 2,
+        "success_rate": 1.0,
+        "success_rate_ci95": [
+          0.34238022750666547,
+          1.0
+        ],
+        "technical_errors": 0,
+        "llm_calls_total": 10,
+        "llm_calls_avg": 5.0,
+        "steps_avg": 10.0,
+        "latency_total": 14.40010972598975,
+        "latency_avg_per_episode": 7.200054862994875,
+        "prompt_tokens_total": 16210,
+        "completion_tokens_total": 404,
+        "trigger_counts": {
+          "initial_plan": 2,
+          "plan_exhausted": 6,
+          "T2_target_discovered": 2
+        },
+        "event_counts": {
+          "initial_plan": 2,
+          "plan_exhausted": 8,
+          "T2_target_discovered": 2
+        },
+        "validation_counts": {},
+        "rejected_action_rate": 0.0,
+        "by_task_type": {
+          "pick_cool_then_place_in_recep": {
+            "n": 2,
+            "successes": 2,
+            "success_rate": 1.0
+          }
+        }
+      },
+      "look_at_obj_in_light": {
+        "episodes": 2,
+        "successes": 2,
+        "success_rate": 1.0,
+        "success_rate_ci95": [
+          0.34238022750666547,
+          1.0
+        ],
+        "technical_errors": 0,
+        "llm_calls_total": 24,
+        "llm_calls_avg": 12.0,
+        "steps_avg": 12.5,
+        "latency_total": 28.233175920991926,
+        "latency_avg_per_episode": 14.116587960495963,
+        "prompt_tokens_total": 32788,
+        "completion_tokens_total": 875,
+        "trigger_counts": {
+          "initial_plan": 2,
+          "T2_target_discovered": 2,
+          "T5_not_admissible": 4,
+          "plan_exhausted": 15,
+          "T6_plan_contract": 1
+        },
+        "event_counts": {
+          "initial_plan": 2,
+          "T2_target_discovered": 2,
+          "plan_exhausted": 17,
+          "T5_not_admissible": 4,
+          "T6_plan_contract": 1
+        },
+        "validation_counts": {},
+        "rejected_action_rate": 0.0,
+        "by_task_type": {
+          "look_at_obj_in_light": {
+            "n": 2,
+            "successes": 2,
+            "success_rate": 1.0
+          }
+        }
+      },
+      "pick_heat_then_place_in_recep": {
+        "episodes": 2,
+        "successes": 2,
+        "success_rate": 1.0,
+        "success_rate_ci95": [
+          0.34238022750666547,
+          1.0
+        ],
+        "technical_errors": 0,
+        "llm_calls_total": 8,
+        "llm_calls_avg": 4.0,
+        "steps_avg": 9.0,
+        "latency_total": 11.75463552801375,
+        "latency_avg_per_episode": 5.877317764006875,
+        "prompt_tokens_total": 12376,
+        "completion_tokens_total": 350,
+        "trigger_counts": {
+          "initial_plan": 2,
+          "T2_target_discovered": 1,
+          "plan_exhausted": 5
+        },
+        "event_counts": {
+          "initial_plan": 2,
+          "T2_target_discovered": 1,
+          "plan_exhausted": 6
+        },
+        "validation_counts": {},
+        "rejected_action_rate": 0.0,
+        "by_task_type": {
+          "pick_heat_then_place_in_recep": {
+            "n": 2,
+            "successes": 2,
+            "success_rate": 1.0
+          }
+        }
+      },
+      "pick_and_place_simple": {
+        "episodes": 2,
+        "successes": 2,
+        "success_rate": 1.0,
+        "success_rate_ci95": [
+          0.34238022750666547,
+          1.0
+        ],
+        "technical_errors": 0,
+        "llm_calls_total": 44,
+        "llm_calls_avg": 22.0,
+        "steps_avg": 24.0,
+        "latency_total": 53.213391948993376,
+        "latency_avg_per_episode": 26.606695974496688,
+        "prompt_tokens_total": 71857,
+        "completion_tokens_total": 1413,
+        "trigger_counts": {
+          "initial_plan": 2,
+          "T2_target_discovered": 2,
+          "plan_exhausted": 40
+        },
+        "event_counts": {
+          "initial_plan": 2,
+          "T2_target_discovered": 2,
+          "plan_exhausted": 42
+        },
+        "validation_counts": {},
+        "rejected_action_rate": 0.0,
+        "by_task_type": {
+          "pick_and_place_simple": {
+            "n": 2,
+            "successes": 2,
+            "success_rate": 1.0
+          }
+        }
+      }
+    },
+    "limit_6": {
+      "pick_two_obj_and_place": {
+        "episodes": 2,
+        "successes": 2,
+        "success_rate": 1.0,
+        "success_rate_ci95": [
+          0.34238022750666547,
+          1.0
+        ],
+        "technical_errors": 0,
+        "llm_calls_total": 25,
+        "llm_calls_avg": 12.5,
+        "steps_avg": 16.0,
+        "latency_total": 31.888895523006795,
+        "latency_avg_per_episode": 15.944447761503397,
+        "prompt_tokens_total": 35682,
+        "completion_tokens_total": 963,
+        "trigger_counts": {
+          "initial_plan": 2,
+          "plan_exhausted": 18,
+          "T2_target_discovered": 3,
+          "T5_not_admissible": 2
+        },
+        "event_counts": {
+          "initial_plan": 2,
+          "plan_exhausted": 21,
+          "T2_target_discovered": 3,
+          "T5_not_admissible": 2
+        },
+        "validation_counts": {},
+        "rejected_action_rate": 0.0,
+        "by_task_type": {
+          "pick_two_obj_and_place": {
+            "n": 2,
+            "successes": 2,
+            "success_rate": 1.0
+          }
+        }
+      },
+      "pick_clean_then_place_in_recep": {
+        "episodes": 2,
+        "successes": 2,
+        "success_rate": 1.0,
+        "success_rate_ci95": [
+          0.34238022750666547,
+          1.0
+        ],
+        "technical_errors": 0,
+        "llm_calls_total": 9,
+        "llm_calls_avg": 4.5,
+        "steps_avg": 8.5,
+        "latency_total": 16.961315474000003,
+        "latency_avg_per_episode": 8.480657737000001,
+        "prompt_tokens_total": 12406,
+        "completion_tokens_total": 585,
+        "trigger_counts": {
+          "initial_plan": 2,
+          "plan_exhausted": 2,
+          "T5_not_admissible": 3,
+          "T2_target_discovered": 2
+        },
+        "event_counts": {
+          "initial_plan": 2,
+          "plan_exhausted": 4,
+          "T5_not_admissible": 3,
+          "T2_target_discovered": 2
+        },
+        "validation_counts": {},
+        "rejected_action_rate": 0.0,
+        "by_task_type": {
+          "pick_clean_then_place_in_recep": {
+            "n": 2,
+            "successes": 2,
+            "success_rate": 1.0
+          }
+        }
+      },
+      "pick_cool_then_place_in_recep": {
+        "episodes": 2,
+        "successes": 2,
+        "success_rate": 1.0,
+        "success_rate_ci95": [
+          0.34238022750666547,
+          1.0
+        ],
+        "technical_errors": 0,
+        "llm_calls_total": 10,
+        "llm_calls_avg": 5.0,
+        "steps_avg": 10.0,
+        "latency_total": 14.378613721994043,
+        "latency_avg_per_episode": 7.189306860997021,
+        "prompt_tokens_total": 16210,
+        "completion_tokens_total": 404,
+        "trigger_counts": {
+          "initial_plan": 2,
+          "plan_exhausted": 6,
+          "T2_target_discovered": 2
+        },
+        "event_counts": {
+          "initial_plan": 2,
+          "plan_exhausted": 8,
+          "T2_target_discovered": 2
+        },
+        "validation_counts": {},
+        "rejected_action_rate": 0.0,
+        "by_task_type": {
+          "pick_cool_then_place_in_recep": {
+            "n": 2,
+            "successes": 2,
+            "success_rate": 1.0
+          }
+        }
+      },
+      "look_at_obj_in_light": {
+        "episodes": 2,
+        "successes": 2,
+        "success_rate": 1.0,
+        "success_rate_ci95": [
+          0.34238022750666547,
+          1.0
+        ],
+        "technical_errors": 0,
+        "llm_calls_total": 24,
+        "llm_calls_avg": 12.0,
+        "steps_avg": 12.5,
+        "latency_total": 28.414031326006807,
+        "latency_avg_per_episode": 14.207015663003403,
+        "prompt_tokens_total": 32788,
+        "completion_tokens_total": 875,
+        "trigger_counts": {
+          "initial_plan": 2,
+          "T2_target_discovered": 2,
+          "T5_not_admissible": 4,
+          "plan_exhausted": 15,
+          "T6_plan_contract": 1
+        },
+        "event_counts": {
+          "initial_plan": 2,
+          "T2_target_discovered": 2,
+          "plan_exhausted": 17,
+          "T5_not_admissible": 4,
+          "T6_plan_contract": 1
+        },
+        "validation_counts": {},
+        "rejected_action_rate": 0.0,
+        "by_task_type": {
+          "look_at_obj_in_light": {
+            "n": 2,
+            "successes": 2,
+            "success_rate": 1.0
+          }
+        }
+      },
+      "pick_heat_then_place_in_recep": {
+        "episodes": 2,
+        "successes": 2,
+        "success_rate": 1.0,
+        "success_rate_ci95": [
+          0.34238022750666547,
+          1.0
+        ],
+        "technical_errors": 0,
+        "llm_calls_total": 8,
+        "llm_calls_avg": 4.0,
+        "steps_avg": 9.0,
+        "latency_total": 11.77581541298423,
+        "latency_avg_per_episode": 5.887907706492115,
+        "prompt_tokens_total": 12376,
+        "completion_tokens_total": 350,
+        "trigger_counts": {
+          "initial_plan": 2,
+          "T2_target_discovered": 1,
+          "plan_exhausted": 5
+        },
+        "event_counts": {
+          "initial_plan": 2,
+          "T2_target_discovered": 1,
+          "plan_exhausted": 6
+        },
+        "validation_counts": {},
+        "rejected_action_rate": 0.0,
+        "by_task_type": {
+          "pick_heat_then_place_in_recep": {
+            "n": 2,
+            "successes": 2,
+            "success_rate": 1.0
+          }
+        }
+      },
+      "pick_and_place_simple": {
+        "episodes": 2,
+        "successes": 2,
+        "success_rate": 1.0,
+        "success_rate_ci95": [
+          0.34238022750666547,
+          1.0
+        ],
+        "technical_errors": 0,
+        "llm_calls_total": 44,
+        "llm_calls_avg": 22.0,
+        "steps_avg": 24.0,
+        "latency_total": 53.35969038002804,
+        "latency_avg_per_episode": 26.67984519001402,
+        "prompt_tokens_total": 71857,
+        "completion_tokens_total": 1413,
+        "trigger_counts": {
+          "initial_plan": 2,
+          "T2_target_discovered": 2,
+          "plan_exhausted": 40
+        },
+        "event_counts": {
+          "initial_plan": 2,
+          "T2_target_discovered": 2,
+          "plan_exhausted": 42
+        },
+        "validation_counts": {},
+        "rejected_action_rate": 0.0,
+        "by_task_type": {
+          "pick_and_place_simple": {
+            "n": 2,
+            "successes": 2,
+            "success_rate": 1.0
+          }
+        }
+      }
+    },
+    "limit_9": {
+      "pick_two_obj_and_place": {
+        "episodes": 2,
+        "successes": 2,
+        "success_rate": 1.0,
+        "success_rate_ci95": [
+          0.34238022750666547,
+          1.0
+        ],
+        "technical_errors": 0,
+        "llm_calls_total": 25,
+        "llm_calls_avg": 12.5,
+        "steps_avg": 16.0,
+        "latency_total": 31.781184295992716,
+        "latency_avg_per_episode": 15.890592147996358,
+        "prompt_tokens_total": 35682,
+        "completion_tokens_total": 963,
+        "trigger_counts": {
+          "initial_plan": 2,
+          "plan_exhausted": 18,
+          "T2_target_discovered": 3,
+          "T5_not_admissible": 2
+        },
+        "event_counts": {
+          "initial_plan": 2,
+          "plan_exhausted": 21,
+          "T2_target_discovered": 3,
+          "T5_not_admissible": 2
+        },
+        "validation_counts": {},
+        "rejected_action_rate": 0.0,
+        "by_task_type": {
+          "pick_two_obj_and_place": {
+            "n": 2,
+            "successes": 2,
+            "success_rate": 1.0
+          }
+        }
+      },
+      "pick_clean_then_place_in_recep": {
+        "episodes": 2,
+        "successes": 2,
+        "success_rate": 1.0,
+        "success_rate_ci95": [
+          0.34238022750666547,
+          1.0
+        ],
+        "technical_errors": 0,
+        "llm_calls_total": 9,
+        "llm_calls_avg": 4.5,
+        "steps_avg": 8.5,
+        "latency_total": 16.87971764600661,
+        "latency_avg_per_episode": 8.439858823003306,
+        "prompt_tokens_total": 12406,
+        "completion_tokens_total": 585,
+        "trigger_counts": {
+          "initial_plan": 2,
+          "plan_exhausted": 2,
+          "T5_not_admissible": 3,
+          "T2_target_discovered": 2
+        },
+        "event_counts": {
+          "initial_plan": 2,
+          "plan_exhausted": 4,
+          "T5_not_admissible": 3,
+          "T2_target_discovered": 2
+        },
+        "validation_counts": {},
+        "rejected_action_rate": 0.0,
+        "by_task_type": {
+          "pick_clean_then_place_in_recep": {
+            "n": 2,
+            "successes": 2,
+            "success_rate": 1.0
+          }
+        }
+      },
+      "pick_cool_then_place_in_recep": {
+        "episodes": 2,
+        "successes": 2,
+        "success_rate": 1.0,
+        "success_rate_ci95": [
+          0.34238022750666547,
+          1.0
+        ],
+        "technical_errors": 0,
+        "llm_calls_total": 10,
+        "llm_calls_avg": 5.0,
+        "steps_avg": 10.0,
+        "latency_total": 14.314755941995827,
+        "latency_avg_per_episode": 7.1573779709979135,
+        "prompt_tokens_total": 16210,
+        "completion_tokens_total": 404,
+        "trigger_counts": {
+          "initial_plan": 2,
+          "plan_exhausted": 6,
+          "T2_target_discovered": 2
+        },
+        "event_counts": {
+          "initial_plan": 2,
+          "plan_exhausted": 8,
+          "T2_target_discovered": 2
+        },
+        "validation_counts": {},
+        "rejected_action_rate": 0.0,
+        "by_task_type": {
+          "pick_cool_then_place_in_recep": {
+            "n": 2,
+            "successes": 2,
+            "success_rate": 1.0
+          }
+        }
+      },
+      "look_at_obj_in_light": {
+        "episodes": 2,
+        "successes": 2,
+        "success_rate": 1.0,
+        "success_rate_ci95": [
+          0.34238022750666547,
+          1.0
+        ],
+        "technical_errors": 0,
+        "llm_calls_total": 24,
+        "llm_calls_avg": 12.0,
+        "steps_avg": 12.5,
+        "latency_total": 28.27310655299516,
+        "latency_avg_per_episode": 14.13655327649758,
+        "prompt_tokens_total": 32788,
+        "completion_tokens_total": 875,
+        "trigger_counts": {
+          "initial_plan": 2,
+          "T2_target_discovered": 2,
+          "T5_not_admissible": 4,
+          "plan_exhausted": 15,
+          "T6_plan_contract": 1
+        },
+        "event_counts": {
+          "initial_plan": 2,
+          "T2_target_discovered": 2,
+          "plan_exhausted": 17,
+          "T5_not_admissible": 4,
+          "T6_plan_contract": 1
+        },
+        "validation_counts": {},
+        "rejected_action_rate": 0.0,
+        "by_task_type": {
+          "look_at_obj_in_light": {
+            "n": 2,
+            "successes": 2,
+            "success_rate": 1.0
+          }
+        }
+      },
+      "pick_heat_then_place_in_recep": {
+        "episodes": 2,
+        "successes": 2,
+        "success_rate": 1.0,
+        "success_rate_ci95": [
+          0.34238022750666547,
+          1.0
+        ],
+        "technical_errors": 0,
+        "llm_calls_total": 8,
+        "llm_calls_avg": 4.0,
+        "steps_avg": 9.0,
+        "latency_total": 11.662167808994127,
+        "latency_avg_per_episode": 5.8310839044970635,
+        "prompt_tokens_total": 12376,
+        "completion_tokens_total": 350,
+        "trigger_counts": {
+          "initial_plan": 2,
+          "T2_target_discovered": 1,
+          "plan_exhausted": 5
+        },
+        "event_counts": {
+          "initial_plan": 2,
+          "T2_target_discovered": 1,
+          "plan_exhausted": 6
+        },
+        "validation_counts": {},
+        "rejected_action_rate": 0.0,
+        "by_task_type": {
+          "pick_heat_then_place_in_recep": {
+            "n": 2,
+            "successes": 2,
+            "success_rate": 1.0
+          }
+        }
+      },
+      "pick_and_place_simple": {
+        "episodes": 2,
+        "successes": 2,
+        "success_rate": 1.0,
+        "success_rate_ci95": [
+          0.34238022750666547,
+          1.0
+        ],
+        "technical_errors": 0,
+        "llm_calls_total": 44,
+        "llm_calls_avg": 22.0,
+        "steps_avg": 24.0,
+        "latency_total": 53.30857799801743,
+        "latency_avg_per_episode": 26.654288999008713,
+        "prompt_tokens_total": 71857,
+        "completion_tokens_total": 1413,
+        "trigger_counts": {
+          "initial_plan": 2,
+          "T2_target_discovered": 2,
+          "plan_exhausted": 40
+        },
+        "event_counts": {
+          "initial_plan": 2,
+          "T2_target_discovered": 2,
+          "plan_exhausted": 42
+        },
+        "validation_counts": {},
+        "rejected_action_rate": 0.0,
+        "by_task_type": {
+          "pick_and_place_simple": {
+            "n": 2,
+            "successes": 2,
+            "success_rate": 1.0
+          }
+        }
+      }
+    }
+  },
+  "case_catalog": [
+    {
+      "condition": "limit_3",
+      "index": 0,
+      "game_file": "/data/alfworld/json_2.1.1/valid_seen/pick_two_obj_and_place-Book-None-Desk-302/trial_T20190906_181233_363875/game.tw-pddl",
+      "task": "find two book and put them in desk.",
+      "task_type": "pick_two_obj_and_place",
+      "success": true,
+      "calls": 11,
+      "steps": 14,
+      "flags": [],
+      "trigger_counts": {
+        "initial_plan": 1,
+        "plan_exhausted": 8,
+        "T2_target_discovered": 1,
+        "T5_not_admissible": 1
+      },
+      "event_counts": {
+        "initial_plan": 1,
+        "plan_exhausted": 9,
+        "T2_target_discovered": 1,
+        "T5_not_admissible": 1
+      },
+      "validation_counts": {}
+    },
+    {
+      "condition": "limit_3",
+      "index": 1,
+      "game_file": "/data/alfworld/json_2.1.1/valid_seen/pick_clean_then_place_in_recep-DishSponge-None-Cart-401/trial_T20190907_024634_972453/game.tw-pddl",
+      "task": "put a clean dishsponge in cart.",
+      "task_type": "pick_clean_then_place_in_recep",
+      "success": true,
+      "calls": 6,
+      "steps": 10,
+      "flags": [],
+      "trigger_counts": {
+        "initial_plan": 1,
+        "plan_exhausted": 1,
+        "T5_not_admissible": 3,
+        "T2_target_discovered": 1
+      },
+      "event_counts": {
+        "initial_plan": 1,
+        "plan_exhausted": 2,
+        "T5_not_admissible": 3,
+        "T2_target_discovered": 1
+      },
+      "validation_counts": {}
+    },
+    {
+      "condition": "limit_3",
+      "index": 2,
+      "game_file": "/data/alfworld/json_2.1.1/valid_seen/pick_cool_then_place_in_recep-Tomato-None-GarbageCan-6/trial_T20190909_082934_483899/game.tw-pddl",
+      "task": "cool some tomato and put it in garbagecan.",
+      "task_type": "pick_cool_then_place_in_recep",
+      "success": true,
+      "calls": 7,
+      "steps": 12,
+      "flags": [],
+      "trigger_counts": {
+        "initial_plan": 1,
+        "plan_exhausted": 5,
+        "T2_target_discovered": 1
+      },
+      "event_counts": {
+        "initial_plan": 1,
+        "plan_exhausted": 6,
+        "T2_target_discovered": 1
+      },
+      "validation_counts": {}
+    },
+    {
+      "condition": "limit_3",
+      "index": 3,
+      "game_file": "/data/alfworld/json_2.1.1/valid_seen/look_at_obj_in_light-CD-None-DeskLamp-320/trial_T20190907_224451_655673/game.tw-pddl",
+      "task": "look at cd under the desklamp.",
+      "task_type": "look_at_obj_in_light",
+      "success": true,
+      "calls": 8,
+      "steps": 9,
+      "flags": [],
+      "trigger_counts": {
+        "initial_plan": 1,
+        "T2_target_discovered": 1,
+        "T5_not_admissible": 3,
+        "plan_exhausted": 3
+      },
+      "event_counts": {
+        "initial_plan": 1,
+        "T2_target_discovered": 1,
+        "plan_exhausted": 4,
+        "T5_not_admissible": 3
+      },
+      "validation_counts": {}
+    },
+    {
+      "condition": "limit_3",
+      "index": 4,
+      "game_file": "/data/alfworld/json_2.1.1/valid_seen/pick_heat_then_place_in_recep-Mug-None-Cabinet-3/trial_T20190909_014639_335717/game.tw-pddl",
+      "task": "put a hot mug in cabinet.",
+      "task_type": "pick_heat_then_place_in_recep",
+      "success": true,
+      "calls": 2,
+      "steps": 7,
+      "flags": [],
+      "trigger_counts": {
+        "initial_plan": 1,
+        "T2_target_discovered": 1
+      },
+      "event_counts": {
+        "initial_plan": 1,
+        "T2_target_discovered": 1,
+        "plan_exhausted": 1
+      },
+      "validation_counts": {}
+    },
+    {
+      "condition": "limit_3",
+      "index": 5,
+      "game_file": "/data/alfworld/json_2.1.1/valid_seen/pick_cool_then_place_in_recep-Lettuce-None-CounterTop-1/trial_T20190908_042713_075616/game.tw-pddl",
+      "task": "cool some lettuce and put it in countertop.",
+      "task_type": "pick_cool_then_place_in_recep",
+      "success": true,
+      "calls": 3,
+      "steps": 8,
+      "flags": [],
+      "trigger_counts": {
+        "initial_plan": 1,
+        "plan_exhausted": 1,
+        "T2_target_discovered": 1
+      },
+      "event_counts": {
+        "initial_plan": 1,
+        "plan_exhausted": 2,
+        "T2_target_discovered": 1
+      },
+      "validation_counts": {}
+    },
+    {
+      "condition": "limit_3",
+      "index": 6,
+      "game_file": "/data/alfworld/json_2.1.1/valid_seen/pick_and_place_simple-Candle-None-Toilet-407/trial_T20190909_055248_059513/game.tw-pddl",
+      "task": "put a candle in toilet.",
+      "task_type": "pick_and_place_simple",
+      "success": true,
+      "calls": 2,
+      "steps": 4,
+      "flags": [],
+      "trigger_counts": {
+        "initial_plan": 1,
+        "T2_target_discovered": 1
+      },
+      "event_counts": {
+        "initial_plan": 1,
+        "T2_target_discovered": 1,
+        "plan_exhausted": 1
+      },
+      "validation_counts": {}
+    },
+    {
+      "condition": "limit_3",
+      "index": 7,
+      "game_file": "/data/alfworld/json_2.1.1/valid_seen/pick_two_obj_and_place-SprayBottle-None-Toilet-402/trial_T20190910_222914_814642/game.tw-pddl",
+      "task": "find two spraybottle and put them in toilet.",
+      "task_type": "pick_two_obj_and_place",
+      "success": true,
+      "calls": 14,
+      "steps": 18,
+      "flags": [],
+      "trigger_counts": {
+        "initial_plan": 1,
+        "plan_exhausted": 10,
+        "T2_target_discovered": 2,
+        "T5_not_admissible": 1
+      },
+      "event_counts": {
+        "initial_plan": 1,
+        "plan_exhausted": 12,
+        "T2_target_discovered": 2,
+        "T5_not_admissible": 1
+      },
+      "validation_counts": {}
+    },
+    {
+      "condition": "limit_3",
+      "index": 8,
+      "game_file": "/data/alfworld/json_2.1.1/valid_seen/pick_heat_then_place_in_recep-Potato-None-Fridge-11/trial_T20190909_011341_436523/game.tw-pddl",
+      "task": "put a hot potato in fridge.",
+      "task_type": "pick_heat_then_place_in_recep",
+      "success": true,
+      "calls": 6,
+      "steps": 11,
+      "flags": [],
+      "trigger_counts": {
+        "initial_plan": 1,
+        "plan_exhausted": 5
+      },
+      "event_counts": {
+        "initial_plan": 1,
+        "plan_exhausted": 5
+      },
+      "validation_counts": {}
+    },
+    {
+      "condition": "limit_3",
+      "index": 9,
+      "game_file": "/data/alfworld/json_2.1.1/valid_seen/pick_clean_then_place_in_recep-Spatula-None-DiningTable-4/trial_T20190909_002804_564168/game.tw-pddl",
+      "task": "clean some spatula and put it in diningtable.",
+      "task_type": "pick_clean_then_place_in_recep",
+      "success": true,
+      "calls": 3,
+      "steps": 7,
+      "flags": [],
+      "trigger_counts": {
+        "initial_plan": 1,
+        "plan_exhausted": 1,
+        "T2_target_discovered": 1
+      },
+      "event_counts": {
+        "initial_plan": 1,
+        "plan_exhausted": 2,
+        "T2_target_discovered": 1
+      },
+      "validation_counts": {}
+    },
+    {
+      "condition": "limit_3",
+      "index": 10,
+      "game_file": "/data/alfworld/json_2.1.1/valid_seen/pick_and_place_simple-WineBottle-None-Shelf-7/trial_T20190907_200154_378982/game.tw-pddl",
+      "task": "put some winebottle on shelf.",
+      "task_type": "pick_and_place_simple",
+      "success": true,
+      "calls": 42,
+      "steps": 44,
+      "flags": [],
+      "trigger_counts": {
+        "initial_plan": 1,
+        "plan_exhausted": 40,
+        "T2_target_discovered": 1
+      },
+      "event_counts": {
+        "initial_plan": 1,
+        "plan_exhausted": 41,
+        "T2_target_discovered": 1
+      },
+      "validation_counts": {}
+    },
+    {
+      "condition": "limit_3",
+      "index": 11,
+      "game_file": "/data/alfworld/json_2.1.1/valid_seen/look_at_obj_in_light-KeyChain-None-DeskLamp-327/trial_T20190906_202601_548273/game.tw-pddl",
+      "task": "examine the keychain with the desklamp.",
+      "task_type": "look_at_obj_in_light",
+      "success": true,
+      "calls": 16,
+      "steps": 16,
+      "flags": [],
+      "trigger_counts": {
+        "initial_plan": 1,
+        "plan_exhausted": 12,
+        "T5_not_admissible": 1,
+        "T2_target_discovered": 1,
+        "T6_plan_contract": 1
+      },
+      "event_counts": {
+        "initial_plan": 1,
+        "plan_exhausted": 13,
+        "T5_not_admissible": 1,
+        "T2_target_discovered": 1,
+        "T6_plan_contract": 1
+      },
+      "validation_counts": {}
+    },
+    {
+      "condition": "limit_6",
+      "index": 0,
+      "game_file": "/data/alfworld/json_2.1.1/valid_seen/pick_two_obj_and_place-Book-None-Desk-302/trial_T20190906_181233_363875/game.tw-pddl",
+      "task": "find two book and put them in desk.",
+      "task_type": "pick_two_obj_and_place",
+      "success": true,
+      "calls": 11,
+      "steps": 14,
+      "flags": [],
+      "trigger_counts": {
+        "initial_plan": 1,
+        "plan_exhausted": 8,
+        "T2_target_discovered": 1,
+        "T5_not_admissible": 1
+      },
+      "event_counts": {
+        "initial_plan": 1,
+        "plan_exhausted": 9,
+        "T2_target_discovered": 1,
+        "T5_not_admissible": 1
+      },
+      "validation_counts": {}
+    },
+    {
+      "condition": "limit_6",
+      "index": 1,
+      "game_file": "/data/alfworld/json_2.1.1/valid_seen/pick_clean_then_place_in_recep-DishSponge-None-Cart-401/trial_T20190907_024634_972453/game.tw-pddl",
+      "task": "put a clean dishsponge in cart.",
+      "task_type": "pick_clean_then_place_in_recep",
+      "success": true,
+      "calls": 6,
+      "steps": 10,
+      "flags": [],
+      "trigger_counts": {
+        "initial_plan": 1,
+        "plan_exhausted": 1,
+        "T5_not_admissible": 3,
+        "T2_target_discovered": 1
+      },
+      "event_counts": {
+        "initial_plan": 1,
+        "plan_exhausted": 2,
+        "T5_not_admissible": 3,
+        "T2_target_discovered": 1
+      },
+      "validation_counts": {}
+    },
+    {
+      "condition": "limit_6",
+      "index": 2,
+      "game_file": "/data/alfworld/json_2.1.1/valid_seen/pick_cool_then_place_in_recep-Tomato-None-GarbageCan-6/trial_T20190909_082934_483899/game.tw-pddl",
+      "task": "cool some tomato and put it in garbagecan.",
+      "task_type": "pick_cool_then_place_in_recep",
+      "success": true,
+      "calls": 7,
+      "steps": 12,
+      "flags": [],
+      "trigger_counts": {
+        "initial_plan": 1,
+        "plan_exhausted": 5,
+        "T2_target_discovered": 1
+      },
+      "event_counts": {
+        "initial_plan": 1,
+        "plan_exhausted": 6,
+        "T2_target_discovered": 1
+      },
+      "validation_counts": {}
+    },
+    {
+      "condition": "limit_6",
+      "index": 3,
+      "game_file": "/data/alfworld/json_2.1.1/valid_seen/look_at_obj_in_light-CD-None-DeskLamp-320/trial_T20190907_224451_655673/game.tw-pddl",
+      "task": "look at cd under the desklamp.",
+      "task_type": "look_at_obj_in_light",
+      "success": true,
+      "calls": 8,
+      "steps": 9,
+      "flags": [],
+      "trigger_counts": {
+        "initial_plan": 1,
+        "T2_target_discovered": 1,
+        "T5_not_admissible": 3,
+        "plan_exhausted": 3
+      },
+      "event_counts": {
+        "initial_plan": 1,
+        "T2_target_discovered": 1,
+        "plan_exhausted": 4,
+        "T5_not_admissible": 3
+      },
+      "validation_counts": {}
+    },
+    {
+      "condition": "limit_6",
+      "index": 4,
+      "game_file": "/data/alfworld/json_2.1.1/valid_seen/pick_heat_then_place_in_recep-Mug-None-Cabinet-3/trial_T20190909_014639_335717/game.tw-pddl",
+      "task": "put a hot mug in cabinet.",
+      "task_type": "pick_heat_then_place_in_recep",
+      "success": true,
+      "calls": 2,
+      "steps": 7,
+      "flags": [],
+      "trigger_counts": {
+        "initial_plan": 1,
+        "T2_target_discovered": 1
+      },
+      "event_counts": {
+        "initial_plan": 1,
+        "T2_target_discovered": 1,
+        "plan_exhausted": 1
+      },
+      "validation_counts": {}
+    },
+    {
+      "condition": "limit_6",
+      "index": 5,
+      "game_file": "/data/alfworld/json_2.1.1/valid_seen/pick_cool_then_place_in_recep-Lettuce-None-CounterTop-1/trial_T20190908_042713_075616/game.tw-pddl",
+      "task": "cool some lettuce and put it in countertop.",
+      "task_type": "pick_cool_then_place_in_recep",
+      "success": true,
+      "calls": 3,
+      "steps": 8,
+      "flags": [],
+      "trigger_counts": {
+        "initial_plan": 1,
+        "plan_exhausted": 1,
+        "T2_target_discovered": 1
+      },
+      "event_counts": {
+        "initial_plan": 1,
+        "plan_exhausted": 2,
+        "T2_target_discovered": 1
+      },
+      "validation_counts": {}
+    },
+    {
+      "condition": "limit_6",
+      "index": 6,
+      "game_file": "/data/alfworld/json_2.1.1/valid_seen/pick_and_place_simple-Candle-None-Toilet-407/trial_T20190909_055248_059513/game.tw-pddl",
+      "task": "put a candle in toilet.",
+      "task_type": "pick_and_place_simple",
+      "success": true,
+      "calls": 2,
+      "steps": 4,
+      "flags": [],
+      "trigger_counts": {
+        "initial_plan": 1,
+        "T2_target_discovered": 1
+      },
+      "event_counts": {
+        "initial_plan": 1,
+        "T2_target_discovered": 1,
+        "plan_exhausted": 1
+      },
+      "validation_counts": {}
+    },
+    {
+      "condition": "limit_6",
+      "index": 7,
+      "game_file": "/data/alfworld/json_2.1.1/valid_seen/pick_two_obj_and_place-SprayBottle-None-Toilet-402/trial_T20190910_222914_814642/game.tw-pddl",
+      "task": "find two spraybottle and put them in toilet.",
+      "task_type": "pick_two_obj_and_place",
+      "success": true,
+      "calls": 14,
+      "steps": 18,
+      "flags": [],
+      "trigger_counts": {
+        "initial_plan": 1,
+        "plan_exhausted": 10,
+        "T2_target_discovered": 2,
+        "T5_not_admissible": 1
+      },
+      "event_counts": {
+        "initial_plan": 1,
+        "plan_exhausted": 12,
+        "T2_target_discovered": 2,
+        "T5_not_admissible": 1
+      },
+      "validation_counts": {}
+    },
+    {
+      "condition": "limit_6",
+      "index": 8,
+      "game_file": "/data/alfworld/json_2.1.1/valid_seen/pick_heat_then_place_in_recep-Potato-None-Fridge-11/trial_T20190909_011341_436523/game.tw-pddl",
+      "task": "put a hot potato in fridge.",
+      "task_type": "pick_heat_then_place_in_recep",
+      "success": true,
+      "calls": 6,
+      "steps": 11,
+      "flags": [],
+      "trigger_counts": {
+        "initial_plan": 1,
+        "plan_exhausted": 5
+      },
+      "event_counts": {
+        "initial_plan": 1,
+        "plan_exhausted": 5
+      },
+      "validation_counts": {}
+    },
+    {
+      "condition": "limit_6",
+      "index": 9,
+      "game_file": "/data/alfworld/json_2.1.1/valid_seen/pick_clean_then_place_in_recep-Spatula-None-DiningTable-4/trial_T20190909_002804_564168/game.tw-pddl",
+      "task": "clean some spatula and put it in diningtable.",
+      "task_type": "pick_clean_then_place_in_recep",
+      "success": true,
+      "calls": 3,
+      "steps": 7,
+      "flags": [],
+      "trigger_counts": {
+        "initial_plan": 1,
+        "plan_exhausted": 1,
+        "T2_target_discovered": 1
+      },
+      "event_counts": {
+        "initial_plan": 1,
+        "plan_exhausted": 2,
+        "T2_target_discovered": 1
+      },
+      "validation_counts": {}
+    },
+    {
+      "condition": "limit_6",
+      "index": 10,
+      "game_file": "/data/alfworld/json_2.1.1/valid_seen/pick_and_place_simple-WineBottle-None-Shelf-7/trial_T20190907_200154_378982/game.tw-pddl",
+      "task": "put some winebottle on shelf.",
+      "task_type": "pick_and_place_simple",
+      "success": true,
+      "calls": 42,
+      "steps": 44,
+      "flags": [],
+      "trigger_counts": {
+        "initial_plan": 1,
+        "plan_exhausted": 40,
+        "T2_target_discovered": 1
+      },
+      "event_counts": {
+        "initial_plan": 1,
+        "plan_exhausted": 41,
+        "T2_target_discovered": 1
+      },
+      "validation_counts": {}
+    },
+    {
+      "condition": "limit_6",
+      "index": 11,
+      "game_file": "/data/alfworld/json_2.1.1/valid_seen/look_at_obj_in_light-KeyChain-None-DeskLamp-327/trial_T20190906_202601_548273/game.tw-pddl",
+      "task": "examine the keychain with the desklamp.",
+      "task_type": "look_at_obj_in_light",
+      "success": true,
+      "calls": 16,
+      "steps": 16,
+      "flags": [],
+      "trigger_counts": {
+        "initial_plan": 1,
+        "plan_exhausted": 12,
+        "T5_not_admissible": 1,
+        "T2_target_discovered": 1,
+        "T6_plan_contract": 1
+      },
+      "event_counts": {
+        "initial_plan": 1,
+        "plan_exhausted": 13,
+        "T5_not_admissible": 1,
+        "T2_target_discovered": 1,
+        "T6_plan_contract": 1
+      },
+      "validation_counts": {}
+    },
+    {
+      "condition": "limit_9",
+      "index": 0,
+      "game_file": "/data/alfworld/json_2.1.1/valid_seen/pick_two_obj_and_place-Book-None-Desk-302/trial_T20190906_181233_363875/game.tw-pddl",
+      "task": "find two book and put them in desk.",
+      "task_type": "pick_two_obj_and_place",
+      "success": true,
+      "calls": 11,
+      "steps": 14,
+      "flags": [],
+      "trigger_counts": {
+        "initial_plan": 1,
+        "plan_exhausted": 8,
+        "T2_target_discovered": 1,
+        "T5_not_admissible": 1
+      },
+      "event_counts": {
+        "initial_plan": 1,
+        "plan_exhausted": 9,
+        "T2_target_discovered": 1,
+        "T5_not_admissible": 1
+      },
+      "validation_counts": {}
+    },
+    {
+      "condition": "limit_9",
+      "index": 1,
+      "game_file": "/data/alfworld/json_2.1.1/valid_seen/pick_clean_then_place_in_recep-DishSponge-None-Cart-401/trial_T20190907_024634_972453/game.tw-pddl",
+      "task": "put a clean dishsponge in cart.",
+      "task_type": "pick_clean_then_place_in_recep",
+      "success": true,
+      "calls": 6,
+      "steps": 10,
+      "flags": [],
+      "trigger_counts": {
+        "initial_plan": 1,
+        "plan_exhausted": 1,
+        "T5_not_admissible": 3,
+        "T2_target_discovered": 1
+      },
+      "event_counts": {
+        "initial_plan": 1,
+        "plan_exhausted": 2,
+        "T5_not_admissible": 3,
+        "T2_target_discovered": 1
+      },
+      "validation_counts": {}
+    },
+    {
+      "condition": "limit_9",
+      "index": 2,
+      "game_file": "/data/alfworld/json_2.1.1/valid_seen/pick_cool_then_place_in_recep-Tomato-None-GarbageCan-6/trial_T20190909_082934_483899/game.tw-pddl",
+      "task": "cool some tomato and put it in garbagecan.",
+      "task_type": "pick_cool_then_place_in_recep",
+      "success": true,
+      "calls": 7,
+      "steps": 12,
+      "flags": [],
+      "trigger_counts": {
+        "initial_plan": 1,
+        "plan_exhausted": 5,
+        "T2_target_discovered": 1
+      },
+      "event_counts": {
+        "initial_plan": 1,
+        "plan_exhausted": 6,
+        "T2_target_discovered": 1
+      },
+      "validation_counts": {}
+    },
+    {
+      "condition": "limit_9",
+      "index": 3,
+      "game_file": "/data/alfworld/json_2.1.1/valid_seen/look_at_obj_in_light-CD-None-DeskLamp-320/trial_T20190907_224451_655673/game.tw-pddl",
+      "task": "look at cd under the desklamp.",
+      "task_type": "look_at_obj_in_light",
+      "success": true,
+      "calls": 8,
+      "steps": 9,
+      "flags": [],
+      "trigger_counts": {
+        "initial_plan": 1,
+        "T2_target_discovered": 1,
+        "T5_not_admissible": 3,
+        "plan_exhausted": 3
+      },
+      "event_counts": {
+        "initial_plan": 1,
+        "T2_target_discovered": 1,
+        "plan_exhausted": 4,
+        "T5_not_admissible": 3
+      },
+      "validation_counts": {}
+    },
+    {
+      "condition": "limit_9",
+      "index": 4,
+      "game_file": "/data/alfworld/json_2.1.1/valid_seen/pick_heat_then_place_in_recep-Mug-None-Cabinet-3/trial_T20190909_014639_335717/game.tw-pddl",
+      "task": "put a hot mug in cabinet.",
+      "task_type": "pick_heat_then_place_in_recep",
+      "success": true,
+      "calls": 2,
+      "steps": 7,
+      "flags": [],
+      "trigger_counts": {
+        "initial_plan": 1,
+        "T2_target_discovered": 1
+      },
+      "event_counts": {
+        "initial_plan": 1,
+        "T2_target_discovered": 1,
+        "plan_exhausted": 1
+      },
+      "validation_counts": {}
+    },
+    {
+      "condition": "limit_9",
+      "index": 5,
+      "game_file": "/data/alfworld/json_2.1.1/valid_seen/pick_cool_then_place_in_recep-Lettuce-None-CounterTop-1/trial_T20190908_042713_075616/game.tw-pddl",
+      "task": "cool some lettuce and put it in countertop.",
+      "task_type": "pick_cool_then_place_in_recep",
+      "success": true,
+      "calls": 3,
+      "steps": 8,
+      "flags": [],
+      "trigger_counts": {
+        "initial_plan": 1,
+        "plan_exhausted": 1,
+        "T2_target_discovered": 1
+      },
+      "event_counts": {
+        "initial_plan": 1,
+        "plan_exhausted": 2,
+        "T2_target_discovered": 1
+      },
+      "validation_counts": {}
+    },
+    {
+      "condition": "limit_9",
+      "index": 6,
+      "game_file": "/data/alfworld/json_2.1.1/valid_seen/pick_and_place_simple-Candle-None-Toilet-407/trial_T20190909_055248_059513/game.tw-pddl",
+      "task": "put a candle in toilet.",
+      "task_type": "pick_and_place_simple",
+      "success": true,
+      "calls": 2,
+      "steps": 4,
+      "flags": [],
+      "trigger_counts": {
+        "initial_plan": 1,
+        "T2_target_discovered": 1
+      },
+      "event_counts": {
+        "initial_plan": 1,
+        "T2_target_discovered": 1,
+        "plan_exhausted": 1
+      },
+      "validation_counts": {}
+    },
+    {
+      "condition": "limit_9",
+      "index": 7,
+      "game_file": "/data/alfworld/json_2.1.1/valid_seen/pick_two_obj_and_place-SprayBottle-None-Toilet-402/trial_T20190910_222914_814642/game.tw-pddl",
+      "task": "find two spraybottle and put them in toilet.",
+      "task_type": "pick_two_obj_and_place",
+      "success": true,
+      "calls": 14,
+      "steps": 18,
+      "flags": [],
+      "trigger_counts": {
+        "initial_plan": 1,
+        "plan_exhausted": 10,
+        "T2_target_discovered": 2,
+        "T5_not_admissible": 1
+      },
+      "event_counts": {
+        "initial_plan": 1,
+        "plan_exhausted": 12,
+        "T2_target_discovered": 2,
+        "T5_not_admissible": 1
+      },
+      "validation_counts": {}
+    },
+    {
+      "condition": "limit_9",
+      "index": 8,
+      "game_file": "/data/alfworld/json_2.1.1/valid_seen/pick_heat_then_place_in_recep-Potato-None-Fridge-11/trial_T20190909_011341_436523/game.tw-pddl",
+      "task": "put a hot potato in fridge.",
+      "task_type": "pick_heat_then_place_in_recep",
+      "success": true,
+      "calls": 6,
+      "steps": 11,
+      "flags": [],
+      "trigger_counts": {
+        "initial_plan": 1,
+        "plan_exhausted": 5
+      },
+      "event_counts": {
+        "initial_plan": 1,
+        "plan_exhausted": 5
+      },
+      "validation_counts": {}
+    },
+    {
+      "condition": "limit_9",
+      "index": 9,
+      "game_file": "/data/alfworld/json_2.1.1/valid_seen/pick_clean_then_place_in_recep-Spatula-None-DiningTable-4/trial_T20190909_002804_564168/game.tw-pddl",
+      "task": "clean some spatula and put it in diningtable.",
+      "task_type": "pick_clean_then_place_in_recep",
+      "success": true,
+      "calls": 3,
+      "steps": 7,
+      "flags": [],
+      "trigger_counts": {
+        "initial_plan": 1,
+        "plan_exhausted": 1,
+        "T2_target_discovered": 1
+      },
+      "event_counts": {
+        "initial_plan": 1,
+        "plan_exhausted": 2,
+        "T2_target_discovered": 1
+      },
+      "validation_counts": {}
+    },
+    {
+      "condition": "limit_9",
+      "index": 10,
+      "game_file": "/data/alfworld/json_2.1.1/valid_seen/pick_and_place_simple-WineBottle-None-Shelf-7/trial_T20190907_200154_378982/game.tw-pddl",
+      "task": "put some winebottle on shelf.",
+      "task_type": "pick_and_place_simple",
+      "success": true,
+      "calls": 42,
+      "steps": 44,
+      "flags": [],
+      "trigger_counts": {
+        "initial_plan": 1,
+        "plan_exhausted": 40,
+        "T2_target_discovered": 1
+      },
+      "event_counts": {
+        "initial_plan": 1,
+        "plan_exhausted": 41,
+        "T2_target_discovered": 1
+      },
+      "validation_counts": {}
+    },
+    {
+      "condition": "limit_9",
+      "index": 11,
+      "game_file": "/data/alfworld/json_2.1.1/valid_seen/look_at_obj_in_light-KeyChain-None-DeskLamp-327/trial_T20190906_202601_548273/game.tw-pddl",
+      "task": "examine the keychain with the desklamp.",
+      "task_type": "look_at_obj_in_light",
+      "success": true,
+      "calls": 16,
+      "steps": 16,
+      "flags": [],
+      "trigger_counts": {
+        "initial_plan": 1,
+        "plan_exhausted": 12,
+        "T5_not_admissible": 1,
+        "T2_target_discovered": 1,
+        "T6_plan_contract": 1
+      },
+      "event_counts": {
+        "initial_plan": 1,
+        "plan_exhausted": 13,
+        "T5_not_admissible": 1,
+        "T2_target_discovered": 1,
+        "T6_plan_contract": 1
+      },
+      "validation_counts": {}
+    }
+  ],
+  "matched_cases_ranked": [],
+  "metrics": {
+    "limit_3": {
+      "episodes": 12,
+      "successes": 12,
+      "success_rate": 1.0,
+      "success_rate_ci95": [
+        0.7575059933447693,
+        1.0
+      ],
+      "technical_errors": 0,
+      "llm_calls_total": 120,
+      "llm_calls_avg": 10.0,
+      "steps_avg": 13.333333333333334,
+      "latency_total": 156.93875993599067,
+      "latency_avg_per_episode": 13.07822999466589,
+      "prompt_tokens_total": 181319,
+      "completion_tokens_total": 4590,
+      "trigger_counts": {
+        "initial_plan": 12,
+        "plan_exhausted": 86,
+        "T2_target_discovered": 12,
+        "T5_not_admissible": 9,
+        "T6_plan_contract": 1
+      },
+      "event_counts": {
+        "initial_plan": 12,
+        "plan_exhausted": 98,
+        "T2_target_discovered": 12,
+        "T5_not_admissible": 9,
+        "T6_plan_contract": 1
+      },
+      "validation_counts": {},
+      "rejected_action_rate": 0.0,
+      "by_task_type": {
+        "look_at_obj_in_light": {
+          "n": 2,
+          "successes": 2,
+          "success_rate": 1.0
+        },
+        "pick_and_place_simple": {
+          "n": 2,
+          "successes": 2,
+          "success_rate": 1.0
+        },
+        "pick_clean_then_place_in_recep": {
+          "n": 2,
+          "successes": 2,
+          "success_rate": 1.0
+        },
+        "pick_cool_then_place_in_recep": {
+          "n": 2,
+          "successes": 2,
+          "success_rate": 1.0
+        },
+        "pick_heat_then_place_in_recep": {
+          "n": 2,
+          "successes": 2,
+          "success_rate": 1.0
+        },
+        "pick_two_obj_and_place": {
+          "n": 2,
+          "successes": 2,
+          "success_rate": 1.0
+        }
+      }
+    },
+    "limit_6": {
+      "episodes": 12,
+      "successes": 12,
+      "success_rate": 1.0,
+      "success_rate_ci95": [
+        0.7575059933447693,
+        1.0
+      ],
+      "technical_errors": 0,
+      "llm_calls_total": 120,
+      "llm_calls_avg": 10.0,
+      "steps_avg": 13.333333333333334,
+      "latency_total": 156.77836183801992,
+      "latency_avg_per_episode": 13.06486348650166,
+      "prompt_tokens_total": 181319,
+      "completion_tokens_total": 4590,
+      "trigger_counts": {
+        "initial_plan": 12,
+        "plan_exhausted": 86,
+        "T2_target_discovered": 12,
+        "T5_not_admissible": 9,
+        "T6_plan_contract": 1
+      },
+      "event_counts": {
+        "initial_plan": 12,
+        "plan_exhausted": 98,
+        "T2_target_discovered": 12,
+        "T5_not_admissible": 9,
+        "T6_plan_contract": 1
+      },
+      "validation_counts": {},
+      "rejected_action_rate": 0.0,
+      "by_task_type": {
+        "look_at_obj_in_light": {
+          "n": 2,
+          "successes": 2,
+          "success_rate": 1.0
+        },
+        "pick_and_place_simple": {
+          "n": 2,
+          "successes": 2,
+          "success_rate": 1.0
+        },
+        "pick_clean_then_place_in_recep": {
+          "n": 2,
+          "successes": 2,
+          "success_rate": 1.0
+        },
+        "pick_cool_then_place_in_recep": {
+          "n": 2,
+          "successes": 2,
+          "success_rate": 1.0
+        },
+        "pick_heat_then_place_in_recep": {
+          "n": 2,
+          "successes": 2,
+          "success_rate": 1.0
+        },
+        "pick_two_obj_and_place": {
+          "n": 2,
+          "successes": 2,
+          "success_rate": 1.0
+        }
+      }
+    },
+    "limit_9": {
+      "episodes": 12,
+      "successes": 12,
+      "success_rate": 1.0,
+      "success_rate_ci95": [
+        0.7575059933447693,
+        1.0
+      ],
+      "technical_errors": 0,
+      "llm_calls_total": 120,
+      "llm_calls_avg": 10.0,
+      "steps_avg": 13.333333333333334,
+      "latency_total": 156.21951024400187,
+      "latency_avg_per_episode": 13.018292520333489,
+      "prompt_tokens_total": 181319,
+      "completion_tokens_total": 4590,
+      "trigger_counts": {
+        "initial_plan": 12,
+        "plan_exhausted": 86,
+        "T2_target_discovered": 12,
+        "T5_not_admissible": 9,
+        "T6_plan_contract": 1
+      },
+      "event_counts": {
+        "initial_plan": 12,
+        "plan_exhausted": 98,
+        "T2_target_discovered": 12,
+        "T5_not_admissible": 9,
+        "T6_plan_contract": 1
+      },
+      "validation_counts": {},
+      "rejected_action_rate": 0.0,
+      "by_task_type": {
+        "look_at_obj_in_light": {
+          "n": 2,
+          "successes": 2,
+          "success_rate": 1.0
+        },
+        "pick_and_place_simple": {
+          "n": 2,
+          "successes": 2,
+          "success_rate": 1.0
+        },
+        "pick_clean_then_place_in_recep": {
+          "n": 2,
+          "successes": 2,
+          "success_rate": 1.0
+        },
+        "pick_cool_then_place_in_recep": {
+          "n": 2,
+          "successes": 2,
+          "success_rate": 1.0
+        },
+        "pick_heat_then_place_in_recep": {
+          "n": 2,
+          "successes": 2,
+          "success_rate": 1.0
+        },
+        "pick_two_obj_and_place": {
+          "n": 2,
+          "successes": 2,
+          "success_rate": 1.0
+        }
+      }
+    }
+  },
+  "spec": {
+    "out_dir": "results/sensitivity_dev",
+    "manifest": "configs/manifests/dev.json",
+    "model": "qwen2.5:7b-instruct",
+    "conditions": [
+      {
+        "name": "limit_3",
+        "strategy": "event",
+        "args": {
+          "no-progress-limit": 3
+        }
+      },
+      {
+        "name": "limit_6",
+        "strategy": "event",
+        "args": {
+          "no-progress-limit": 6
+        }
+      },
+      {
+        "name": "limit_9",
+        "strategy": "event",
+        "args": {
+          "no-progress-limit": 9
+        }
+      }
+    ]
+  },
+  "algorithm_sha256": "94500ad86db4d0c410280dd79bdfde73574b6c9f2c067958bd10fc922048415c",
+  "notes": [
+    "All conditions must pass the frozen-source/manifest audit before entering this analysis.",
+    "Flags are overlapping diagnostics, not automatically established root causes.",
+    "Ranked explanatory cases are selected for interpretation, not random or representative samples."
+  ]
+}

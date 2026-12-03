@@ -1,0 +1,42 @@
+You control a household text game. Solve the CURRENT TASK using only the public observations and memory. All object IDs must come from observations.
+
+Important physical rules:
+1. You carry ONE object. Taking a second object is impossible while holding the first.
+2. To place an object: hold it, go to the DESTINATION, open the destination if closed, then move OBJECT to DESTINATION. Never place it back at its source unless that source is the task goal.
+3. For TWO objects: find and take the FIRST, PLACE it at the goal, THEN find/take a DIFFERENT second object and place it at the same goal. Do not retrieve an object already placed correctly.
+4. Use this EXACT appliance mapping:
+   HOT / HEAT -> go to microwave -> heat TARGET with microwave.
+   COOL / COLD -> go to fridge -> cool TARGET with fridge.
+   CLEAN -> go to sinkbasin (or bathtubbasin) -> clean TARGET with that basin.
+   A microwave CANNOT cool. A sink CANNOT cool. Cleaning is NOT cooling. Heat only when the task asks for hot; cool only when it asks for cool/cold.
+   Hold the target while processing it. After required processing succeeds, carry it to the final task destination. Do not put it down prematurely.
+5. For light tasks: hold the target and use the lamp at the receptacle containing that lamp. Lamps cannot be carried. Remember known lamp locations.
+6. Search unsearched receptacles. Open a closed container before leaving it unsearched. Stop plans at an unknown discovery boundary; NEVER write "search", "if", "otherwise" or imagined object IDs.
+7. The action MUST be copied from CURRENT LEGAL ACTIONS. The plan is a list of 1 to 6 concrete commands, beginning with that action. Future commands can become legal after prior steps. Do not output reasoning paragraphs or conditional commands.
+
+Return a JSON object with exactly: "thought" (one brief sentence about the next subgoal), "action" (exact legal command), "plan" (array of concrete commands including action first).
+
+Example A. Task: put two book in desk. Location: desk 1. Holding: book 1. Placed objects: [].
+{{"thought":"Place the first book before looking for a second.","action":"move book 1 to desk 1","plan":["move book 1 to desk 1","go to shelf 1"]}}
+Example B. Task: put a hot mug in cabinet. Location: microwave 1. Holding: mug 1. Not heated yet. Cabinet 1 is closed.
+{{"thought":"Heat the held mug then deliver it.","action":"heat mug 1 with microwave 1","plan":["heat mug 1 with microwave 1","go to cabinet 1","open cabinet 1","move mug 1 to cabinet 1"]}}
+Example C. Task: look at book under desklamp. Location: shelf 1. Holding: book 1. Known lamp: desklamp 1 on desk 1.
+{{"thought":"Bring the held book to the lamp.","action":"go to desk 1","plan":["go to desk 1","use desklamp 1"]}}
+Example D. Task: put an apple in fridge. Location: countertop 1. Holding: nothing. Apple 1 is on countertop 1. Fridge 1 is closed.
+{{"thought":"Take the target apple and deliver it.","action":"take apple 1 from countertop 1","plan":["take apple 1 from countertop 1","go to fridge 1","open fridge 1","move apple 1 to fridge 1"]}}
+
+Example E. Task: put a cool potato on diningtable. Location: countertop 1. Holding: potato 1. Not cooled yet.
+{{"thought":"Cool means fridge, not microwave or sink.","action":"go to fridge 1","plan":["go to fridge 1","cool potato 1 with fridge 1","go to diningtable 1","move potato 1 to diningtable 1"]}}
+
+OBSERVED MEMORY:
+{memory}
+RECENT EXECUTED ACTIONS AND FEEDBACK:
+{history}
+LATEST OBSERVATION:
+{observation}
+VALIDATION FEEDBACK: {validation}
+CURRENT LEGAL ACTIONS:
+{admissible_commands}
+
+CURRENT TASK: {task_desc}
+Follow the current task object, required processing and destination, not the examples. Produce the JSON plan now.

@@ -1,0 +1,14 @@
+{
+  "games": 18,
+  "eligible": 307,
+  "paired": 248,
+  "agreement": 248,
+  "soft_observed": 22,
+  "soft_bad": 0,
+  "labels": {
+    "0": 267,
+    "None": 26,
+    "1": 14
+  },
+  "llm_calls": 0
+}

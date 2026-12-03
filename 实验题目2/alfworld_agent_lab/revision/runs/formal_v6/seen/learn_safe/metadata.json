@@ -1,0 +1,56 @@
+{
+  "identity": {
+    "policy": "learn_safe",
+    "hashes": {
+      "agent_base.py": "2fd86b7a8d7145c8116d83a051b667deaf97f2dcce4d238fe16ec71b5bd8160a",
+      "agent_loop.py": "b419411871b31684040fd292f33c7a938f8d76905ac1715f42ee5c2b69975c7b",
+      "action_parser.py": "8de5bb84bf302c8ffffbb99e8727b15620abbcfafb4d142d488ef41ac9e5d455",
+      "memory.py": "ad62ce1d4aa29bc2ad8918b51316ff44e9908aa82bfa20503e26e727d759f82e",
+      "llm.py": "a69d356d68d1d076c1e077dff2a0d57cbf41453bef3ca96b3e2d3b0f99bdb2b4",
+      "strategies/base.py": "0bd44a939287af72336424715272f843c9439af1e3bbd58a59379c7b934650b2",
+      "strategies/event_triggered.py": "7250e22545e5d76cb2743ce3edab16ac9b7f114ae5087b2104da8cbb86188388",
+      "revision/policy.py": "2712d029616127e942b90b742c022e21c57fa1f113300b80ea95abef0d76874b",
+      "revision/episode.py": "898e9b9002c0990b320dbd482019d2722a03d3c4ea70c0f91a38ae543ee9b74b",
+      "revision/model.py": "877d34dbe12d09e1758610d7c3528d0ce18b2555fb0d10b52ee76bc240fc1823",
+      "revision/run.py": "4ddb64dd1dfdf00afb7f3ec734b300224b5f50eb296a9c6fea630792fa25d41b",
+      "revision/prompt.txt": "8ac137d96254b3665931966e67d24bb2c07959ce20077889bcf0722fbb6cba9d",
+      "revision/environment.yaml": "e144e27b747fdefc4db5f27300556199c9319ffe2e2b10239690d87b55d89a42",
+      "revision/design.json": "d9fc60e892a88a852c12d1cb0a1bb38a1bea8ec570bf7ab02438b7cf1b8089d8",
+      "revision/__init__.py": "b80eee89c06b11e8218f0c4c0030ae02dfe2ded925c191c702785b9d93919e22",
+      "revision/manifests/seen.json": "bf0f319685515bbd9fccbe1d3e8936556a5a10319b1b391abfc9924c76bb5107",
+      "revision/trigger.json": "4585b016e80a51853f2a768b8aa2701f864fb2951bf4b3316416df5f6458191a"
+    },
+    "model": "845dbda0ea48ed749caafd9e6037047aa19acfcfd82e704d7ca97d631a0b697e",
+    "server": {
+      "version": "0.5.13"
+    },
+    "seed": 42,
+    "temperature": 0.0,
+    "max_tokens": 256,
+    "max_steps": 50
+  },
+  "started": "2026-11-30T16:32:40.905635+00:00",
+  "loaded": {
+    "models": [
+      {
+        "name": "qwen2.5:7b-instruct",
+        "model": "qwen2.5:7b-instruct",
+        "size": 5560907776,
+        "digest": "845dbda0ea48ed749caafd9e6037047aa19acfcfd82e704d7ca97d631a0b697e",
+        "details": {
+          "parent_model": "",
+          "format": "gguf",
+          "family": "qwen2",
+          "families": [
+            "qwen2"
+          ],
+          "parameter_size": "7.6B",
+          "quantization_level": "Q4_K_M"
+        },
+        "expires_at": "2026-11-30T17:02:40.774974313Z",
+        "size_vram": 5560907776
+      }
+    ]
+  },
+  "warmup": "load only"
+}

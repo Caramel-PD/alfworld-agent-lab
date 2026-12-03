@@ -1,0 +1,304 @@
+{
+  "metrics": {
+    "event": {
+      "episodes": 30,
+      "successes": 27,
+      "success_rate": 0.9,
+      "success_rate_ci95": [
+        0.7437891742081646,
+        0.9654001112526649
+      ],
+      "technical_errors": 0,
+      "llm_calls_total": 368,
+      "llm_calls_avg": 12.266666666666667,
+      "steps_avg": 15.366666666666667,
+      "latency_total": 714.343322793975,
+      "latency_avg_per_episode": 23.811444093132497,
+      "prompt_tokens_total": 606410,
+      "completion_tokens_total": 15418,
+      "trigger_counts": {
+        "initial_plan": 30,
+        "plan_exhausted": 200,
+        "T5_not_admissible": 55,
+        "T2_target_discovered": 28,
+        "T6_plan_contract": 2,
+        "T4_no_progress": 53
+      },
+      "event_counts": {
+        "initial_plan": 30,
+        "plan_exhausted": 249,
+        "T5_not_admissible": 85,
+        "T2_target_discovered": 29,
+        "T6_plan_contract": 2,
+        "T4_no_progress": 53
+      },
+      "validation_counts": {},
+      "rejected_action_rate": 0.0,
+      "by_task_type": {
+        "look_at_obj_in_light": {
+          "n": 5,
+          "successes": 5,
+          "success_rate": 1.0
+        },
+        "pick_and_place_simple": {
+          "n": 5,
+          "successes": 5,
+          "success_rate": 1.0
+        },
+        "pick_clean_then_place_in_recep": {
+          "n": 5,
+          "successes": 4,
+          "success_rate": 0.8
+        },
+        "pick_cool_then_place_in_recep": {
+          "n": 5,
+          "successes": 4,
+          "success_rate": 0.8
+        },
+        "pick_heat_then_place_in_recep": {
+          "n": 5,
+          "successes": 5,
+          "success_rate": 1.0
+        },
+        "pick_two_obj_and_place": {
+          "n": 5,
+          "successes": 4,
+          "success_rate": 0.8
+        }
+      }
+    },
+    "without_target_discovery": {
+      "episodes": 30,
+      "successes": 27,
+      "success_rate": 0.9,
+      "success_rate_ci95": [
+        0.7437891742081646,
+        0.9654001112526649
+      ],
+      "technical_errors": 0,
+      "llm_calls_total": 369,
+      "llm_calls_avg": 12.3,
+      "steps_avg": 15.433333333333334,
+      "latency_total": 768.8068909570284,
+      "latency_avg_per_episode": 25.62689636523428,
+      "prompt_tokens_total": 608307,
+      "completion_tokens_total": 15476,
+      "trigger_counts": {
+        "initial_plan": 30,
+        "plan_exhausted": 227,
+        "T5_not_admissible": 57,
+        "T6_plan_contract": 2,
+        "T4_no_progress": 53
+      },
+      "event_counts": {
+        "initial_plan": 30,
+        "plan_exhausted": 249,
+        "T5_not_admissible": 87,
+        "T6_plan_contract": 2,
+        "T4_no_progress": 53
+      },
+      "validation_counts": {},
+      "rejected_action_rate": 0.0,
+      "by_task_type": {
+        "look_at_obj_in_light": {
+          "n": 5,
+          "successes": 5,
+          "success_rate": 1.0
+        },
+        "pick_and_place_simple": {
+          "n": 5,
+          "successes": 5,
+          "success_rate": 1.0
+        },
+        "pick_clean_then_place_in_recep": {
+          "n": 5,
+          "successes": 4,
+          "success_rate": 0.8
+        },
+        "pick_cool_then_place_in_recep": {
+          "n": 5,
+          "successes": 4,
+          "success_rate": 0.8
+        },
+        "pick_heat_then_place_in_recep": {
+          "n": 5,
+          "successes": 5,
+          "success_rate": 1.0
+        },
+        "pick_two_obj_and_place": {
+          "n": 5,
+          "successes": 4,
+          "success_rate": 0.8
+        }
+      }
+    },
+    "without_no_progress": {
+      "episodes": 30,
+      "successes": 27,
+      "success_rate": 0.9,
+      "success_rate_ci95": [
+        0.7437891742081646,
+        0.9654001112526649
+      ],
+      "technical_errors": 0,
+      "llm_calls_total": 367,
+      "llm_calls_avg": 12.233333333333333,
+      "steps_avg": 15.366666666666667,
+      "latency_total": 691.9020761850625,
+      "latency_avg_per_episode": 23.063402539502082,
+      "prompt_tokens_total": 604375,
+      "completion_tokens_total": 15360,
+      "trigger_counts": {
+        "initial_plan": 30,
+        "plan_exhausted": 222,
+        "T5_not_admissible": 85,
+        "T2_target_discovered": 28,
+        "T6_plan_contract": 2
+      },
+      "event_counts": {
+        "initial_plan": 30,
+        "plan_exhausted": 249,
+        "T5_not_admissible": 85,
+        "T2_target_discovered": 29,
+        "T6_plan_contract": 2
+      },
+      "validation_counts": {},
+      "rejected_action_rate": 0.0,
+      "by_task_type": {
+        "look_at_obj_in_light": {
+          "n": 5,
+          "successes": 5,
+          "success_rate": 1.0
+        },
+        "pick_and_place_simple": {
+          "n": 5,
+          "successes": 5,
+          "success_rate": 1.0
+        },
+        "pick_clean_then_place_in_recep": {
+          "n": 5,
+          "successes": 4,
+          "success_rate": 0.8
+        },
+        "pick_cool_then_place_in_recep": {
+          "n": 5,
+          "successes": 4,
+          "success_rate": 0.8
+        },
+        "pick_heat_then_place_in_recep": {
+          "n": 5,
+          "successes": 5,
+          "success_rate": 1.0
+        },
+        "pick_two_obj_and_place": {
+          "n": 5,
+          "successes": 4,
+          "success_rate": 0.8
+        }
+      }
+    },
+    "without_plan_contract": {
+      "episodes": 30,
+      "successes": 27,
+      "success_rate": 0.9,
+      "success_rate_ci95": [
+        0.7437891742081646,
+        0.9654001112526649
+      ],
+      "technical_errors": 0,
+      "llm_calls_total": 373,
+      "llm_calls_avg": 12.433333333333334,
+      "steps_avg": 15.533333333333333,
+      "latency_total": 549.2726402679982,
+      "latency_avg_per_episode": 18.309088008933273,
+      "prompt_tokens_total": 613818,
+      "completion_tokens_total": 15602,
+      "trigger_counts": {
+        "initial_plan": 30,
+        "plan_exhausted": 206,
+        "T5_not_admissible": 56,
+        "T2_target_discovered": 28,
+        "T4_no_progress": 53
+      },
+      "event_counts": {
+        "initial_plan": 30,
+        "plan_exhausted": 255,
+        "T5_not_admissible": 86,
+        "T2_target_discovered": 29,
+        "T4_no_progress": 53
+      },
+      "validation_counts": {},
+      "rejected_action_rate": 0.0,
+      "by_task_type": {
+        "look_at_obj_in_light": {
+          "n": 5,
+          "successes": 5,
+          "success_rate": 1.0
+        },
+        "pick_and_place_simple": {
+          "n": 5,
+          "successes": 5,
+          "success_rate": 1.0
+        },
+        "pick_clean_then_place_in_recep": {
+          "n": 5,
+          "successes": 4,
+          "success_rate": 0.8
+        },
+        "pick_cool_then_place_in_recep": {
+          "n": 5,
+          "successes": 4,
+          "success_rate": 0.8
+        },
+        "pick_heat_then_place_in_recep": {
+          "n": 5,
+          "successes": 5,
+          "success_rate": 1.0
+        },
+        "pick_two_obj_and_place": {
+          "n": 5,
+          "successes": 4,
+          "success_rate": 0.8
+        }
+      }
+    }
+  },
+  "paired_vs_react": {},
+  "protocol": {
+    "out_dir": "results/final_ablation",
+    "manifest": "configs/manifests/seen_ablation.json",
+    "model": "qwen2.5:7b-instruct",
+    "conditions": [
+      {
+        "name": "event",
+        "strategy": "event"
+      },
+      {
+        "name": "without_target_discovery",
+        "strategy": "event",
+        "args": {
+          "disable-events": "T2_target_discovered"
+        }
+      },
+      {
+        "name": "without_no_progress",
+        "strategy": "event",
+        "args": {
+          "disable-events": "T4_no_progress"
+        }
+      },
+      {
+        "name": "without_plan_contract",
+        "strategy": "event",
+        "args": {
+          "disable-events": "T6_plan_contract"
+        }
+      }
+    ]
+  },
+  "notes": [
+    "Paired bootstrap uses the same task indices for both methods.",
+    "McNemar p values are exploratory, unadjusted; do not overstate significance.",
+    "Latency excludes separately recorded warmup. Prompt caching can affect latency; calls and tokens are also reported."
+  ]
+}

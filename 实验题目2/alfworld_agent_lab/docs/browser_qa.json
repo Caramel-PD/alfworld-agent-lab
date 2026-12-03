@@ -1,0 +1,19 @@
+{
+  "checked_at": "2026-11-18T04:42:44.694283+00:00",
+  "html_sha256": "4e78a5fb34fb5bfcd0b1fe2d8aa6b81fd875c1af97b8459ea35a4fb5846cd77e",
+  "browser": "Microsoft Edge via Playwright CLI; isolated alfworld-report-qa session",
+  "actual_checks": [
+    "All four suites selectable with 5/3/4/3 metric rows and correct n=60/30/30/12",
+    "Seen success-difference filter returns only hot-egg task 58; full-range statistics unchanged",
+    "Slider End, ArrowLeft, playback reaches50/50 and returns to stopped state; shorter side marked ended",
+    "390px viewport: document clientWidth=scrollWidth=390",
+    "Development scope visibly labeled",
+    "Browser network set offline: exported paired JSON exactly equals source rows, development=True",
+    "Empty search hides inspector and shows explicit no-results state"
+  ],
+  "screenshots": [
+    "output/playwright/final-desktop.png",
+    "output/playwright/final-mobile.png"
+  ],
+  "export_sha256": "8d995cc7e6b2bbc92cea177a7ccc0e00daf5cb6c5fd52c61a4935d8a5a2bee72"
+}

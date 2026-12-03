@@ -1,0 +1,14 @@
+{
+  "files": 462,
+  "zip_bytes": 10429735,
+  "sha256": "7f24f1b41064b120a7144e5cb38f0ce6209c088a88966978712a6d92ade767bd",
+  "hashes_verified": true,
+  "all_guide_links_verified": true,
+  "portable_launcher_exit": 0,
+  "aggregate_rows": 690,
+  "refit_verified": true,
+  "analyses_byte_identical": true,
+  "pytest": "82 passed in 2.07s",
+  "official_games": 768,
+  "official_steps": 15708
+}

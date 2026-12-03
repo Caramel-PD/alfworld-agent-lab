@@ -1,0 +1,32 @@
+# Minimal ALFWorld config for the text-interface lab.
+# The full upstream config lives in the alfworld package; this file only
+# overrides what the lab needs.
+
+env:
+  type: "AlfredTWEnv"     # Official TextWorld interface (no rendering)
+  max_steps: 50
+  goal_desc_human_anns_prob: 0.0
+  task_types: [1, 2, 3, 4, 5, 6]
+  domain_randomization: false
+  expert_type: "handcoded"
+
+dataset:
+  # ALFWORLD_DATA env var points at the data root after `alfworld-download`
+  data_path: "$ALFWORLD_DATA/json_2.1.1/train"
+  eval_id_data_path: "$ALFWORLD_DATA/json_2.1.1/valid_seen"
+  eval_ood_data_path: "$ALFWORLD_DATA/json_2.1.1/valid_unseen"
+  eval_in_distribution: "$ALFWORLD_DATA/json_2.1.1/valid_seen"
+  eval_out_of_distribution: "$ALFWORLD_DATA/json_2.1.1/valid_unseen"
+  num_train_games: 0
+  num_eval_games: 0
+
+logic:
+  domain: "$ALFWORLD_DATA/logic/alfred.pddl"
+  grammar: "$ALFWORLD_DATA/logic/alfred.twl2"
+
+general:
+  training_method: "dqn"
+
+rl:
+  training:
+    max_nb_steps_per_episode: 50

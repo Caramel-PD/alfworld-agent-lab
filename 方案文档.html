@@ -1,0 +1,697 @@
+<title>ALFWorld 改进方案</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;600;700&family=JetBrains+Mono:wght@400;500&display=swap">
+<style>
+/* Layout: single-column doc with sidebar callouts and anchored section nav */
+:root {
+  --bg: #f8f7f5;
+  --bg-card: #ffffff;
+  --bg-code: #f0efe9;
+  --fg: #1a1916;
+  --fg-muted: #6b6760;
+  --fg-dim: #9b9890;
+  --border: #e3e1da;
+  --accent: #2563eb;
+  --accent-soft: #dbeafe;
+  --warn: #d97706;
+  --warn-soft: #fef3c7;
+  --ok: #059669;
+  --ok-soft: #d1fae5;
+  --tag-bg: #e9e8e3;
+
+  --font-head: 'Space Grotesk', system-ui, sans-serif;
+  --font-body: 'Inter', system-ui, sans-serif;
+  --font-mono: 'JetBrains Mono', 'Fira Mono', monospace;
+
+  color-scheme: light;
+}
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) {
+    --bg: #161513;
+    --bg-card: #1f1e1b;
+    --bg-code: #2a2925;
+    --fg: #edecea;
+    --fg-muted: #9b9890;
+    --fg-dim: #6b6760;
+    --border: #2e2d29;
+    --accent: #60a5fa;
+    --accent-soft: #1e3a5f;
+    --warn: #fbbf24;
+    --warn-soft: #2d2008;
+    --ok: #34d399;
+    --ok-soft: #052e1a;
+    --tag-bg: #2a2925;
+    color-scheme: dark;
+  }
+}
+:root[data-theme="dark"] {
+  --bg: #161513;
+  --bg-card: #1f1e1b;
+  --bg-code: #2a2925;
+  --fg: #edecea;
+  --fg-muted: #9b9890;
+  --fg-dim: #6b6760;
+  --border: #2e2d29;
+  --accent: #60a5fa;
+  --accent-soft: #1e3a5f;
+  --warn: #fbbf24;
+  --warn-soft: #2d2008;
+  --ok: #34d399;
+  --ok-soft: #052e1a;
+  --tag-bg: #2a2925;
+  color-scheme: dark;
+}
+
+*, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+body {
+  background: var(--bg);
+  color: var(--fg);
+  font-family: var(--font-body);
+  font-size: 15px;
+  line-height: 1.7;
+  padding-left: max(16px, env(safe-area-inset-left, 0px));
+  padding-right: max(16px, env(safe-area-inset-right, 0px));
+  padding-block: 0 3rem;
+}
+
+/* Top bar */
+.topbar {
+  position: sticky;
+  top: env(safe-area-inset-top, 0px);
+  z-index: 10;
+  background: var(--bg);
+  border-bottom: 1px solid var(--border);
+  padding: 0.6rem 0;
+  display: flex;
+  gap: 0.5rem;
+  flex-wrap: wrap;
+  align-items: center;
+}
+.topbar-label {
+  font-family: var(--font-mono);
+  font-size: 11px;
+  color: var(--fg-dim);
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  margin-right: 0.25rem;
+}
+.topbar a {
+  font-size: 12px;
+  font-family: var(--font-body);
+  font-weight: 500;
+  color: var(--fg-muted);
+  text-decoration: none;
+  padding: 0.2rem 0.5rem;
+  border-radius: 4px;
+  white-space: nowrap;
+}
+.topbar a:hover { color: var(--fg); background: var(--tag-bg); }
+
+/* Layout wrapper */
+.wrapper {
+  max-width: 760px;
+  margin: 0 auto;
+}
+
+/* Header */
+.doc-header {
+  padding-top: 2.5rem;
+  padding-bottom: 2rem;
+  border-bottom: 1px solid var(--border);
+  margin-bottom: 2.5rem;
+}
+.doc-header .eyebrow {
+  font-family: var(--font-mono);
+  font-size: 11px;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: var(--accent);
+  margin-bottom: 0.6rem;
+}
+.doc-header h1 {
+  font-family: var(--font-head);
+  font-size: clamp(1.6rem, 4vw, 2.4rem);
+  font-weight: 700;
+  line-height: 1.2;
+  text-wrap: balance;
+  margin-bottom: 0.9rem;
+}
+.doc-header .subtitle {
+  font-size: 15px;
+  color: var(--fg-muted);
+  line-height: 1.6;
+  max-width: 580px;
+}
+.meta-row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+  margin-top: 1.2rem;
+}
+.tag {
+  font-family: var(--font-mono);
+  font-size: 11px;
+  letter-spacing: 0.04em;
+  background: var(--tag-bg);
+  color: var(--fg-muted);
+  padding: 0.2rem 0.6rem;
+  border-radius: 4px;
+}
+.tag.accent { background: var(--accent-soft); color: var(--accent); }
+.tag.warn { background: var(--warn-soft); color: var(--warn); }
+.tag.ok { background: var(--ok-soft); color: var(--ok); }
+
+/* Sections */
+section {
+  margin-bottom: 3rem;
+}
+h2 {
+  font-family: var(--font-head);
+  font-size: 1.3rem;
+  font-weight: 600;
+  margin-bottom: 1rem;
+  text-wrap: balance;
+  padding-top: 0.5rem;
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+}
+h2 .sec-num {
+  font-family: var(--font-mono);
+  font-size: 11px;
+  font-weight: 400;
+  color: var(--fg-dim);
+  letter-spacing: 0.08em;
+  min-width: 2.2rem;
+}
+h3 {
+  font-family: var(--font-head);
+  font-size: 1.05rem;
+  font-weight: 600;
+  margin-top: 1.6rem;
+  margin-bottom: 0.6rem;
+  text-wrap: balance;
+}
+p { margin-bottom: 0.8rem; }
+p:last-child { margin-bottom: 0; }
+
+/* Callout boxes */
+.callout {
+  border-left: 3px solid var(--accent);
+  background: var(--accent-soft);
+  padding: 0.8rem 1rem;
+  border-radius: 0 6px 6px 0;
+  margin: 1.2rem 0;
+}
+.callout.warn { border-color: var(--warn); background: var(--warn-soft); }
+.callout.ok { border-color: var(--ok); background: var(--ok-soft); }
+.callout strong { font-weight: 600; display: block; margin-bottom: 0.2rem; font-size: 13px; letter-spacing: 0.03em; }
+.callout p { font-size: 13.5px; color: var(--fg-muted); margin: 0; }
+
+/* Tables */
+.tbl-wrap { overflow-x: auto; margin: 1rem 0; }
+table { border-collapse: collapse; width: 100%; min-width: 460px; font-size: 13.5px; }
+th {
+  text-align: left;
+  font-family: var(--font-mono);
+  font-size: 11px;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  color: var(--fg-dim);
+  border-bottom: 2px solid var(--border);
+  padding: 0.5rem 0.8rem;
+  white-space: nowrap;
+}
+td {
+  padding: 0.55rem 0.8rem;
+  border-bottom: 1px solid var(--border);
+  vertical-align: top;
+  line-height: 1.5;
+}
+tr:last-child td { border-bottom: none; }
+td:first-child { font-weight: 500; white-space: nowrap; }
+td .dim { color: var(--fg-dim); font-size: 12px; }
+
+/* Code */
+code {
+  font-family: var(--font-mono);
+  font-size: 12.5px;
+  background: var(--bg-code);
+  color: var(--fg);
+  padding: 0.1em 0.4em;
+  border-radius: 3px;
+}
+pre {
+  background: var(--bg-code);
+  border: 1px solid var(--border);
+  border-radius: 6px;
+  padding: 1rem 1.1rem;
+  overflow-x: auto;
+  margin: 1rem 0;
+  font-family: var(--font-mono);
+  font-size: 12.5px;
+  line-height: 1.65;
+}
+pre code { background: none; padding: 0; }
+
+/* Numbered step list */
+.steps { list-style: none; padding: 0; margin: 1rem 0; counter-reset: step; }
+.steps li {
+  counter-increment: step;
+  display: grid;
+  grid-template-columns: 2rem 1fr;
+  gap: 0 0.8rem;
+  margin-bottom: 1rem;
+  align-items: start;
+}
+.steps li::before {
+  content: counter(step);
+  font-family: var(--font-mono);
+  font-size: 11px;
+  font-weight: 500;
+  color: var(--accent);
+  background: var(--accent-soft);
+  width: 1.8rem;
+  height: 1.8rem;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-top: 0.1rem;
+  flex-shrink: 0;
+}
+
+/* Two-col grid for small cards */
+.card-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 1rem;
+  margin: 1rem 0;
+}
+.card {
+  background: var(--bg-card);
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  padding: 1rem 1.1rem;
+}
+.card .card-label {
+  font-family: var(--font-mono);
+  font-size: 10px;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: var(--fg-dim);
+  margin-bottom: 0.4rem;
+}
+.card .card-title { font-weight: 600; font-size: 14px; margin-bottom: 0.3rem; }
+.card p { font-size: 13px; color: var(--fg-muted); margin: 0; line-height: 1.55; }
+
+/* Deviation table with color coding */
+.dev-row-high td:first-child { color: var(--warn); font-weight: 600; }
+.dev-row-low td:first-child { color: var(--ok); font-weight: 600; }
+.dev-row-mid td:first-child { color: var(--accent); font-weight: 600; }
+
+/* Hr */
+hr { border: none; border-top: 1px solid var(--border); margin: 2.5rem 0; }
+
+/* Key numbers */
+.kn-row { display: flex; flex-wrap: wrap; gap: 1rem; margin: 1rem 0; }
+.kn {
+  background: var(--bg-card);
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  padding: 0.7rem 1rem;
+  flex: 1 1 140px;
+}
+.kn .kn-val {
+  font-family: var(--font-head);
+  font-size: 1.5rem;
+  font-weight: 700;
+  color: var(--accent);
+  font-variant-numeric: tabular-nums;
+  line-height: 1.1;
+}
+.kn .kn-label { font-size: 11.5px; color: var(--fg-muted); margin-top: 0.25rem; }
+</style>
+
+<div class="topbar">
+  <span class="topbar-label">§</span>
+  <a href="#problem">问题诊断</a>
+  <a href="#step1">预期驱动执行</a>
+  <a href="#step2">学习型触发器</a>
+  <a href="#optional">可选：故障注入</a>
+  <a href="#baselines">基线与对照</a>
+  <a href="#fairness">公平性控制</a>
+  <a href="#risk">风险</a>
+</div>
+
+<div class="wrapper">
+
+<header class="doc-header">
+  <div class="eyebrow">ALFWorld 课程项目 · 改进方案</div>
+  <h1>预期驱动执行与学习型触发器</h1>
+  <p class="subtitle">在 GPT 现有基础设施上，重做创新层。核心思路是把搜索阶段从"每步都问模型"变成"按预期自动执行，只在偏差影响计划时才问"，再用历史轨迹训练一个轻量级分类器判断调用时机。</p>
+  <div class="meta-row">
+    <span class="tag accent">保留基础设施</span>
+    <span class="tag warn">重做创新层</span>
+    <span class="tag ok">基线需重跑</span>
+    <span class="tag">Qwen2.5-7B · ALFWorld</span>
+  </div>
+</header>
+
+<!-- Problem diagnosis -->
+<section id="problem">
+  <h2><span class="sec-num">01</span>为什么必须换创新点</h2>
+  <p>GPT 的"增强事件"策略在正式实验里没有击败最简单的基线。用原始轨迹量化问题所在：</p>
+
+  <div class="kn-row">
+    <div class="kn"><div class="kn-val">76%</div><div class="kn-label">事件策略的调用集中在<br>搜索阶段（找到目标前）</div></div>
+    <div class="kn"><div class="kn-val">0.98</div><div class="kn-label">搜索阶段调用密度<br>（次/步，几乎等于逐步策略）</div></div>
+    <div class="kn"><div class="kn-val">177次</div><div class="kn-label">仅"刚到关着的柜子，<br>下一步打开"的调用</div></div>
+    <div class="kn"><div class="kn-val">0次</div><div class="kn-label">消融实验中任务结果<br>发生改变的局数</div></div>
+  </div>
+
+  <p>搜索阶段的问题是：提示词要求"计划停在未知发现边界"，所以搜索时每次只给一步，计划立刻用完，系统不得不再调用模型。这和"事件触发"完全无关——它的等效行为就是逐步策略。</p>
+  <p>GPT 加的三条新规则（T2 目标发现、T4 无进展、T6 计划契约）只作用在搬运阶段，而搬运阶段只占全部调用的 24%。在这里继续加规则，调用节省的上限不超过 24%，而固定 k=5 比它还省。</p>
+
+  <div class="callout warn">
+    <strong>核心矛盾</strong>
+    <p>GPT 解决的是"已经拿到目标之后，什么时候不用重新想"。真正的成本瓶颈是"找目标时，每一步都要重新想"。</p>
+  </div>
+
+  <div class="callout">
+    <strong>为什么保留基础设施</strong>
+    <p>环境封装、逐局轨迹、source_snapshot、配对 bootstrap 统计、结果浏览器，这些质量都高于一般课程作业，自己重写至少要一周。只换创新层，代价是共享提示改变后，所有基线需要重跑一遍，约需一个晚上的 GPU 时间。</p>
+  </div>
+</section>
+
+<!-- Step 1 -->
+<section id="step1">
+  <h2><span class="sec-num">02</span>第一步：预期驱动执行（主创新）</h2>
+  <p>对应组员讨论稿的<strong>方向 B（预测误差）</strong>和<strong>第四部分（局部修复还是整体重规划）</strong>。</p>
+
+  <h3>核心思路</h3>
+  <p>现在系统里没有"预期"这一层。模型给出动作，执行，再问下一步该怎么做。改进是：每个原子动作执行前，用规则生成一个可检查的预期结果；执行后把实际反馈和预期对比，根据偏差程度分级处理，只在影响计划的偏差出现时才调用模型。</p>
+
+  <h3>搜索列表格式</h3>
+  <p>搜索阶段不再每步只给一个动作，而是让模型一次给出一个按优先级排好的搜索列表：</p>
+
+  <pre><code>{
+  "thought": "目标未知，从最可能的位置开始搜索",
+  "mode": "search",
+  "search_list": ["countertop 1", "cabinet 1", "cabinet 2", "drawer 1"],
+  "action": "go to countertop 1"
+}</code></pre>
+
+  <p>这个格式和现有 JSON Schema 的设计兼容，只是给 search 阶段增加了一个 <code>search_list</code> 字段。执行器接管搜索过程，按列表依次执行，直到看到目标或列表用完。</p>
+
+  <h3>分级偏差处理</h3>
+
+  <div class="tbl-wrap">
+  <table>
+    <thead>
+      <tr><th>偏差等级</th><th>触发条件</th><th>处理方式</th><th>调用模型</th></tr>
+    </thead>
+    <tbody>
+      <tr class="dev-row-low">
+        <td>符合预期</td>
+        <td>到了目标位置且观察包含期望词，或执行成功</td>
+        <td>继续执行列表下一项</td>
+        <td>否</td>
+      </tr>
+      <tr class="dev-row-low">
+        <td>小偏差（规则可修）</td>
+        <td>容器是关的 / 目标不在当前位置 / 位置名称轻微不同</td>
+        <td>自动插入 <code>open X</code>；去列表下一项；语法归一化</td>
+        <td>否</td>
+      </tr>
+      <tr class="dev-row-mid">
+        <td>中偏差（影响路径）</td>
+        <td>看到了目标（T2）/ 列表用完没找到 / 进入循环（T4）</td>
+        <td>调用模型，用当前公开记忆重新规划</td>
+        <td>是</td>
+      </tr>
+      <tr class="dev-row-high">
+        <td>高偏差（前提缺失）</td>
+        <td>动作被环境拒绝（T1）/ 下一步不合法（T5）/ 计划契约违反（T6）</td>
+        <td>调用模型，附带拒绝原因作为校验反馈</td>
+        <td>是</td>
+      </tr>
+    </tbody>
+  </table>
+  </div>
+
+  <h3>搬运阶段不变</h3>
+  <p>找到目标后，系统切回现有的短计划模式。GPT 已有的 T1/T5/T6 在这个阶段继续起作用。这部分代码不需要修改。</p>
+
+  <h3>预期从哪里来</h3>
+  <p>预期完全由规则生成，不调用模型。对照动词和前一步的观察：</p>
+  <ul style="padding-left:1.4rem;line-height:1.9;color:var(--fg-muted);font-size:14px;">
+    <li><code>go to X</code> → 预期观察包含 "You arrive at X"</li>
+    <li>搜索阶段的 <code>go to X</code> → 还额外预期"这里没有目标"（允许小偏差）</li>
+    <li><code>open X</code> → 预期观察包含 "You open"</li>
+    <li><code>take Y from Z</code> → 预期观察包含 "You pick up"</li>
+    <li>处理动作（heat/cool/clean）→ 预期观察不包含失败词</li>
+    <li><code>move Y to Z</code> → 预期环境成功标志</li>
+  </ul>
+
+  <h3>和组员方向 B 的对应关系</h3>
+  <p>组员的"预测误差"想法在这里有了具体实现：每个动作都带一个低成本的预期，执行后检查实际结果和预期的差距，差距小就继续，差距大就触发模型。偏差等级代替了"误差到底多大才触发"这个模糊的问题。</p>
+
+  <h3>和"局部修复还是整体重规划"的对应关系</h3>
+  <p>分级处理的思路和组员第四部分完全一致：</p>
+  <div class="card-grid">
+    <div class="card">
+      <div class="card-label">继续执行</div>
+      <div class="card-title">符合预期 / 小偏差</div>
+      <p>规则修复后继续，不打扰模型。对应"继续原计划"和"局部计划修复"。</p>
+    </div>
+    <div class="card">
+      <div class="card-label">整体重规划</div>
+      <div class="card-title">中偏差 / 高偏差</div>
+      <p>调用模型，用当前公开状态重新生成完整计划。对应"整体重新规划"。</p>
+    </div>
+  </div>
+
+  <h3>预期效果</h3>
+  <p>现在搜索阶段每局约 11 次调用（60 任务共 659 次），其中 177 次只是开柜子。保守估计：搜索阶段调用从 11 次降到 2–3 次（初始规划 1 次 + 看到目标时 1 次 + 偶发高偏差若干次），总调用从 14.5 次降到约 6–8 次，低于固定 k=5 的 11.07 次。</p>
+  <p>成功率能否保持需要实验验证。搜索列表排序不合理可能多走几步；目标在列表末尾时总步数可能增加。这是报告里需要诚实讨论的权衡。</p>
+</section>
+
+<!-- Step 2 -->
+<section id="step2">
+  <h2><span class="sec-num">03</span>第二步：学习型风险触发器（机器学习部分）</h2>
+  <p>对应组员讨论稿的<strong>方向 C（任务风险与不确定性）</strong>。这是这门机器学习课的核心贡献点。</p>
+
+  <h3>动机</h3>
+  <p>第一步的分级规则是手工设计的。方向 C 问的问题是：能否从数据里学出"计划什么时候还可信"？</p>
+  <p>现有逐步策略的轨迹给了一条证据：缓存计划的下一步和重新调用模型给出的动作，只有 39% 是一样的，搜索阶段只有 11%。这说明"当前计划是否还值得信任"确实是一个有规律可学的问题，不是随机噪声。</p>
+
+  <div class="callout ok">
+    <strong>为什么不用模型自报的置信度</strong>
+    <p>讨论稿第 C 方向已经注意到：模型自报的置信度不可靠，定义也不清楚。这里用的是行为层面的可观测特征，不依赖模型内部状态。</p>
+  </div>
+
+  <h3>收集影子数据</h3>
+  <p>在 ALFWorld 的 <strong>train 划分</strong>（不是 valid_seen）上跑约 100 局事件策略。每次按缓存计划执行一步时，额外调用一次模型（影子调用），但不执行它的答案，只记录结果：</p>
+
+  <pre><code>标签 = int(shadow_action != cached_next_action)
+# 1 = 计划应当刷新，0 = 缓存计划可信</code></pre>
+
+  <p>影子调用不影响智能体的实际行为。收集完后，这个数据集作为训练集，不能在 valid_seen 上收集（否则测试集信息泄漏）。</p>
+
+  <h3>特征工程</h3>
+  <p>全部特征用规则计算，单次判断在微秒级，不调用任何模型：</p>
+
+  <div class="tbl-wrap">
+  <table>
+    <thead><tr><th>特征</th><th>类型</th><th>直觉依据</th></tr></thead>
+    <tbody>
+      <tr><td>偏差等级（0/1/2/3）</td><td>分类</td><td>上一步实际结果和预期的差距</td></tr>
+      <tr><td>距上次模型调用的步数</td><td>数值</td><td>计划放得越久，出错可能越大</td></tr>
+      <tr><td>计划剩余长度</td><td>数值</td><td>剩余越短，越接近需要重规划</td></tr>
+      <tr><td>当前阶段（搜索 / 搬运）</td><td>二值</td><td>两个阶段的可信度差异很大</td></tr>
+      <tr><td>下一步的动词</td><td>分类</td><td>go to 和 heat 的可预期程度不同</td></tr>
+      <tr><td>是否到了新位置</td><td>二值</td><td>新位置带来不确定性</td></tr>
+      <tr><td>上一步是否有进展（T 类事件满足）</td><td>二值</td><td>成功进展后计划更可信</td></tr>
+      <tr><td>T1/T2/T4/T5/T6 是否满足</td><td>五个二值</td><td>现有规则的信号</td></tr>
+    </tbody>
+  </table>
+  </div>
+
+  <h3>模型选择</h3>
+  <div class="card-grid">
+    <div class="card">
+      <div class="card-label">首选</div>
+      <div class="card-title">决策树（深度 3–5）</div>
+      <p>可以直接导出为可读规则，回答"哪些事件真正值得触发"。指导书要求分析触发频次，决策树让这个分析有了量化支撑。</p>
+    </div>
+    <div class="card">
+      <div class="card-label">备选</div>
+      <div class="card-title">逻辑回归</div>
+      <p>系数直接可解释，特征重要性一眼看出。如果决策树过拟合，逻辑回归更稳健。</p>
+    </div>
+  </div>
+
+  <h3>调节阈值得到 Pareto 曲线</h3>
+  <p>分类器输出的是触发概率，不是硬决策。调节阈值（0.3 到 0.9），每个阈值跑一遍 valid_seen，记录成功率和平均调用次数。最终得到一条曲线，和固定 k（k=1 到 8）的曲线画在同一张图上。</p>
+
+  <div class="callout">
+    <strong>这张图是报告的核心图</strong>
+    <p>如果学习型触发器的曲线整体在固定 k 的曲线上方（同等调用次数时成功率更高），这就是"学到了比固定间隔更好的触发时机"的直接证明，也是这份报告最有说服力的结果。</p>
+  </div>
+
+  <h3>指导书要求的"触发分析"</h3>
+  <p>指导书第 4 节要求分析"该触发未触发"和"不该触发而触发"的情况。有了分类器，这两种情况变成了可量化的指标：</p>
+  <ul style="padding-left:1.4rem;line-height:1.9;color:var(--fg-muted);font-size:14px;">
+    <li><strong>该触发未触发</strong>（漏报）→ 分类器的 false negative rate</li>
+    <li><strong>不该触发而触发</strong>（误报）→ 分类器的 false positive rate</li>
+  </ul>
+  <p>在 precision-recall 曲线上，这两种错误的权衡关系一目了然，比手工数几个失败案例更有说服力。</p>
+</section>
+
+<!-- Optional -->
+<section id="optional">
+  <h2><span class="sec-num">04</span>可选：故障注入实验</h2>
+  <p>ALFWorld 的正常任务里，动作失败很少。故障注入在环境封装里，用固定种子让部分 <code>take</code> 或 <code>open</code> 第一次返回 "Nothing happens"，制造可复现的异常场景，测量各策略的恢复效率。</p>
+  <p>这个实验直接回答讨论稿里"异常场景恢复成功率"的问题。故障注入会放大事件触发的优势，因为固定 k 要等到下一个刷新点才发现问题，而事件策略在下一步就触发 T1。</p>
+  <div class="callout warn">
+    <strong>注意</strong>
+    <p>故障注入实验必须单独报告，不能和原始任务的结果混合。两套实验分开呈现，分开讨论。时间不够可以去掉这个实验，不影响核心结论。</p>
+  </div>
+</section>
+
+<!-- Baselines -->
+<section id="baselines">
+  <h2><span class="sec-num">05</span>基线与对照设计</h2>
+
+  <div class="tbl-wrap">
+  <table>
+    <thead><tr><th>条件</th><th>主要变量</th><th>用途</th></tr></thead>
+    <tbody>
+      <tr>
+        <td>逐步（ReAct 式）</td>
+        <td>每步调用，新提示格式</td>
+        <td>高频基线，上限</td>
+      </tr>
+      <tr>
+        <td>固定 k=3 / k=5</td>
+        <td>k 步一次，新格式</td>
+        <td>主要对照，要击败它才有意义</td>
+      </tr>
+      <tr>
+        <td>规则事件（本方案第一步）</td>
+        <td>预期驱动分级</td>
+        <td>纯规则基线，检验规则本身的收益</td>
+      </tr>
+      <tr>
+        <td>规则事件 + 学习触发器（第二步）</td>
+        <td>分类器决定调用时机</td>
+        <td>主要创新条件</td>
+      </tr>
+      <tr>
+        <td>消融：去掉搜索列表</td>
+        <td>分级规则保留，搜索回到单步</td>
+        <td>分离"计划格式"和"调度"各自的收益</td>
+      </tr>
+      <tr>
+        <td>消融：去掉学习触发器（只用规则）</td>
+        <td>两步的差距</td>
+        <td>量化学习部分的独立贡献</td>
+      </tr>
+    </tbody>
+  </table>
+  </div>
+
+  <p>unseen 实验只跑主要对照条件（逐步、固定 k=5、规则事件、规则事件+分类器），用于验证泛化。</p>
+</section>
+
+<!-- Fairness -->
+<section id="fairness">
+  <h2><span class="sec-num">06</span>公平性控制</h2>
+
+  <h3>所有策略共用的部分</h3>
+  <p>搜索列表格式和分级修复（规则部分）给所有策略使用，包括逐步和固定 k。这样，策略之间唯一的差别是"何时调用模型"，而不是"给模型什么格式"。</p>
+  <p>具体来说：逐步策略也生成搜索列表，但每执行一步就重新调用模型；固定 k 也生成搜索列表，但按 k 步间隔刷新。规则修复（自动开柜子、跳过已搜索位置）对所有条件都开启。</p>
+
+  <h3>影子数据来自 train，不来自 valid_seen</h3>
+  <p>训练分类器用的影子调用必须在 ALFWorld 的 train 划分上收集，然后在 valid_seen 上测试。不能在 valid_seen 上收集数据再在 valid_seen 上测试。</p>
+
+  <h3>旧结果不能直接使用</h3>
+  <p>GPT 的旧结果（final_seen 目录）用的是不同的提示格式，不能和新结果放在同一张比较表里。可以在开发日志里提一句"第一版方案的调用次数是 14.5，改进后降到 X"，但正式报告的主表必须是新格式下所有条件的统一比较。</p>
+
+  <h3>报告里需要明确说明的</h3>
+  <ul style="padding-left:1.4rem;line-height:1.9;color:var(--fg-muted);font-size:14px;">
+    <li>搜索列表格式的收益（由"去掉搜索列表"消融隔离），和分级触发的收益，分开报告</li>
+    <li>分类器训练数据来源和标签定义</li>
+    <li>影子标签的局限：新动作和旧计划不同，不代表旧计划一定错，只是用作代理标签</li>
+    <li>7B 模型在 60 任务上的置信区间较宽，结论定为"同等成功率下调用更少"，不声称提升了成功率</li>
+  </ul>
+</section>
+
+<!-- Risk -->
+<section id="risk">
+  <h2><span class="sec-num">07</span>主要风险</h2>
+
+  <div class="card-grid">
+    <div class="card">
+      <div class="card-label">风险 1</div>
+      <div class="card-title">搜索列表排序影响步数</div>
+      <p>目标恰好在列表末尾时，总步数可能增加。可以用规则启发排序（优先去过的类型、优先离当前位置近的），开发集调试后冻结排序策略。</p>
+    </div>
+    <div class="card">
+      <div class="card-label">风险 2</div>
+      <div class="card-title">影子标签噪声</div>
+      <p>新答案和旧计划不同，不代表旧计划一定错。报告里要说明这一点，最终以端到端实验结果为准，不能只看分类器的 accuracy。</p>
+    </div>
+    <div class="card">
+      <div class="card-label">风险 3</div>
+      <div class="card-title">成功率差距不显著</div>
+      <p>7B 模型加固定提示，60 任务上成功率波动约 3–5 个任务。如果改进前后成功率没变，结论要定为"以更少调用完成同等任务"，不能声称提升了成功率。</p>
+    </div>
+    <div class="card">
+      <div class="card-label">风险 4</div>
+      <div class="card-title">GPU 时间</div>
+      <p>正式实验（6 个条件 × 60 任务 + unseen + 消融）约需 4–6 小时。影子数据收集（100 局 × 每步额外一次调用）额外需要约 3 小时。建议先在 12 个开发任务上跑一轮验证，再开正式实验。</p>
+    </div>
+  </div>
+</section>
+
+<hr>
+
+<section>
+  <h2><span class="sec-num">08</span>执行顺序</h2>
+  <ol class="steps">
+    <li>
+      <div>
+        <strong>实现搜索列表格式 + 分级处理规则</strong>，修改 <code>prompts/unified.txt</code>（新增搜索模式示例）和 <code>agent_loop.py</code>（增加预期检查和列表执行逻辑）。<strong>不改变</strong>策略文件（strategies/），共享执行器对所有策略生效。
+      </div>
+    </li>
+    <li>
+      <div>
+        在 12 个<strong>开发任务</strong>上对比新格式下的逐步、固定 k=5、规则事件三个条件。确认搜索阶段调用次数明显下降（目标：从 11 次降到 3 次以内）。
+      </div>
+    </li>
+    <li>
+      <div>
+        <strong>冻结</strong>提示、格式和规则。在 train 划分上收集约 100 局影子数据，提取特征，训练决策树/逻辑回归，在开发任务上选阈值。
+      </div>
+    </li>
+    <li>
+      <div>
+        开发任务确认后，<strong>冻结所有方法</strong>，跑 valid_seen 正式实验（6 个条件 × 60 任务）。期间不看结果、不改方法。
+      </div>
+    </li>
+    <li>
+      <div>
+        跑 valid_unseen（3–4 个条件 × 30 任务），跑消融（去掉搜索列表、去掉学习触发器各 30 任务）。可选：故障注入实验。
+      </div>
+    </li>
+    <li>
+      <div>
+        用现有 <code>tools/analyze_results.py</code> 生成统计表。重点画<strong>成本-成功率 Pareto 曲线</strong>：固定 k 曲线 vs 学习触发器曲线。用决策树导出规则，对应指导书要求的触发频次分析。
+      </div>
+    </li>
+  </ol>
+</section>
+
+</div>

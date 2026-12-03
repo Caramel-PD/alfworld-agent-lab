@@ -1,0 +1,33 @@
+{
+  "matched_t3_next_action_unchanged": [],
+  "failed_episodes": [],
+  "planning_format": {
+    "limit_3": {
+      "logical_outputs": 120,
+      "non_json_objects": 0,
+      "action_plan_head_mismatches": 0,
+      "max_raw_plan_length": 6,
+      "max_refreshed_buffer_length": 6
+    },
+    "limit_6": {
+      "logical_outputs": 120,
+      "non_json_objects": 0,
+      "action_plan_head_mismatches": 0,
+      "max_raw_plan_length": 6,
+      "max_refreshed_buffer_length": 6
+    },
+    "limit_9": {
+      "logical_outputs": 120,
+      "non_json_objects": 0,
+      "action_plan_head_mismatches": 0,
+      "max_raw_plan_length": 6,
+      "max_refreshed_buffer_length": 6
+    }
+  },
+  "notes": [
+    "Descriptive post-evaluation trace review; no additional model calls or new significance tests.",
+    "Identical action-observation prefixes establish comparable public histories for the chosen local step.",
+    "Unchanged next action is a candidate excess refresh; the refreshed future plan could still be useful.",
+    "Failure with frequent refreshes is not by itself evidence of a missed trigger."
+  ]
+}

@@ -1,0 +1,3435 @@
+{
+  "reference": "react",
+  "pairs_vs_reference": {
+    "fixed_k3": {
+      "all_tasks": {
+        "success_delta": 0.033333333333333326,
+        "success_delta_ci95": [
+          -0.06666666666666667,
+          0.13333333333333333
+        ],
+        "call_saving_fraction": 0.3885918003565062,
+        "call_saving_ci95": [
+          0.265919377652051,
+          0.5093528902734509
+        ],
+        "mcnemar_exact_p": 1.0,
+        "reference_only_success": 1,
+        "new_only_success": 2,
+        "bootstrap_repeats": 5000,
+        "bootstrap_seed": 20261118
+      },
+      "cost_decomposition": {
+        "n": 30,
+        "call_ratio": 0.6114081996434938,
+        "step_ratio": 0.9679144385026738,
+        "request_density_ratio": 0.6316758747697975,
+        "reference_requests_per_step": 1.0,
+        "new_requests_per_step": 0.6316758747697975,
+        "reference_logical_call_rate": 1.0,
+        "new_logical_call_rate": 0.6316758747697975,
+        "identity_residual": 0.0,
+        "reference_calls_per_task": 18.7,
+        "new_calls_per_task": 11.433333333333334
+      },
+      "common_success": {
+        "task_ids": [
+          "/data/alfworld/json_2.1.1/valid_unseen/pick_heat_then_place_in_recep-Mug-None-Cabinet-10/trial_T20190909_021247_306737/game.tw-pddl",
+          "/data/alfworld/json_2.1.1/valid_unseen/pick_heat_then_place_in_recep-Apple-None-GarbageCan-10/trial_T20190908_145356_918528/game.tw-pddl",
+          "/data/alfworld/json_2.1.1/valid_unseen/look_at_obj_in_light-Mug-None-DeskLamp-308/trial_T20190908_201444_037645/game.tw-pddl",
+          "/data/alfworld/json_2.1.1/valid_unseen/pick_cool_then_place_in_recep-Mug-None-CoffeeMachine-10/trial_T20190907_183715_299073/game.tw-pddl",
+          "/data/alfworld/json_2.1.1/valid_unseen/pick_heat_then_place_in_recep-Mug-None-Cabinet-10/trial_T20190909_021100_341887/game.tw-pddl",
+          "/data/alfworld/json_2.1.1/valid_unseen/pick_cool_then_place_in_recep-Lettuce-None-CounterTop-10/trial_T20190909_174840_771703/game.tw-pddl",
+          "/data/alfworld/json_2.1.1/valid_unseen/pick_and_place_simple-PepperShaker-None-Drawer-10/trial_T20190918_154424_844749/game.tw-pddl",
+          "/data/alfworld/json_2.1.1/valid_unseen/look_at_obj_in_light-Pencil-None-DeskLamp-308/trial_T20190908_220545_153480/game.tw-pddl",
+          "/data/alfworld/json_2.1.1/valid_unseen/pick_clean_then_place_in_recep-Cloth-None-CounterTop-424/trial_T20190908_114340_674467/game.tw-pddl",
+          "/data/alfworld/json_2.1.1/valid_unseen/pick_and_place_simple-Pencil-None-Shelf-308/trial_T20190908_121952_610012/game.tw-pddl",
+          "/data/alfworld/json_2.1.1/valid_unseen/pick_cool_then_place_in_recep-Mug-None-Cabinet-10/trial_T20190909_121710_650938/game.tw-pddl",
+          "/data/alfworld/json_2.1.1/valid_unseen/pick_heat_then_place_in_recep-Mug-None-CoffeeMachine-10/trial_T20190907_171806_406231/game.tw-pddl",
+          "/data/alfworld/json_2.1.1/valid_unseen/look_at_obj_in_light-Bowl-None-DeskLamp-308/trial_T20190907_133953_562557/game.tw-pddl",
+          "/data/alfworld/json_2.1.1/valid_unseen/pick_cool_then_place_in_recep-Potato-None-Microwave-10/trial_T20190907_033157_424297/game.tw-pddl",
+          "/data/alfworld/json_2.1.1/valid_unseen/pick_clean_then_place_in_recep-Mug-None-CoffeeMachine-10/trial_T20190907_221355_558505/game.tw-pddl",
+          "/data/alfworld/json_2.1.1/valid_unseen/look_at_obj_in_light-Book-None-DeskLamp-308/trial_T20190908_020048_814402/game.tw-pddl",
+          "/data/alfworld/json_2.1.1/valid_unseen/look_at_obj_in_light-CD-None-DeskLamp-308/trial_T20190908_141958_463362/game.tw-pddl",
+          "/data/alfworld/json_2.1.1/valid_unseen/pick_clean_then_place_in_recep-Knife-None-CounterTop-10/trial_T20190909_110445_675754/game.tw-pddl",
+          "/data/alfworld/json_2.1.1/valid_unseen/pick_and_place_simple-SoapBottle-None-Toilet-424/trial_T20190907_004351_281384/game.tw-pddl",
+          "/data/alfworld/json_2.1.1/valid_unseen/pick_two_obj_and_place-Pillow-None-Sofa-219/trial_T20190907_163327_486300/game.tw-pddl",
+          "/data/alfworld/json_2.1.1/valid_unseen/pick_heat_then_place_in_recep-Egg-None-GarbageCan-10/trial_T20190908_113523_123938/game.tw-pddl",
+          "/data/alfworld/json_2.1.1/valid_unseen/pick_clean_then_place_in_recep-SoapBar-None-CounterTop-424/trial_T20190907_074045_109439/game.tw-pddl",
+          "/data/alfworld/json_2.1.1/valid_unseen/pick_and_place_simple-Vase-None-Safe-219/trial_T20190908_205221_748352/game.tw-pddl",
+          "/data/alfworld/json_2.1.1/valid_unseen/pick_and_place_simple-PepperShaker-None-Drawer-10/trial_T20190918_154326_823501/game.tw-pddl",
+          "/data/alfworld/json_2.1.1/valid_unseen/pick_cool_then_place_in_recep-Mug-None-Cabinet-10/trial_T20190909_121559_082363/game.tw-pddl"
+        ],
+        "decomposition": {
+          "n": 25,
+          "call_ratio": 0.6615853658536586,
+          "step_ratio": 1.0091463414634145,
+          "request_density_ratio": 0.6555891238670695,
+          "reference_requests_per_step": 1.0,
+          "new_requests_per_step": 0.6555891238670695,
+          "reference_logical_call_rate": 1.0,
+          "new_logical_call_rate": 0.6555891238670695,
+          "identity_residual": 1.1102230246251565e-16,
+          "reference_calls_per_task": 13.12,
+          "new_calls_per_task": 8.68
+        },
+        "paired_cost": {
+          "success_delta": 0.0,
+          "success_delta_ci95": [
+            0.0,
+            0.0
+          ],
+          "call_saving_fraction": 0.33841463414634143,
+          "call_saving_ci95": [
+            0.21373592961573298,
+            0.4629111870590816
+          ],
+          "mcnemar_exact_p": 1.0,
+          "reference_only_success": 0,
+          "new_only_success": 0,
+          "bootstrap_repeats": 5000,
+          "bootstrap_seed": 20261118
+        },
+        "note": "Outcome-conditioned diagnostic subset; never substitutes for all-task results."
+      },
+      "scene_cluster_sensitivity": {
+        "room_count": 4,
+        "rooms": {
+          "10": 17,
+          "308": 6,
+          "424": 4,
+          "219": 3
+        },
+        "repeats": 5000,
+        "seed": 20261118,
+        "success_delta_ci95": [
+          0.0,
+          0.2
+        ],
+        "call_saving_ci95": [
+          0.2549019607843137,
+          0.45202952029520294
+        ],
+        "note": "Scene-cluster resampling sensitivity, not a replacement for the preregistered task-paired analysis."
+      }
+    },
+    "event": {
+      "all_tasks": {
+        "success_delta": 0.06666666666666665,
+        "success_delta_ci95": [
+          0.0,
+          0.16666666666666666
+        ],
+        "call_saving_fraction": 0.2994652406417112,
+        "call_saving_ci95": [
+          0.1807228915662651,
+          0.45541766234347203
+        ],
+        "mcnemar_exact_p": 0.5,
+        "reference_only_success": 0,
+        "new_only_success": 2,
+        "bootstrap_repeats": 5000,
+        "bootstrap_seed": 20261118
+      },
+      "cost_decomposition": {
+        "n": 30,
+        "call_ratio": 0.7005347593582888,
+        "step_ratio": 0.8680926916221033,
+        "request_density_ratio": 0.8069815195071869,
+        "reference_requests_per_step": 1.0,
+        "new_requests_per_step": 0.8069815195071869,
+        "reference_logical_call_rate": 1.0,
+        "new_logical_call_rate": 0.8069815195071869,
+        "identity_residual": 0.0,
+        "reference_calls_per_task": 18.7,
+        "new_calls_per_task": 13.1
+      },
+      "common_success": {
+        "task_ids": [
+          "/data/alfworld/json_2.1.1/valid_unseen/pick_heat_then_place_in_recep-Mug-None-Cabinet-10/trial_T20190909_021247_306737/game.tw-pddl",
+          "/data/alfworld/json_2.1.1/valid_unseen/pick_heat_then_place_in_recep-Apple-None-GarbageCan-10/trial_T20190908_145356_918528/game.tw-pddl",
+          "/data/alfworld/json_2.1.1/valid_unseen/look_at_obj_in_light-Mug-None-DeskLamp-308/trial_T20190908_201444_037645/game.tw-pddl",
+          "/data/alfworld/json_2.1.1/valid_unseen/pick_cool_then_place_in_recep-Mug-None-CoffeeMachine-10/trial_T20190907_183715_299073/game.tw-pddl",
+          "/data/alfworld/json_2.1.1/valid_unseen/pick_heat_then_place_in_recep-Mug-None-Cabinet-10/trial_T20190909_021100_341887/game.tw-pddl",
+          "/data/alfworld/json_2.1.1/valid_unseen/pick_cool_then_place_in_recep-Lettuce-None-CounterTop-10/trial_T20190909_174840_771703/game.tw-pddl",
+          "/data/alfworld/json_2.1.1/valid_unseen/pick_and_place_simple-PepperShaker-None-Drawer-10/trial_T20190918_154424_844749/game.tw-pddl",
+          "/data/alfworld/json_2.1.1/valid_unseen/look_at_obj_in_light-Pencil-None-DeskLamp-308/trial_T20190908_220545_153480/game.tw-pddl",
+          "/data/alfworld/json_2.1.1/valid_unseen/pick_clean_then_place_in_recep-Cloth-None-CounterTop-424/trial_T20190908_114340_674467/game.tw-pddl",
+          "/data/alfworld/json_2.1.1/valid_unseen/pick_and_place_simple-Pencil-None-Shelf-308/trial_T20190908_121952_610012/game.tw-pddl",
+          "/data/alfworld/json_2.1.1/valid_unseen/pick_cool_then_place_in_recep-Mug-None-Cabinet-10/trial_T20190909_121710_650938/game.tw-pddl",
+          "/data/alfworld/json_2.1.1/valid_unseen/pick_heat_then_place_in_recep-Mug-None-CoffeeMachine-10/trial_T20190907_171806_406231/game.tw-pddl",
+          "/data/alfworld/json_2.1.1/valid_unseen/look_at_obj_in_light-Bowl-None-DeskLamp-308/trial_T20190907_133953_562557/game.tw-pddl",
+          "/data/alfworld/json_2.1.1/valid_unseen/pick_clean_then_place_in_recep-Pan-None-CounterTop-10/trial_T20190908_032434_013084/game.tw-pddl",
+          "/data/alfworld/json_2.1.1/valid_unseen/pick_cool_then_place_in_recep-Potato-None-Microwave-10/trial_T20190907_033157_424297/game.tw-pddl",
+          "/data/alfworld/json_2.1.1/valid_unseen/pick_clean_then_place_in_recep-Mug-None-CoffeeMachine-10/trial_T20190907_221355_558505/game.tw-pddl",
+          "/data/alfworld/json_2.1.1/valid_unseen/look_at_obj_in_light-Book-None-DeskLamp-308/trial_T20190908_020048_814402/game.tw-pddl",
+          "/data/alfworld/json_2.1.1/valid_unseen/look_at_obj_in_light-CD-None-DeskLamp-308/trial_T20190908_141958_463362/game.tw-pddl",
+          "/data/alfworld/json_2.1.1/valid_unseen/pick_clean_then_place_in_recep-Knife-None-CounterTop-10/trial_T20190909_110445_675754/game.tw-pddl",
+          "/data/alfworld/json_2.1.1/valid_unseen/pick_and_place_simple-SoapBottle-None-Toilet-424/trial_T20190907_004351_281384/game.tw-pddl",
+          "/data/alfworld/json_2.1.1/valid_unseen/pick_two_obj_and_place-Pillow-None-Sofa-219/trial_T20190907_163327_486300/game.tw-pddl",
+          "/data/alfworld/json_2.1.1/valid_unseen/pick_heat_then_place_in_recep-Egg-None-GarbageCan-10/trial_T20190908_113523_123938/game.tw-pddl",
+          "/data/alfworld/json_2.1.1/valid_unseen/pick_clean_then_place_in_recep-SoapBar-None-CounterTop-424/trial_T20190907_074045_109439/game.tw-pddl",
+          "/data/alfworld/json_2.1.1/valid_unseen/pick_and_place_simple-Vase-None-Safe-219/trial_T20190908_205221_748352/game.tw-pddl",
+          "/data/alfworld/json_2.1.1/valid_unseen/pick_and_place_simple-PepperShaker-None-Drawer-10/trial_T20190918_154326_823501/game.tw-pddl",
+          "/data/alfworld/json_2.1.1/valid_unseen/pick_cool_then_place_in_recep-Mug-None-Cabinet-10/trial_T20190909_121559_082363/game.tw-pddl"
+        ],
+        "decomposition": {
+          "n": 26,
+          "call_ratio": 0.703601108033241,
+          "step_ratio": 0.9335180055401662,
+          "request_density_ratio": 0.7537091988130564,
+          "reference_requests_per_step": 1.0,
+          "new_requests_per_step": 0.7537091988130564,
+          "reference_logical_call_rate": 1.0,
+          "new_logical_call_rate": 0.7537091988130564,
+          "identity_residual": 0.0,
+          "reference_calls_per_task": 13.884615384615385,
+          "new_calls_per_task": 9.76923076923077
+        },
+        "paired_cost": {
+          "success_delta": 0.0,
+          "success_delta_ci95": [
+            0.0,
+            0.0
+          ],
+          "call_saving_fraction": 0.29639889196675895,
+          "call_saving_ci95": [
+            0.21564469504924702,
+            0.4059802580721887
+          ],
+          "mcnemar_exact_p": 1.0,
+          "reference_only_success": 0,
+          "new_only_success": 0,
+          "bootstrap_repeats": 5000,
+          "bootstrap_seed": 20261118
+        },
+        "note": "Outcome-conditioned diagnostic subset; never substitutes for all-task results."
+      },
+      "scene_cluster_sensitivity": {
+        "room_count": 4,
+        "rooms": {
+          "10": 17,
+          "308": 6,
+          "424": 4,
+          "219": 3
+        },
+        "repeats": 5000,
+        "seed": 20261118,
+        "success_delta_ci95": [
+          0.0,
+          0.2857142857142857
+        ],
+        "call_saving_ci95": [
+          0.196078431372549,
+          0.5980707395498392
+        ],
+        "note": "Scene-cluster resampling sensitivity, not a replacement for the preregistered task-paired analysis."
+      }
+    }
+  },
+  "event_vs_each": {
+    "react": {
+      "all_tasks": {
+        "success_delta": 0.06666666666666665,
+        "success_delta_ci95": [
+          0.0,
+          0.16666666666666666
+        ],
+        "call_saving_fraction": 0.2994652406417112,
+        "call_saving_ci95": [
+          0.1807228915662651,
+          0.45541766234347203
+        ],
+        "mcnemar_exact_p": 0.5,
+        "reference_only_success": 0,
+        "new_only_success": 2,
+        "bootstrap_repeats": 5000,
+        "bootstrap_seed": 20261118
+      },
+      "cost_decomposition": {
+        "n": 30,
+        "call_ratio": 0.7005347593582888,
+        "step_ratio": 0.8680926916221033,
+        "request_density_ratio": 0.8069815195071869,
+        "reference_requests_per_step": 1.0,
+        "new_requests_per_step": 0.8069815195071869,
+        "reference_logical_call_rate": 1.0,
+        "new_logical_call_rate": 0.8069815195071869,
+        "identity_residual": 0.0,
+        "reference_calls_per_task": 18.7,
+        "new_calls_per_task": 13.1
+      },
+      "common_success": {
+        "task_ids": [
+          "/data/alfworld/json_2.1.1/valid_unseen/pick_heat_then_place_in_recep-Mug-None-Cabinet-10/trial_T20190909_021247_306737/game.tw-pddl",
+          "/data/alfworld/json_2.1.1/valid_unseen/pick_heat_then_place_in_recep-Apple-None-GarbageCan-10/trial_T20190908_145356_918528/game.tw-pddl",
+          "/data/alfworld/json_2.1.1/valid_unseen/look_at_obj_in_light-Mug-None-DeskLamp-308/trial_T20190908_201444_037645/game.tw-pddl",
+          "/data/alfworld/json_2.1.1/valid_unseen/pick_cool_then_place_in_recep-Mug-None-CoffeeMachine-10/trial_T20190907_183715_299073/game.tw-pddl",
+          "/data/alfworld/json_2.1.1/valid_unseen/pick_heat_then_place_in_recep-Mug-None-Cabinet-10/trial_T20190909_021100_341887/game.tw-pddl",
+          "/data/alfworld/json_2.1.1/valid_unseen/pick_cool_then_place_in_recep-Lettuce-None-CounterTop-10/trial_T20190909_174840_771703/game.tw-pddl",
+          "/data/alfworld/json_2.1.1/valid_unseen/pick_and_place_simple-PepperShaker-None-Drawer-10/trial_T20190918_154424_844749/game.tw-pddl",
+          "/data/alfworld/json_2.1.1/valid_unseen/look_at_obj_in_light-Pencil-None-DeskLamp-308/trial_T20190908_220545_153480/game.tw-pddl",
+          "/data/alfworld/json_2.1.1/valid_unseen/pick_clean_then_place_in_recep-Cloth-None-CounterTop-424/trial_T20190908_114340_674467/game.tw-pddl",
+          "/data/alfworld/json_2.1.1/valid_unseen/pick_and_place_simple-Pencil-None-Shelf-308/trial_T20190908_121952_610012/game.tw-pddl",
+          "/data/alfworld/json_2.1.1/valid_unseen/pick_cool_then_place_in_recep-Mug-None-Cabinet-10/trial_T20190909_121710_650938/game.tw-pddl",
+          "/data/alfworld/json_2.1.1/valid_unseen/pick_heat_then_place_in_recep-Mug-None-CoffeeMachine-10/trial_T20190907_171806_406231/game.tw-pddl",
+          "/data/alfworld/json_2.1.1/valid_unseen/look_at_obj_in_light-Bowl-None-DeskLamp-308/trial_T20190907_133953_562557/game.tw-pddl",
+          "/data/alfworld/json_2.1.1/valid_unseen/pick_clean_then_place_in_recep-Pan-None-CounterTop-10/trial_T20190908_032434_013084/game.tw-pddl",
+          "/data/alfworld/json_2.1.1/valid_unseen/pick_cool_then_place_in_recep-Potato-None-Microwave-10/trial_T20190907_033157_424297/game.tw-pddl",
+          "/data/alfworld/json_2.1.1/valid_unseen/pick_clean_then_place_in_recep-Mug-None-CoffeeMachine-10/trial_T20190907_221355_558505/game.tw-pddl",
+          "/data/alfworld/json_2.1.1/valid_unseen/look_at_obj_in_light-Book-None-DeskLamp-308/trial_T20190908_020048_814402/game.tw-pddl",
+          "/data/alfworld/json_2.1.1/valid_unseen/look_at_obj_in_light-CD-None-DeskLamp-308/trial_T20190908_141958_463362/game.tw-pddl",
+          "/data/alfworld/json_2.1.1/valid_unseen/pick_clean_then_place_in_recep-Knife-None-CounterTop-10/trial_T20190909_110445_675754/game.tw-pddl",
+          "/data/alfworld/json_2.1.1/valid_unseen/pick_and_place_simple-SoapBottle-None-Toilet-424/trial_T20190907_004351_281384/game.tw-pddl",
+          "/data/alfworld/json_2.1.1/valid_unseen/pick_two_obj_and_place-Pillow-None-Sofa-219/trial_T20190907_163327_486300/game.tw-pddl",
+          "/data/alfworld/json_2.1.1/valid_unseen/pick_heat_then_place_in_recep-Egg-None-GarbageCan-10/trial_T20190908_113523_123938/game.tw-pddl",
+          "/data/alfworld/json_2.1.1/valid_unseen/pick_clean_then_place_in_recep-SoapBar-None-CounterTop-424/trial_T20190907_074045_109439/game.tw-pddl",
+          "/data/alfworld/json_2.1.1/valid_unseen/pick_and_place_simple-Vase-None-Safe-219/trial_T20190908_205221_748352/game.tw-pddl",
+          "/data/alfworld/json_2.1.1/valid_unseen/pick_and_place_simple-PepperShaker-None-Drawer-10/trial_T20190918_154326_823501/game.tw-pddl",
+          "/data/alfworld/json_2.1.1/valid_unseen/pick_cool_then_place_in_recep-Mug-None-Cabinet-10/trial_T20190909_121559_082363/game.tw-pddl"
+        ],
+        "decomposition": {
+          "n": 26,
+          "call_ratio": 0.703601108033241,
+          "step_ratio": 0.9335180055401662,
+          "request_density_ratio": 0.7537091988130564,
+          "reference_requests_per_step": 1.0,
+          "new_requests_per_step": 0.7537091988130564,
+          "reference_logical_call_rate": 1.0,
+          "new_logical_call_rate": 0.7537091988130564,
+          "identity_residual": 0.0,
+          "reference_calls_per_task": 13.884615384615385,
+          "new_calls_per_task": 9.76923076923077
+        },
+        "paired_cost": {
+          "success_delta": 0.0,
+          "success_delta_ci95": [
+            0.0,
+            0.0
+          ],
+          "call_saving_fraction": 0.29639889196675895,
+          "call_saving_ci95": [
+            0.21564469504924702,
+            0.4059802580721887
+          ],
+          "mcnemar_exact_p": 1.0,
+          "reference_only_success": 0,
+          "new_only_success": 0,
+          "bootstrap_repeats": 5000,
+          "bootstrap_seed": 20261118
+        },
+        "note": "Outcome-conditioned diagnostic subset; never substitutes for all-task results."
+      },
+      "scene_cluster_sensitivity": {
+        "room_count": 4,
+        "rooms": {
+          "10": 17,
+          "308": 6,
+          "424": 4,
+          "219": 3
+        },
+        "repeats": 5000,
+        "seed": 20261118,
+        "success_delta_ci95": [
+          0.0,
+          0.2857142857142857
+        ],
+        "call_saving_ci95": [
+          0.196078431372549,
+          0.5980707395498392
+        ],
+        "note": "Scene-cluster resampling sensitivity, not a replacement for the preregistered task-paired analysis."
+      }
+    },
+    "fixed_k3": {
+      "all_tasks": {
+        "success_delta": 0.033333333333333326,
+        "success_delta_ci95": [
+          -0.06666666666666667,
+          0.13333333333333333
+        ],
+        "call_saving_fraction": -0.14577259475218662,
+        "call_saving_ci95": [
+          -0.5017654511915632,
+          0.10714884947267485
+        ],
+        "mcnemar_exact_p": 1.0,
+        "reference_only_success": 1,
+        "new_only_success": 2,
+        "bootstrap_repeats": 5000,
+        "bootstrap_seed": 20261118
+      },
+      "cost_decomposition": {
+        "n": 30,
+        "call_ratio": 1.1457725947521866,
+        "step_ratio": 0.8968692449355433,
+        "request_density_ratio": 1.2775246795696864,
+        "reference_requests_per_step": 0.6316758747697975,
+        "new_requests_per_step": 0.8069815195071869,
+        "reference_logical_call_rate": 0.6316758747697975,
+        "new_logical_call_rate": 0.8069815195071869,
+        "identity_residual": 0.0,
+        "reference_calls_per_task": 11.433333333333334,
+        "new_calls_per_task": 13.1
+      },
+      "common_success": {
+        "task_ids": [
+          "/data/alfworld/json_2.1.1/valid_unseen/pick_heat_then_place_in_recep-Mug-None-Cabinet-10/trial_T20190909_021247_306737/game.tw-pddl",
+          "/data/alfworld/json_2.1.1/valid_unseen/pick_heat_then_place_in_recep-Apple-None-GarbageCan-10/trial_T20190908_145356_918528/game.tw-pddl",
+          "/data/alfworld/json_2.1.1/valid_unseen/look_at_obj_in_light-Mug-None-DeskLamp-308/trial_T20190908_201444_037645/game.tw-pddl",
+          "/data/alfworld/json_2.1.1/valid_unseen/pick_cool_then_place_in_recep-Mug-None-CoffeeMachine-10/trial_T20190907_183715_299073/game.tw-pddl",
+          "/data/alfworld/json_2.1.1/valid_unseen/pick_heat_then_place_in_recep-Mug-None-Cabinet-10/trial_T20190909_021100_341887/game.tw-pddl",
+          "/data/alfworld/json_2.1.1/valid_unseen/pick_cool_then_place_in_recep-Lettuce-None-CounterTop-10/trial_T20190909_174840_771703/game.tw-pddl",
+          "/data/alfworld/json_2.1.1/valid_unseen/pick_and_place_simple-PepperShaker-None-Drawer-10/trial_T20190918_154424_844749/game.tw-pddl",
+          "/data/alfworld/json_2.1.1/valid_unseen/look_at_obj_in_light-Pencil-None-DeskLamp-308/trial_T20190908_220545_153480/game.tw-pddl",
+          "/data/alfworld/json_2.1.1/valid_unseen/pick_clean_then_place_in_recep-Cloth-None-CounterTop-424/trial_T20190908_114340_674467/game.tw-pddl",
+          "/data/alfworld/json_2.1.1/valid_unseen/pick_and_place_simple-Pencil-None-Shelf-308/trial_T20190908_121952_610012/game.tw-pddl",
+          "/data/alfworld/json_2.1.1/valid_unseen/pick_cool_then_place_in_recep-Mug-None-Cabinet-10/trial_T20190909_121710_650938/game.tw-pddl",
+          "/data/alfworld/json_2.1.1/valid_unseen/pick_heat_then_place_in_recep-Mug-None-CoffeeMachine-10/trial_T20190907_171806_406231/game.tw-pddl",
+          "/data/alfworld/json_2.1.1/valid_unseen/look_at_obj_in_light-Bowl-None-DeskLamp-308/trial_T20190907_133953_562557/game.tw-pddl",
+          "/data/alfworld/json_2.1.1/valid_unseen/pick_cool_then_place_in_recep-Potato-None-Microwave-10/trial_T20190907_033157_424297/game.tw-pddl",
+          "/data/alfworld/json_2.1.1/valid_unseen/pick_clean_then_place_in_recep-Mug-None-CoffeeMachine-10/trial_T20190907_221355_558505/game.tw-pddl",
+          "/data/alfworld/json_2.1.1/valid_unseen/look_at_obj_in_light-Book-None-DeskLamp-308/trial_T20190908_020048_814402/game.tw-pddl",
+          "/data/alfworld/json_2.1.1/valid_unseen/look_at_obj_in_light-CD-None-DeskLamp-308/trial_T20190908_141958_463362/game.tw-pddl",
+          "/data/alfworld/json_2.1.1/valid_unseen/pick_clean_then_place_in_recep-Knife-None-CounterTop-10/trial_T20190909_110445_675754/game.tw-pddl",
+          "/data/alfworld/json_2.1.1/valid_unseen/pick_two_obj_and_place-KeyChain-None-Safe-219/trial_T20190909_011803_423115/game.tw-pddl",
+          "/data/alfworld/json_2.1.1/valid_unseen/pick_and_place_simple-SoapBottle-None-Toilet-424/trial_T20190907_004351_281384/game.tw-pddl",
+          "/data/alfworld/json_2.1.1/valid_unseen/pick_two_obj_and_place-Pillow-None-Sofa-219/trial_T20190907_163327_486300/game.tw-pddl",
+          "/data/alfworld/json_2.1.1/valid_unseen/pick_heat_then_place_in_recep-Egg-None-GarbageCan-10/trial_T20190908_113523_123938/game.tw-pddl",
+          "/data/alfworld/json_2.1.1/valid_unseen/pick_clean_then_place_in_recep-SoapBar-None-CounterTop-424/trial_T20190907_074045_109439/game.tw-pddl",
+          "/data/alfworld/json_2.1.1/valid_unseen/pick_and_place_simple-Vase-None-Safe-219/trial_T20190908_205221_748352/game.tw-pddl",
+          "/data/alfworld/json_2.1.1/valid_unseen/pick_and_place_simple-PepperShaker-None-Drawer-10/trial_T20190918_154326_823501/game.tw-pddl",
+          "/data/alfworld/json_2.1.1/valid_unseen/pick_cool_then_place_in_recep-Mug-None-Cabinet-10/trial_T20190909_121559_082363/game.tw-pddl"
+        ],
+        "decomposition": {
+          "n": 26,
+          "call_ratio": 1.031372549019608,
+          "step_ratio": 0.9102902374670184,
+          "request_density_ratio": 1.1330150610969023,
+          "reference_requests_per_step": 0.6728232189973615,
+          "new_requests_per_step": 0.7623188405797101,
+          "reference_logical_call_rate": 0.6728232189973615,
+          "new_logical_call_rate": 0.7623188405797101,
+          "identity_residual": 4.440892098500626e-16,
+          "reference_calls_per_task": 9.807692307692308,
+          "new_calls_per_task": 10.115384615384615
+        },
+        "paired_cost": {
+          "success_delta": 0.0,
+          "success_delta_ci95": [
+            0.0,
+            0.0
+          ],
+          "call_saving_fraction": -0.031372549019607954,
+          "call_saving_ci95": [
+            -0.1528397812984951,
+            0.07500905797101431
+          ],
+          "mcnemar_exact_p": 1.0,
+          "reference_only_success": 0,
+          "new_only_success": 0,
+          "bootstrap_repeats": 5000,
+          "bootstrap_seed": 20261118
+        },
+        "note": "Outcome-conditioned diagnostic subset; never substitutes for all-task results."
+      },
+      "scene_cluster_sensitivity": {
+        "room_count": 4,
+        "rooms": {
+          "10": 17,
+          "308": 6,
+          "424": 4,
+          "219": 3
+        },
+        "repeats": 5000,
+        "seed": 20261118,
+        "success_delta_ci95": [
+          0.0,
+          0.16666666666666666
+        ],
+        "call_saving_ci95": [
+          -0.2920353982300885,
+          0.32432432432432434
+        ],
+        "note": "Scene-cluster resampling sensitivity, not a replacement for the preregistered task-paired analysis."
+      }
+    }
+  },
+  "by_task_type": {
+    "react": {
+      "pick_heat_then_place_in_recep": {
+        "episodes": 5,
+        "successes": 5,
+        "success_rate": 1.0,
+        "success_rate_ci95": [
+          0.5655175352168389,
+          1.0
+        ],
+        "technical_errors": 0,
+        "llm_calls_total": 103,
+        "llm_calls_avg": 20.6,
+        "steps_avg": 20.6,
+        "latency_total": 170.95312603199272,
+        "latency_avg_per_episode": 34.19062520639854,
+        "prompt_tokens_total": 168598,
+        "completion_tokens_total": 4640,
+        "trigger_counts": {},
+        "event_counts": {},
+        "validation_counts": {},
+        "rejected_action_rate": 0.0,
+        "by_task_type": {
+          "pick_heat_then_place_in_recep": {
+            "n": 5,
+            "successes": 5,
+            "success_rate": 1.0
+          }
+        }
+      },
+      "look_at_obj_in_light": {
+        "episodes": 5,
+        "successes": 5,
+        "success_rate": 1.0,
+        "success_rate_ci95": [
+          0.5655175352168389,
+          1.0
+        ],
+        "technical_errors": 0,
+        "llm_calls_total": 39,
+        "llm_calls_avg": 7.8,
+        "steps_avg": 7.8,
+        "latency_total": 54.28065427398542,
+        "latency_avg_per_episode": 10.856130854797083,
+        "prompt_tokens_total": 54435,
+        "completion_tokens_total": 1522,
+        "trigger_counts": {},
+        "event_counts": {},
+        "validation_counts": {},
+        "rejected_action_rate": 0.0,
+        "by_task_type": {
+          "look_at_obj_in_light": {
+            "n": 5,
+            "successes": 5,
+            "success_rate": 1.0
+          }
+        }
+      },
+      "pick_cool_then_place_in_recep": {
+        "episodes": 5,
+        "successes": 5,
+        "success_rate": 1.0,
+        "success_rate_ci95": [
+          0.5655175352168389,
+          1.0
+        ],
+        "technical_errors": 0,
+        "llm_calls_total": 66,
+        "llm_calls_avg": 13.2,
+        "steps_avg": 13.2,
+        "latency_total": 136.65919528001177,
+        "latency_avg_per_episode": 27.331839056002355,
+        "prompt_tokens_total": 104968,
+        "completion_tokens_total": 3849,
+        "trigger_counts": {},
+        "event_counts": {},
+        "validation_counts": {},
+        "rejected_action_rate": 0.0,
+        "by_task_type": {
+          "pick_cool_then_place_in_recep": {
+            "n": 5,
+            "successes": 5,
+            "success_rate": 1.0
+          }
+        }
+      },
+      "pick_and_place_simple": {
+        "episodes": 5,
+        "successes": 5,
+        "success_rate": 1.0,
+        "success_rate_ci95": [
+          0.5655175352168389,
+          1.0
+        ],
+        "technical_errors": 0,
+        "llm_calls_total": 56,
+        "llm_calls_avg": 11.2,
+        "steps_avg": 11.2,
+        "latency_total": 72.1218331290147,
+        "latency_avg_per_episode": 14.424366625802941,
+        "prompt_tokens_total": 84665,
+        "completion_tokens_total": 2068,
+        "trigger_counts": {},
+        "event_counts": {},
+        "validation_counts": {},
+        "rejected_action_rate": 0.0,
+        "by_task_type": {
+          "pick_and_place_simple": {
+            "n": 5,
+            "successes": 5,
+            "success_rate": 1.0
+          }
+        }
+      },
+      "pick_clean_then_place_in_recep": {
+        "episodes": 5,
+        "successes": 5,
+        "success_rate": 1.0,
+        "success_rate_ci95": [
+          0.5655175352168389,
+          1.0
+        ],
+        "technical_errors": 0,
+        "llm_calls_total": 73,
+        "llm_calls_avg": 14.6,
+        "steps_avg": 14.6,
+        "latency_total": 126.60484262701357,
+        "latency_avg_per_episode": 25.320968525402712,
+        "prompt_tokens_total": 113623,
+        "completion_tokens_total": 3473,
+        "trigger_counts": {},
+        "event_counts": {},
+        "validation_counts": {},
+        "rejected_action_rate": 0.0,
+        "by_task_type": {
+          "pick_clean_then_place_in_recep": {
+            "n": 5,
+            "successes": 5,
+            "success_rate": 1.0
+          }
+        }
+      },
+      "pick_two_obj_and_place": {
+        "episodes": 5,
+        "successes": 1,
+        "success_rate": 0.2,
+        "success_rate_ci95": [
+          0.036224108632431695,
+          0.6244653702374652
+        ],
+        "technical_errors": 0,
+        "llm_calls_total": 224,
+        "llm_calls_avg": 44.8,
+        "steps_avg": 44.8,
+        "latency_total": 396.65408604298864,
+        "latency_avg_per_episode": 79.33081720859772,
+        "prompt_tokens_total": 389488,
+        "completion_tokens_total": 10592,
+        "trigger_counts": {},
+        "event_counts": {},
+        "validation_counts": {},
+        "rejected_action_rate": 0.0,
+        "by_task_type": {
+          "pick_two_obj_and_place": {
+            "n": 5,
+            "successes": 1,
+            "success_rate": 0.2
+          }
+        }
+      }
+    },
+    "fixed_k3": {
+      "pick_heat_then_place_in_recep": {
+        "episodes": 5,
+        "successes": 5,
+        "success_rate": 1.0,
+        "success_rate_ci95": [
+          0.5655175352168389,
+          1.0
+        ],
+        "technical_errors": 0,
+        "llm_calls_total": 71,
+        "llm_calls_avg": 14.2,
+        "steps_avg": 21.2,
+        "latency_total": 104.30384642498393,
+        "latency_avg_per_episode": 20.860769284996785,
+        "prompt_tokens_total": 113898,
+        "completion_tokens_total": 2974,
+        "trigger_counts": {
+          "initial_plan": 5,
+          "plan_exhausted": 53,
+          "fixed_interval": 13
+        },
+        "event_counts": {},
+        "validation_counts": {
+          "rejected_semantic_mismatch": 14,
+          "rejected_goal_contract": 1
+        },
+        "rejected_action_rate": 0.14150943396226415,
+        "by_task_type": {
+          "pick_heat_then_place_in_recep": {
+            "n": 5,
+            "successes": 5,
+            "success_rate": 1.0
+          }
+        }
+      },
+      "look_at_obj_in_light": {
+        "episodes": 5,
+        "successes": 5,
+        "success_rate": 1.0,
+        "success_rate_ci95": [
+          0.5655175352168389,
+          1.0
+        ],
+        "technical_errors": 0,
+        "llm_calls_total": 29,
+        "llm_calls_avg": 5.8,
+        "steps_avg": 7.8,
+        "latency_total": 36.63775396399069,
+        "latency_avg_per_episode": 7.327550792798138,
+        "prompt_tokens_total": 39720,
+        "completion_tokens_total": 1164,
+        "trigger_counts": {
+          "initial_plan": 5,
+          "plan_exhausted": 24
+        },
+        "event_counts": {},
+        "validation_counts": {
+          "rejected_semantic_mismatch": 3
+        },
+        "rejected_action_rate": 0.07692307692307693,
+        "by_task_type": {
+          "look_at_obj_in_light": {
+            "n": 5,
+            "successes": 5,
+            "success_rate": 1.0
+          }
+        }
+      },
+      "pick_cool_then_place_in_recep": {
+        "episodes": 5,
+        "successes": 5,
+        "success_rate": 1.0,
+        "success_rate_ci95": [
+          0.5655175352168389,
+          1.0
+        ],
+        "technical_errors": 0,
+        "llm_calls_total": 25,
+        "llm_calls_avg": 5.0,
+        "steps_avg": 10.6,
+        "latency_total": 43.13692928400633,
+        "latency_avg_per_episode": 8.627385856801265,
+        "prompt_tokens_total": 38634,
+        "completion_tokens_total": 1359,
+        "trigger_counts": {
+          "initial_plan": 5,
+          "plan_exhausted": 8,
+          "fixed_interval": 12
+        },
+        "event_counts": {},
+        "validation_counts": {
+          "rejected_semantic_mismatch": 9
+        },
+        "rejected_action_rate": 0.16981132075471697,
+        "by_task_type": {
+          "pick_cool_then_place_in_recep": {
+            "n": 5,
+            "successes": 5,
+            "success_rate": 1.0
+          }
+        }
+      },
+      "pick_and_place_simple": {
+        "episodes": 5,
+        "successes": 5,
+        "success_rate": 1.0,
+        "success_rate_ci95": [
+          0.5655175352168389,
+          1.0
+        ],
+        "technical_errors": 0,
+        "llm_calls_total": 46,
+        "llm_calls_avg": 9.2,
+        "steps_avg": 11.8,
+        "latency_total": 55.25896096100769,
+        "latency_avg_per_episode": 11.051792192201537,
+        "prompt_tokens_total": 69886,
+        "completion_tokens_total": 1582,
+        "trigger_counts": {
+          "initial_plan": 5,
+          "plan_exhausted": 38,
+          "fixed_interval": 3
+        },
+        "event_counts": {},
+        "validation_counts": {
+          "rejected_semantic_mismatch": 3
+        },
+        "rejected_action_rate": 0.05084745762711865,
+        "by_task_type": {
+          "pick_and_place_simple": {
+            "n": 5,
+            "successes": 5,
+            "success_rate": 1.0
+          }
+        }
+      },
+      "pick_clean_then_place_in_recep": {
+        "episodes": 5,
+        "successes": 4,
+        "success_rate": 0.8,
+        "success_rate_ci95": [
+          0.3755346297625348,
+          0.9637758913675682
+        ],
+        "technical_errors": 0,
+        "llm_calls_total": 61,
+        "llm_calls_avg": 12.2,
+        "steps_avg": 20.6,
+        "latency_total": 91.16031729897804,
+        "latency_avg_per_episode": 18.232063459795608,
+        "prompt_tokens_total": 94498,
+        "completion_tokens_total": 2729,
+        "trigger_counts": {
+          "initial_plan": 5,
+          "plan_exhausted": 38,
+          "fixed_interval": 18
+        },
+        "event_counts": {},
+        "validation_counts": {
+          "rejected_semantic_mismatch": 18
+        },
+        "rejected_action_rate": 0.17475728155339806,
+        "by_task_type": {
+          "pick_clean_then_place_in_recep": {
+            "n": 5,
+            "successes": 4,
+            "success_rate": 0.8
+          }
+        }
+      },
+      "pick_two_obj_and_place": {
+        "episodes": 5,
+        "successes": 3,
+        "success_rate": 0.6,
+        "success_rate_ci95": [
+          0.23072428127601946,
+          0.8823792257673482
+        ],
+        "technical_errors": 0,
+        "llm_calls_total": 111,
+        "llm_calls_avg": 22.2,
+        "steps_avg": 36.6,
+        "latency_total": 161.969922590004,
+        "latency_avg_per_episode": 32.3939845180008,
+        "prompt_tokens_total": 176703,
+        "completion_tokens_total": 4681,
+        "trigger_counts": {
+          "initial_plan": 5,
+          "plan_exhausted": 84,
+          "fixed_interval": 22
+        },
+        "event_counts": {},
+        "validation_counts": {
+          "rejected_semantic_mismatch": 38
+        },
+        "rejected_action_rate": 0.20765027322404372,
+        "by_task_type": {
+          "pick_two_obj_and_place": {
+            "n": 5,
+            "successes": 3,
+            "success_rate": 0.6
+          }
+        }
+      }
+    },
+    "event": {
+      "pick_heat_then_place_in_recep": {
+        "episodes": 5,
+        "successes": 5,
+        "success_rate": 1.0,
+        "success_rate_ci95": [
+          0.5655175352168389,
+          1.0
+        ],
+        "technical_errors": 0,
+        "llm_calls_total": 81,
+        "llm_calls_avg": 16.2,
+        "steps_avg": 19.4,
+        "latency_total": 118.7352969849926,
+        "latency_avg_per_episode": 23.74705939699852,
+        "prompt_tokens_total": 129776,
+        "completion_tokens_total": 3395,
+        "trigger_counts": {
+          "initial_plan": 5,
+          "plan_exhausted": 56,
+          "T2_target_discovered": 5,
+          "T5_not_admissible": 14,
+          "T6_plan_contract": 1
+        },
+        "event_counts": {
+          "initial_plan": 5,
+          "plan_exhausted": 61,
+          "T2_target_discovered": 5,
+          "T5_not_admissible": 14,
+          "T6_plan_contract": 1
+        },
+        "validation_counts": {},
+        "rejected_action_rate": 0.0,
+        "by_task_type": {
+          "pick_heat_then_place_in_recep": {
+            "n": 5,
+            "successes": 5,
+            "success_rate": 1.0
+          }
+        }
+      },
+      "look_at_obj_in_light": {
+        "episodes": 5,
+        "successes": 5,
+        "success_rate": 1.0,
+        "success_rate_ci95": [
+          0.5655175352168389,
+          1.0
+        ],
+        "technical_errors": 0,
+        "llm_calls_total": 32,
+        "llm_calls_avg": 6.4,
+        "steps_avg": 7.8,
+        "latency_total": 39.97692798301432,
+        "latency_avg_per_episode": 7.995385596602864,
+        "prompt_tokens_total": 44138,
+        "completion_tokens_total": 1264,
+        "trigger_counts": {
+          "initial_plan": 5,
+          "plan_exhausted": 19,
+          "T2_target_discovered": 4,
+          "T5_not_admissible": 4
+        },
+        "event_counts": {
+          "initial_plan": 5,
+          "plan_exhausted": 23,
+          "T2_target_discovered": 5,
+          "T5_not_admissible": 4
+        },
+        "validation_counts": {},
+        "rejected_action_rate": 0.0,
+        "by_task_type": {
+          "look_at_obj_in_light": {
+            "n": 5,
+            "successes": 5,
+            "success_rate": 1.0
+          }
+        }
+      },
+      "pick_cool_then_place_in_recep": {
+        "episodes": 5,
+        "successes": 5,
+        "success_rate": 1.0,
+        "success_rate_ci95": [
+          0.5655175352168389,
+          1.0
+        ],
+        "technical_errors": 0,
+        "llm_calls_total": 25,
+        "llm_calls_avg": 5.0,
+        "steps_avg": 9.6,
+        "latency_total": 42.910626504013635,
+        "latency_avg_per_episode": 8.582125300802726,
+        "prompt_tokens_total": 38125,
+        "completion_tokens_total": 1332,
+        "trigger_counts": {
+          "initial_plan": 5,
+          "T2_target_discovered": 5,
+          "plan_exhausted": 3,
+          "T5_not_admissible": 11,
+          "T4_no_progress": 1
+        },
+        "event_counts": {
+          "initial_plan": 5,
+          "T2_target_discovered": 5,
+          "plan_exhausted": 8,
+          "T5_not_admissible": 12,
+          "T4_no_progress": 1
+        },
+        "validation_counts": {},
+        "rejected_action_rate": 0.0,
+        "by_task_type": {
+          "pick_cool_then_place_in_recep": {
+            "n": 5,
+            "successes": 5,
+            "success_rate": 1.0
+          }
+        }
+      },
+      "pick_and_place_simple": {
+        "episodes": 5,
+        "successes": 5,
+        "success_rate": 1.0,
+        "success_rate_ci95": [
+          0.5655175352168389,
+          1.0
+        ],
+        "technical_errors": 0,
+        "llm_calls_total": 44,
+        "llm_calls_avg": 8.8,
+        "steps_avg": 11.2,
+        "latency_total": 54.1729225819945,
+        "latency_avg_per_episode": 10.8345845163989,
+        "prompt_tokens_total": 66813,
+        "completion_tokens_total": 1535,
+        "trigger_counts": {
+          "initial_plan": 5,
+          "plan_exhausted": 30,
+          "T2_target_discovered": 5,
+          "T5_not_admissible": 4
+        },
+        "event_counts": {
+          "initial_plan": 5,
+          "plan_exhausted": 35,
+          "T2_target_discovered": 5,
+          "T5_not_admissible": 4
+        },
+        "validation_counts": {},
+        "rejected_action_rate": 0.0,
+        "by_task_type": {
+          "pick_and_place_simple": {
+            "n": 5,
+            "successes": 5,
+            "success_rate": 1.0
+          }
+        }
+      },
+      "pick_clean_then_place_in_recep": {
+        "episodes": 5,
+        "successes": 5,
+        "success_rate": 1.0,
+        "success_rate_ci95": [
+          0.5655175352168389,
+          1.0
+        ],
+        "technical_errors": 0,
+        "llm_calls_total": 52,
+        "llm_calls_avg": 10.4,
+        "steps_avg": 14.6,
+        "latency_total": 78.52544572306215,
+        "latency_avg_per_episode": 15.70508914461243,
+        "prompt_tokens_total": 80480,
+        "completion_tokens_total": 2340,
+        "trigger_counts": {
+          "initial_plan": 5,
+          "plan_exhausted": 29,
+          "T5_not_admissible": 15,
+          "T2_target_discovered": 3
+        },
+        "event_counts": {
+          "initial_plan": 5,
+          "plan_exhausted": 32,
+          "T5_not_admissible": 15,
+          "T2_target_discovered": 5
+        },
+        "validation_counts": {},
+        "rejected_action_rate": 0.0,
+        "by_task_type": {
+          "pick_clean_then_place_in_recep": {
+            "n": 5,
+            "successes": 5,
+            "success_rate": 1.0
+          }
+        }
+      },
+      "pick_two_obj_and_place": {
+        "episodes": 5,
+        "successes": 3,
+        "success_rate": 0.6,
+        "success_rate_ci95": [
+          0.23072428127601946,
+          0.8823792257673482
+        ],
+        "technical_errors": 0,
+        "llm_calls_total": 159,
+        "llm_calls_avg": 31.8,
+        "steps_avg": 34.8,
+        "latency_total": 266.79352803792426,
+        "latency_avg_per_episode": 53.35870560758485,
+        "prompt_tokens_total": 281792,
+        "completion_tokens_total": 7409,
+        "trigger_counts": {
+          "initial_plan": 5,
+          "plan_exhausted": 59,
+          "T5_not_admissible": 17,
+          "T2_target_discovered": 6,
+          "T4_no_progress": 72
+        },
+        "event_counts": {
+          "initial_plan": 5,
+          "plan_exhausted": 91,
+          "T5_not_admissible": 63,
+          "T2_target_discovered": 6,
+          "T4_no_progress": 72
+        },
+        "validation_counts": {},
+        "rejected_action_rate": 0.0,
+        "by_task_type": {
+          "pick_two_obj_and_place": {
+            "n": 5,
+            "successes": 3,
+            "success_rate": 0.6
+          }
+        }
+      }
+    }
+  },
+  "case_catalog": [
+    {
+      "condition": "react",
+      "index": 0,
+      "game_file": "/data/alfworld/json_2.1.1/valid_unseen/pick_heat_then_place_in_recep-Mug-None-Cabinet-10/trial_T20190909_021247_306737/game.tw-pddl",
+      "task": "put a hot mug in cabinet.",
+      "task_type": "pick_heat_then_place_in_recep",
+      "success": true,
+      "calls": 6,
+      "steps": 6,
+      "flags": [],
+      "trigger_counts": {},
+      "event_counts": {},
+      "validation_counts": {}
+    },
+    {
+      "condition": "react",
+      "index": 1,
+      "game_file": "/data/alfworld/json_2.1.1/valid_unseen/pick_heat_then_place_in_recep-Apple-None-GarbageCan-10/trial_T20190908_145356_918528/game.tw-pddl",
+      "task": "heat some apple and put it in garbagecan.",
+      "task_type": "pick_heat_then_place_in_recep",
+      "success": true,
+      "calls": 37,
+      "steps": 37,
+      "flags": [],
+      "trigger_counts": {},
+      "event_counts": {},
+      "validation_counts": {}
+    },
+    {
+      "condition": "react",
+      "index": 2,
+      "game_file": "/data/alfworld/json_2.1.1/valid_unseen/look_at_obj_in_light-Mug-None-DeskLamp-308/trial_T20190908_201444_037645/game.tw-pddl",
+      "task": "examine the mug with the desklamp.",
+      "task_type": "look_at_obj_in_light",
+      "success": true,
+      "calls": 7,
+      "steps": 7,
+      "flags": [],
+      "trigger_counts": {},
+      "event_counts": {},
+      "validation_counts": {}
+    },
+    {
+      "condition": "react",
+      "index": 3,
+      "game_file": "/data/alfworld/json_2.1.1/valid_unseen/pick_cool_then_place_in_recep-Mug-None-CoffeeMachine-10/trial_T20190907_183715_299073/game.tw-pddl",
+      "task": "cool some mug and put it in coffeemachine.",
+      "task_type": "pick_cool_then_place_in_recep",
+      "success": true,
+      "calls": 6,
+      "steps": 6,
+      "flags": [],
+      "trigger_counts": {},
+      "event_counts": {},
+      "validation_counts": {}
+    },
+    {
+      "condition": "react",
+      "index": 4,
+      "game_file": "/data/alfworld/json_2.1.1/valid_unseen/pick_heat_then_place_in_recep-Mug-None-Cabinet-10/trial_T20190909_021100_341887/game.tw-pddl",
+      "task": "put a hot mug in cabinet.",
+      "task_type": "pick_heat_then_place_in_recep",
+      "success": true,
+      "calls": 9,
+      "steps": 9,
+      "flags": [],
+      "trigger_counts": {},
+      "event_counts": {},
+      "validation_counts": {}
+    },
+    {
+      "condition": "react",
+      "index": 5,
+      "game_file": "/data/alfworld/json_2.1.1/valid_unseen/pick_cool_then_place_in_recep-Lettuce-None-CounterTop-10/trial_T20190909_174840_771703/game.tw-pddl",
+      "task": "cool some lettuce and put it in countertop.",
+      "task_type": "pick_cool_then_place_in_recep",
+      "success": true,
+      "calls": 9,
+      "steps": 9,
+      "flags": [],
+      "trigger_counts": {},
+      "event_counts": {},
+      "validation_counts": {}
+    },
+    {
+      "condition": "react",
+      "index": 6,
+      "game_file": "/data/alfworld/json_2.1.1/valid_unseen/pick_and_place_simple-PepperShaker-None-Drawer-10/trial_T20190918_154424_844749/game.tw-pddl",
+      "task": "put some peppershaker on drawer.",
+      "task_type": "pick_and_place_simple",
+      "success": true,
+      "calls": 6,
+      "steps": 6,
+      "flags": [],
+      "trigger_counts": {},
+      "event_counts": {},
+      "validation_counts": {}
+    },
+    {
+      "condition": "react",
+      "index": 7,
+      "game_file": "/data/alfworld/json_2.1.1/valid_unseen/look_at_obj_in_light-Pencil-None-DeskLamp-308/trial_T20190908_220545_153480/game.tw-pddl",
+      "task": "look at pencil under the desklamp.",
+      "task_type": "look_at_obj_in_light",
+      "success": true,
+      "calls": 5,
+      "steps": 5,
+      "flags": [],
+      "trigger_counts": {},
+      "event_counts": {},
+      "validation_counts": {}
+    },
+    {
+      "condition": "react",
+      "index": 8,
+      "game_file": "/data/alfworld/json_2.1.1/valid_unseen/pick_clean_then_place_in_recep-Cloth-None-CounterTop-424/trial_T20190908_114340_674467/game.tw-pddl",
+      "task": "clean some cloth and put it in countertop.",
+      "task_type": "pick_clean_then_place_in_recep",
+      "success": true,
+      "calls": 7,
+      "steps": 7,
+      "flags": [],
+      "trigger_counts": {},
+      "event_counts": {},
+      "validation_counts": {}
+    },
+    {
+      "condition": "react",
+      "index": 9,
+      "game_file": "/data/alfworld/json_2.1.1/valid_unseen/pick_and_place_simple-Pencil-None-Shelf-308/trial_T20190908_121952_610012/game.tw-pddl",
+      "task": "put a pencil in shelf.",
+      "task_type": "pick_and_place_simple",
+      "success": true,
+      "calls": 4,
+      "steps": 4,
+      "flags": [],
+      "trigger_counts": {},
+      "event_counts": {},
+      "validation_counts": {}
+    },
+    {
+      "condition": "react",
+      "index": 10,
+      "game_file": "/data/alfworld/json_2.1.1/valid_unseen/pick_cool_then_place_in_recep-Mug-None-Cabinet-10/trial_T20190909_121710_650938/game.tw-pddl",
+      "task": "cool some mug and put it in cabinet.",
+      "task_type": "pick_cool_then_place_in_recep",
+      "success": true,
+      "calls": 13,
+      "steps": 13,
+      "flags": [],
+      "trigger_counts": {},
+      "event_counts": {},
+      "validation_counts": {}
+    },
+    {
+      "condition": "react",
+      "index": 11,
+      "game_file": "/data/alfworld/json_2.1.1/valid_unseen/pick_heat_then_place_in_recep-Mug-None-CoffeeMachine-10/trial_T20190907_171806_406231/game.tw-pddl",
+      "task": "heat some mug and put it in coffeemachine.",
+      "task_type": "pick_heat_then_place_in_recep",
+      "success": true,
+      "calls": 4,
+      "steps": 4,
+      "flags": [],
+      "trigger_counts": {},
+      "event_counts": {},
+      "validation_counts": {}
+    },
+    {
+      "condition": "react",
+      "index": 12,
+      "game_file": "/data/alfworld/json_2.1.1/valid_unseen/look_at_obj_in_light-Bowl-None-DeskLamp-308/trial_T20190907_133953_562557/game.tw-pddl",
+      "task": "examine the bowl with the desklamp.",
+      "task_type": "look_at_obj_in_light",
+      "success": true,
+      "calls": 8,
+      "steps": 8,
+      "flags": [],
+      "trigger_counts": {},
+      "event_counts": {},
+      "validation_counts": {}
+    },
+    {
+      "condition": "react",
+      "index": 13,
+      "game_file": "/data/alfworld/json_2.1.1/valid_unseen/pick_clean_then_place_in_recep-Pan-None-CounterTop-10/trial_T20190908_032434_013084/game.tw-pddl",
+      "task": "clean some pan and put it in countertop.",
+      "task_type": "pick_clean_then_place_in_recep",
+      "success": true,
+      "calls": 33,
+      "steps": 33,
+      "flags": [],
+      "trigger_counts": {},
+      "event_counts": {},
+      "validation_counts": {}
+    },
+    {
+      "condition": "react",
+      "index": 14,
+      "game_file": "/data/alfworld/json_2.1.1/valid_unseen/pick_cool_then_place_in_recep-Potato-None-Microwave-10/trial_T20190907_033157_424297/game.tw-pddl",
+      "task": "cool some potato and put it in microwave.",
+      "task_type": "pick_cool_then_place_in_recep",
+      "success": true,
+      "calls": 30,
+      "steps": 30,
+      "flags": [],
+      "trigger_counts": {},
+      "event_counts": {},
+      "validation_counts": {}
+    },
+    {
+      "condition": "react",
+      "index": 15,
+      "game_file": "/data/alfworld/json_2.1.1/valid_unseen/pick_clean_then_place_in_recep-Mug-None-CoffeeMachine-10/trial_T20190907_221355_558505/game.tw-pddl",
+      "task": "put a clean mug in coffeemachine.",
+      "task_type": "pick_clean_then_place_in_recep",
+      "success": true,
+      "calls": 8,
+      "steps": 8,
+      "flags": [],
+      "trigger_counts": {},
+      "event_counts": {},
+      "validation_counts": {}
+    },
+    {
+      "condition": "react",
+      "index": 16,
+      "game_file": "/data/alfworld/json_2.1.1/valid_unseen/look_at_obj_in_light-Book-None-DeskLamp-308/trial_T20190908_020048_814402/game.tw-pddl",
+      "task": "examine the book with the desklamp.",
+      "task_type": "look_at_obj_in_light",
+      "success": true,
+      "calls": 12,
+      "steps": 12,
+      "flags": [],
+      "trigger_counts": {},
+      "event_counts": {},
+      "validation_counts": {}
+    },
+    {
+      "condition": "react",
+      "index": 17,
+      "game_file": "/data/alfworld/json_2.1.1/valid_unseen/look_at_obj_in_light-CD-None-DeskLamp-308/trial_T20190908_141958_463362/game.tw-pddl",
+      "task": "examine the cd with the desklamp.",
+      "task_type": "look_at_obj_in_light",
+      "success": true,
+      "calls": 7,
+      "steps": 7,
+      "flags": [],
+      "trigger_counts": {},
+      "event_counts": {},
+      "validation_counts": {}
+    },
+    {
+      "condition": "react",
+      "index": 18,
+      "game_file": "/data/alfworld/json_2.1.1/valid_unseen/pick_clean_then_place_in_recep-Knife-None-CounterTop-10/trial_T20190909_110445_675754/game.tw-pddl",
+      "task": "put a clean knife in countertop.",
+      "task_type": "pick_clean_then_place_in_recep",
+      "success": true,
+      "calls": 19,
+      "steps": 19,
+      "flags": [],
+      "trigger_counts": {},
+      "event_counts": {},
+      "validation_counts": {}
+    },
+    {
+      "condition": "react",
+      "index": 19,
+      "game_file": "/data/alfworld/json_2.1.1/valid_unseen/pick_two_obj_and_place-KeyChain-None-Safe-219/trial_T20190909_011803_423115/game.tw-pddl",
+      "task": "put two keychain in safe.",
+      "task_type": "pick_two_obj_and_place",
+      "success": false,
+      "calls": 50,
+      "steps": 50,
+      "flags": [
+        "budget_exhausted",
+        "repeated_two_cycle"
+      ],
+      "trigger_counts": {},
+      "event_counts": {},
+      "validation_counts": {}
+    },
+    {
+      "condition": "react",
+      "index": 20,
+      "game_file": "/data/alfworld/json_2.1.1/valid_unseen/pick_two_obj_and_place-PepperShaker-None-Drawer-10/trial_T20190912_221016_460197/game.tw-pddl",
+      "task": "put two peppershaker in drawer.",
+      "task_type": "pick_two_obj_and_place",
+      "success": false,
+      "calls": 50,
+      "steps": 50,
+      "flags": [
+        "budget_exhausted",
+        "repeated_two_cycle"
+      ],
+      "trigger_counts": {},
+      "event_counts": {},
+      "validation_counts": {}
+    },
+    {
+      "condition": "react",
+      "index": 21,
+      "game_file": "/data/alfworld/json_2.1.1/valid_unseen/pick_and_place_simple-SoapBottle-None-Toilet-424/trial_T20190907_004351_281384/game.tw-pddl",
+      "task": "put a soapbottle in toilet.",
+      "task_type": "pick_and_place_simple",
+      "success": true,
+      "calls": 4,
+      "steps": 4,
+      "flags": [],
+      "trigger_counts": {},
+      "event_counts": {},
+      "validation_counts": {}
+    },
+    {
+      "condition": "react",
+      "index": 22,
+      "game_file": "/data/alfworld/json_2.1.1/valid_unseen/pick_two_obj_and_place-Pillow-None-Sofa-219/trial_T20190907_163327_486300/game.tw-pddl",
+      "task": "put two pillow in sofa.",
+      "task_type": "pick_two_obj_and_place",
+      "success": true,
+      "calls": 24,
+      "steps": 24,
+      "flags": [],
+      "trigger_counts": {},
+      "event_counts": {},
+      "validation_counts": {}
+    },
+    {
+      "condition": "react",
+      "index": 23,
+      "game_file": "/data/alfworld/json_2.1.1/valid_unseen/pick_two_obj_and_place-ToiletPaper-None-Cabinet-424/trial_T20190906_202926_527010/game.tw-pddl",
+      "task": "find two toiletpaper and put them in cabinet.",
+      "task_type": "pick_two_obj_and_place",
+      "success": false,
+      "calls": 50,
+      "steps": 50,
+      "flags": [
+        "budget_exhausted",
+        "repeated_two_cycle"
+      ],
+      "trigger_counts": {},
+      "event_counts": {},
+      "validation_counts": {}
+    },
+    {
+      "condition": "react",
+      "index": 24,
+      "game_file": "/data/alfworld/json_2.1.1/valid_unseen/pick_heat_then_place_in_recep-Egg-None-GarbageCan-10/trial_T20190908_113523_123938/game.tw-pddl",
+      "task": "heat some egg and put it in garbagecan.",
+      "task_type": "pick_heat_then_place_in_recep",
+      "success": true,
+      "calls": 47,
+      "steps": 47,
+      "flags": [],
+      "trigger_counts": {},
+      "event_counts": {},
+      "validation_counts": {}
+    },
+    {
+      "condition": "react",
+      "index": 25,
+      "game_file": "/data/alfworld/json_2.1.1/valid_unseen/pick_two_obj_and_place-PepperShaker-None-Drawer-10/trial_T20190912_221141_608117/game.tw-pddl",
+      "task": "find two peppershaker and put them in drawer.",
+      "task_type": "pick_two_obj_and_place",
+      "success": false,
+      "calls": 50,
+      "steps": 50,
+      "flags": [
+        "budget_exhausted"
+      ],
+      "trigger_counts": {},
+      "event_counts": {},
+      "validation_counts": {}
+    },
+    {
+      "condition": "react",
+      "index": 26,
+      "game_file": "/data/alfworld/json_2.1.1/valid_unseen/pick_clean_then_place_in_recep-SoapBar-None-CounterTop-424/trial_T20190907_074045_109439/game.tw-pddl",
+      "task": "put a clean soapbar in countertop.",
+      "task_type": "pick_clean_then_place_in_recep",
+      "success": true,
+      "calls": 6,
+      "steps": 6,
+      "flags": [],
+      "trigger_counts": {},
+      "event_counts": {},
+      "validation_counts": {}
+    },
+    {
+      "condition": "react",
+      "index": 27,
+      "game_file": "/data/alfworld/json_2.1.1/valid_unseen/pick_and_place_simple-Vase-None-Safe-219/trial_T20190908_205221_748352/game.tw-pddl",
+      "task": "put some vase on safe.",
+      "task_type": "pick_and_place_simple",
+      "success": true,
+      "calls": 36,
+      "steps": 36,
+      "flags": [],
+      "trigger_counts": {},
+      "event_counts": {},
+      "validation_counts": {}
+    },
+    {
+      "condition": "react",
+      "index": 28,
+      "game_file": "/data/alfworld/json_2.1.1/valid_unseen/pick_and_place_simple-PepperShaker-None-Drawer-10/trial_T20190918_154326_823501/game.tw-pddl",
+      "task": "put a peppershaker in drawer.",
+      "task_type": "pick_and_place_simple",
+      "success": true,
+      "calls": 6,
+      "steps": 6,
+      "flags": [],
+      "trigger_counts": {},
+      "event_counts": {},
+      "validation_counts": {}
+    },
+    {
+      "condition": "react",
+      "index": 29,
+      "game_file": "/data/alfworld/json_2.1.1/valid_unseen/pick_cool_then_place_in_recep-Mug-None-Cabinet-10/trial_T20190909_121559_082363/game.tw-pddl",
+      "task": "put a cool mug in cabinet.",
+      "task_type": "pick_cool_then_place_in_recep",
+      "success": true,
+      "calls": 8,
+      "steps": 8,
+      "flags": [],
+      "trigger_counts": {},
+      "event_counts": {},
+      "validation_counts": {}
+    },
+    {
+      "condition": "fixed_k3",
+      "index": 0,
+      "game_file": "/data/alfworld/json_2.1.1/valid_unseen/pick_heat_then_place_in_recep-Mug-None-Cabinet-10/trial_T20190909_021247_306737/game.tw-pddl",
+      "task": "put a hot mug in cabinet.",
+      "task_type": "pick_heat_then_place_in_recep",
+      "success": true,
+      "calls": 6,
+      "steps": 10,
+      "flags": [
+        "semantic_rejection"
+      ],
+      "trigger_counts": {
+        "initial_plan": 1,
+        "plan_exhausted": 4,
+        "fixed_interval": 1
+      },
+      "event_counts": {},
+      "validation_counts": {
+        "rejected_semantic_mismatch": 1
+      }
+    },
+    {
+      "condition": "fixed_k3",
+      "index": 1,
+      "game_file": "/data/alfworld/json_2.1.1/valid_unseen/pick_heat_then_place_in_recep-Apple-None-GarbageCan-10/trial_T20190908_145356_918528/game.tw-pddl",
+      "task": "heat some apple and put it in garbagecan.",
+      "task_type": "pick_heat_then_place_in_recep",
+      "success": true,
+      "calls": 33,
+      "steps": 46,
+      "flags": [
+        "semantic_rejection"
+      ],
+      "trigger_counts": {
+        "initial_plan": 1,
+        "fixed_interval": 6,
+        "plan_exhausted": 26
+      },
+      "event_counts": {},
+      "validation_counts": {
+        "rejected_semantic_mismatch": 8
+      }
+    },
+    {
+      "condition": "fixed_k3",
+      "index": 2,
+      "game_file": "/data/alfworld/json_2.1.1/valid_unseen/look_at_obj_in_light-Mug-None-DeskLamp-308/trial_T20190908_201444_037645/game.tw-pddl",
+      "task": "examine the mug with the desklamp.",
+      "task_type": "look_at_obj_in_light",
+      "success": true,
+      "calls": 6,
+      "steps": 7,
+      "flags": [],
+      "trigger_counts": {
+        "initial_plan": 1,
+        "plan_exhausted": 5
+      },
+      "event_counts": {},
+      "validation_counts": {}
+    },
+    {
+      "condition": "fixed_k3",
+      "index": 3,
+      "game_file": "/data/alfworld/json_2.1.1/valid_unseen/pick_cool_then_place_in_recep-Mug-None-CoffeeMachine-10/trial_T20190907_183715_299073/game.tw-pddl",
+      "task": "cool some mug and put it in coffeemachine.",
+      "task_type": "pick_cool_then_place_in_recep",
+      "success": true,
+      "calls": 4,
+      "steps": 8,
+      "flags": [
+        "semantic_rejection"
+      ],
+      "trigger_counts": {
+        "initial_plan": 1,
+        "plan_exhausted": 1,
+        "fixed_interval": 2
+      },
+      "event_counts": {},
+      "validation_counts": {
+        "rejected_semantic_mismatch": 1
+      }
+    },
+    {
+      "condition": "fixed_k3",
+      "index": 4,
+      "game_file": "/data/alfworld/json_2.1.1/valid_unseen/pick_heat_then_place_in_recep-Mug-None-Cabinet-10/trial_T20190909_021100_341887/game.tw-pddl",
+      "task": "put a hot mug in cabinet.",
+      "task_type": "pick_heat_then_place_in_recep",
+      "success": true,
+      "calls": 6,
+      "steps": 10,
+      "flags": [
+        "semantic_rejection"
+      ],
+      "trigger_counts": {
+        "initial_plan": 1,
+        "plan_exhausted": 4,
+        "fixed_interval": 1
+      },
+      "event_counts": {},
+      "validation_counts": {
+        "rejected_semantic_mismatch": 1
+      }
+    },
+    {
+      "condition": "fixed_k3",
+      "index": 5,
+      "game_file": "/data/alfworld/json_2.1.1/valid_unseen/pick_cool_then_place_in_recep-Lettuce-None-CounterTop-10/trial_T20190909_174840_771703/game.tw-pddl",
+      "task": "cool some lettuce and put it in countertop.",
+      "task_type": "pick_cool_then_place_in_recep",
+      "success": true,
+      "calls": 6,
+      "steps": 10,
+      "flags": [],
+      "trigger_counts": {
+        "initial_plan": 1,
+        "plan_exhausted": 4,
+        "fixed_interval": 1
+      },
+      "event_counts": {},
+      "validation_counts": {}
+    },
+    {
+      "condition": "fixed_k3",
+      "index": 6,
+      "game_file": "/data/alfworld/json_2.1.1/valid_unseen/pick_and_place_simple-PepperShaker-None-Drawer-10/trial_T20190918_154424_844749/game.tw-pddl",
+      "task": "put some peppershaker on drawer.",
+      "task_type": "pick_and_place_simple",
+      "success": true,
+      "calls": 5,
+      "steps": 7,
+      "flags": [
+        "semantic_rejection"
+      ],
+      "trigger_counts": {
+        "initial_plan": 1,
+        "plan_exhausted": 3,
+        "fixed_interval": 1
+      },
+      "event_counts": {},
+      "validation_counts": {
+        "rejected_semantic_mismatch": 1
+      }
+    },
+    {
+      "condition": "fixed_k3",
+      "index": 7,
+      "game_file": "/data/alfworld/json_2.1.1/valid_unseen/look_at_obj_in_light-Pencil-None-DeskLamp-308/trial_T20190908_220545_153480/game.tw-pddl",
+      "task": "look at pencil under the desklamp.",
+      "task_type": "look_at_obj_in_light",
+      "success": true,
+      "calls": 4,
+      "steps": 6,
+      "flags": [
+        "semantic_rejection"
+      ],
+      "trigger_counts": {
+        "initial_plan": 1,
+        "plan_exhausted": 3
+      },
+      "event_counts": {},
+      "validation_counts": {
+        "rejected_semantic_mismatch": 1
+      }
+    },
+    {
+      "condition": "fixed_k3",
+      "index": 8,
+      "game_file": "/data/alfworld/json_2.1.1/valid_unseen/pick_clean_then_place_in_recep-Cloth-None-CounterTop-424/trial_T20190908_114340_674467/game.tw-pddl",
+      "task": "clean some cloth and put it in countertop.",
+      "task_type": "pick_clean_then_place_in_recep",
+      "success": true,
+      "calls": 6,
+      "steps": 12,
+      "flags": [
+        "semantic_rejection"
+      ],
+      "trigger_counts": {
+        "initial_plan": 1,
+        "plan_exhausted": 2,
+        "fixed_interval": 3
+      },
+      "event_counts": {},
+      "validation_counts": {
+        "rejected_semantic_mismatch": 2
+      }
+    },
+    {
+      "condition": "fixed_k3",
+      "index": 9,
+      "game_file": "/data/alfworld/json_2.1.1/valid_unseen/pick_and_place_simple-Pencil-None-Shelf-308/trial_T20190908_121952_610012/game.tw-pddl",
+      "task": "put a pencil in shelf.",
+      "task_type": "pick_and_place_simple",
+      "success": true,
+      "calls": 2,
+      "steps": 4,
+      "flags": [],
+      "trigger_counts": {
+        "initial_plan": 1,
+        "plan_exhausted": 1
+      },
+      "event_counts": {},
+      "validation_counts": {}
+    },
+    {
+      "condition": "fixed_k3",
+      "index": 10,
+      "game_file": "/data/alfworld/json_2.1.1/valid_unseen/pick_cool_then_place_in_recep-Mug-None-Cabinet-10/trial_T20190909_121710_650938/game.tw-pddl",
+      "task": "cool some mug and put it in cabinet.",
+      "task_type": "pick_cool_then_place_in_recep",
+      "success": true,
+      "calls": 4,
+      "steps": 8,
+      "flags": [
+        "semantic_rejection"
+      ],
+      "trigger_counts": {
+        "initial_plan": 1,
+        "plan_exhausted": 1,
+        "fixed_interval": 2
+      },
+      "event_counts": {},
+      "validation_counts": {
+        "rejected_semantic_mismatch": 1
+      }
+    },
+    {
+      "condition": "fixed_k3",
+      "index": 11,
+      "game_file": "/data/alfworld/json_2.1.1/valid_unseen/pick_heat_then_place_in_recep-Mug-None-CoffeeMachine-10/trial_T20190907_171806_406231/game.tw-pddl",
+      "task": "heat some mug and put it in coffeemachine.",
+      "task_type": "pick_heat_then_place_in_recep",
+      "success": true,
+      "calls": 2,
+      "steps": 4,
+      "flags": [],
+      "trigger_counts": {
+        "initial_plan": 1,
+        "plan_exhausted": 1
+      },
+      "event_counts": {},
+      "validation_counts": {}
+    },
+    {
+      "condition": "fixed_k3",
+      "index": 12,
+      "game_file": "/data/alfworld/json_2.1.1/valid_unseen/look_at_obj_in_light-Bowl-None-DeskLamp-308/trial_T20190907_133953_562557/game.tw-pddl",
+      "task": "examine the bowl with the desklamp.",
+      "task_type": "look_at_obj_in_light",
+      "success": true,
+      "calls": 6,
+      "steps": 9,
+      "flags": [
+        "semantic_rejection"
+      ],
+      "trigger_counts": {
+        "initial_plan": 1,
+        "plan_exhausted": 5
+      },
+      "event_counts": {},
+      "validation_counts": {
+        "rejected_semantic_mismatch": 1
+      }
+    },
+    {
+      "condition": "fixed_k3",
+      "index": 13,
+      "game_file": "/data/alfworld/json_2.1.1/valid_unseen/pick_clean_then_place_in_recep-Pan-None-CounterTop-10/trial_T20190908_032434_013084/game.tw-pddl",
+      "task": "clean some pan and put it in countertop.",
+      "task_type": "pick_clean_then_place_in_recep",
+      "success": false,
+      "calls": 27,
+      "steps": 50,
+      "flags": [
+        "budget_exhausted",
+        "semantic_rejection"
+      ],
+      "trigger_counts": {
+        "initial_plan": 1,
+        "plan_exhausted": 16,
+        "fixed_interval": 10
+      },
+      "event_counts": {},
+      "validation_counts": {
+        "rejected_semantic_mismatch": 13
+      }
+    },
+    {
+      "condition": "fixed_k3",
+      "index": 14,
+      "game_file": "/data/alfworld/json_2.1.1/valid_unseen/pick_cool_then_place_in_recep-Potato-None-Microwave-10/trial_T20190907_033157_424297/game.tw-pddl",
+      "task": "cool some potato and put it in microwave.",
+      "task_type": "pick_cool_then_place_in_recep",
+      "success": true,
+      "calls": 8,
+      "steps": 20,
+      "flags": [
+        "semantic_rejection"
+      ],
+      "trigger_counts": {
+        "initial_plan": 1,
+        "plan_exhausted": 1,
+        "fixed_interval": 6
+      },
+      "event_counts": {},
+      "validation_counts": {
+        "rejected_semantic_mismatch": 6
+      }
+    },
+    {
+      "condition": "fixed_k3",
+      "index": 15,
+      "game_file": "/data/alfworld/json_2.1.1/valid_unseen/pick_clean_then_place_in_recep-Mug-None-CoffeeMachine-10/trial_T20190907_221355_558505/game.tw-pddl",
+      "task": "put a clean mug in coffeemachine.",
+      "task_type": "pick_clean_then_place_in_recep",
+      "success": true,
+      "calls": 5,
+      "steps": 8,
+      "flags": [],
+      "trigger_counts": {
+        "initial_plan": 1,
+        "plan_exhausted": 3,
+        "fixed_interval": 1
+      },
+      "event_counts": {},
+      "validation_counts": {}
+    },
+    {
+      "condition": "fixed_k3",
+      "index": 16,
+      "game_file": "/data/alfworld/json_2.1.1/valid_unseen/look_at_obj_in_light-Book-None-DeskLamp-308/trial_T20190908_020048_814402/game.tw-pddl",
+      "task": "examine the book with the desklamp.",
+      "task_type": "look_at_obj_in_light",
+      "success": true,
+      "calls": 8,
+      "steps": 10,
+      "flags": [
+        "semantic_rejection"
+      ],
+      "trigger_counts": {
+        "initial_plan": 1,
+        "plan_exhausted": 7
+      },
+      "event_counts": {},
+      "validation_counts": {
+        "rejected_semantic_mismatch": 1
+      }
+    },
+    {
+      "condition": "fixed_k3",
+      "index": 17,
+      "game_file": "/data/alfworld/json_2.1.1/valid_unseen/look_at_obj_in_light-CD-None-DeskLamp-308/trial_T20190908_141958_463362/game.tw-pddl",
+      "task": "examine the cd with the desklamp.",
+      "task_type": "look_at_obj_in_light",
+      "success": true,
+      "calls": 5,
+      "steps": 7,
+      "flags": [],
+      "trigger_counts": {
+        "initial_plan": 1,
+        "plan_exhausted": 4
+      },
+      "event_counts": {},
+      "validation_counts": {}
+    },
+    {
+      "condition": "fixed_k3",
+      "index": 18,
+      "game_file": "/data/alfworld/json_2.1.1/valid_unseen/pick_clean_then_place_in_recep-Knife-None-CounterTop-10/trial_T20190909_110445_675754/game.tw-pddl",
+      "task": "put a clean knife in countertop.",
+      "task_type": "pick_clean_then_place_in_recep",
+      "success": true,
+      "calls": 20,
+      "steps": 27,
+      "flags": [
+        "semantic_rejection"
+      ],
+      "trigger_counts": {
+        "initial_plan": 1,
+        "plan_exhausted": 16,
+        "fixed_interval": 3
+      },
+      "event_counts": {},
+      "validation_counts": {
+        "rejected_semantic_mismatch": 3
+      }
+    },
+    {
+      "condition": "fixed_k3",
+      "index": 19,
+      "game_file": "/data/alfworld/json_2.1.1/valid_unseen/pick_two_obj_and_place-KeyChain-None-Safe-219/trial_T20190909_011803_423115/game.tw-pddl",
+      "task": "put two keychain in safe.",
+      "task_type": "pick_two_obj_and_place",
+      "success": true,
+      "calls": 38,
+      "steps": 48,
+      "flags": [
+        "semantic_rejection"
+      ],
+      "trigger_counts": {
+        "initial_plan": 1,
+        "plan_exhausted": 34,
+        "fixed_interval": 3
+      },
+      "event_counts": {},
+      "validation_counts": {
+        "rejected_semantic_mismatch": 3
+      }
+    },
+    {
+      "condition": "fixed_k3",
+      "index": 20,
+      "game_file": "/data/alfworld/json_2.1.1/valid_unseen/pick_two_obj_and_place-PepperShaker-None-Drawer-10/trial_T20190912_221016_460197/game.tw-pddl",
+      "task": "put two peppershaker in drawer.",
+      "task_type": "pick_two_obj_and_place",
+      "success": true,
+      "calls": 7,
+      "steps": 14,
+      "flags": [
+        "semantic_rejection"
+      ],
+      "trigger_counts": {
+        "initial_plan": 1,
+        "plan_exhausted": 3,
+        "fixed_interval": 3
+      },
+      "event_counts": {},
+      "validation_counts": {
+        "rejected_semantic_mismatch": 1
+      }
+    },
+    {
+      "condition": "fixed_k3",
+      "index": 21,
+      "game_file": "/data/alfworld/json_2.1.1/valid_unseen/pick_and_place_simple-SoapBottle-None-Toilet-424/trial_T20190907_004351_281384/game.tw-pddl",
+      "task": "put a soapbottle in toilet.",
+      "task_type": "pick_and_place_simple",
+      "success": true,
+      "calls": 2,
+      "steps": 4,
+      "flags": [],
+      "trigger_counts": {
+        "initial_plan": 1,
+        "plan_exhausted": 1
+      },
+      "event_counts": {},
+      "validation_counts": {}
+    },
+    {
+      "condition": "fixed_k3",
+      "index": 22,
+      "game_file": "/data/alfworld/json_2.1.1/valid_unseen/pick_two_obj_and_place-Pillow-None-Sofa-219/trial_T20190907_163327_486300/game.tw-pddl",
+      "task": "put two pillow in sofa.",
+      "task_type": "pick_two_obj_and_place",
+      "success": true,
+      "calls": 12,
+      "steps": 21,
+      "flags": [
+        "semantic_rejection"
+      ],
+      "trigger_counts": {
+        "initial_plan": 1,
+        "plan_exhausted": 7,
+        "fixed_interval": 4
+      },
+      "event_counts": {},
+      "validation_counts": {
+        "rejected_semantic_mismatch": 2
+      }
+    },
+    {
+      "condition": "fixed_k3",
+      "index": 23,
+      "game_file": "/data/alfworld/json_2.1.1/valid_unseen/pick_two_obj_and_place-ToiletPaper-None-Cabinet-424/trial_T20190906_202926_527010/game.tw-pddl",
+      "task": "find two toiletpaper and put them in cabinet.",
+      "task_type": "pick_two_obj_and_place",
+      "success": false,
+      "calls": 23,
+      "steps": 50,
+      "flags": [
+        "budget_exhausted",
+        "semantic_rejection"
+      ],
+      "trigger_counts": {
+        "initial_plan": 1,
+        "plan_exhausted": 16,
+        "fixed_interval": 6
+      },
+      "event_counts": {},
+      "validation_counts": {
+        "rejected_semantic_mismatch": 17
+      }
+    },
+    {
+      "condition": "fixed_k3",
+      "index": 24,
+      "game_file": "/data/alfworld/json_2.1.1/valid_unseen/pick_heat_then_place_in_recep-Egg-None-GarbageCan-10/trial_T20190908_113523_123938/game.tw-pddl",
+      "task": "heat some egg and put it in garbagecan.",
+      "task_type": "pick_heat_then_place_in_recep",
+      "success": true,
+      "calls": 24,
+      "steps": 36,
+      "flags": [
+        "semantic_rejection",
+        "goal_contract_rejection"
+      ],
+      "trigger_counts": {
+        "initial_plan": 1,
+        "plan_exhausted": 18,
+        "fixed_interval": 5
+      },
+      "event_counts": {},
+      "validation_counts": {
+        "rejected_semantic_mismatch": 4,
+        "rejected_goal_contract": 1
+      }
+    },
+    {
+      "condition": "fixed_k3",
+      "index": 25,
+      "game_file": "/data/alfworld/json_2.1.1/valid_unseen/pick_two_obj_and_place-PepperShaker-None-Drawer-10/trial_T20190912_221141_608117/game.tw-pddl",
+      "task": "find two peppershaker and put them in drawer.",
+      "task_type": "pick_two_obj_and_place",
+      "success": false,
+      "calls": 31,
+      "steps": 50,
+      "flags": [
+        "budget_exhausted",
+        "semantic_rejection"
+      ],
+      "trigger_counts": {
+        "initial_plan": 1,
+        "plan_exhausted": 24,
+        "fixed_interval": 6
+      },
+      "event_counts": {},
+      "validation_counts": {
+        "rejected_semantic_mismatch": 15
+      }
+    },
+    {
+      "condition": "fixed_k3",
+      "index": 26,
+      "game_file": "/data/alfworld/json_2.1.1/valid_unseen/pick_clean_then_place_in_recep-SoapBar-None-CounterTop-424/trial_T20190907_074045_109439/game.tw-pddl",
+      "task": "put a clean soapbar in countertop.",
+      "task_type": "pick_clean_then_place_in_recep",
+      "success": true,
+      "calls": 3,
+      "steps": 6,
+      "flags": [],
+      "trigger_counts": {
+        "initial_plan": 1,
+        "plan_exhausted": 1,
+        "fixed_interval": 1
+      },
+      "event_counts": {},
+      "validation_counts": {}
+    },
+    {
+      "condition": "fixed_k3",
+      "index": 27,
+      "game_file": "/data/alfworld/json_2.1.1/valid_unseen/pick_and_place_simple-Vase-None-Safe-219/trial_T20190908_205221_748352/game.tw-pddl",
+      "task": "put some vase on safe.",
+      "task_type": "pick_and_place_simple",
+      "success": true,
+      "calls": 33,
+      "steps": 38,
+      "flags": [
+        "semantic_rejection"
+      ],
+      "trigger_counts": {
+        "initial_plan": 1,
+        "plan_exhausted": 31,
+        "fixed_interval": 1
+      },
+      "event_counts": {},
+      "validation_counts": {
+        "rejected_semantic_mismatch": 1
+      }
+    },
+    {
+      "condition": "fixed_k3",
+      "index": 28,
+      "game_file": "/data/alfworld/json_2.1.1/valid_unseen/pick_and_place_simple-PepperShaker-None-Drawer-10/trial_T20190918_154326_823501/game.tw-pddl",
+      "task": "put a peppershaker in drawer.",
+      "task_type": "pick_and_place_simple",
+      "success": true,
+      "calls": 4,
+      "steps": 6,
+      "flags": [
+        "semantic_rejection"
+      ],
+      "trigger_counts": {
+        "initial_plan": 1,
+        "plan_exhausted": 2,
+        "fixed_interval": 1
+      },
+      "event_counts": {},
+      "validation_counts": {
+        "rejected_semantic_mismatch": 1
+      }
+    },
+    {
+      "condition": "fixed_k3",
+      "index": 29,
+      "game_file": "/data/alfworld/json_2.1.1/valid_unseen/pick_cool_then_place_in_recep-Mug-None-Cabinet-10/trial_T20190909_121559_082363/game.tw-pddl",
+      "task": "put a cool mug in cabinet.",
+      "task_type": "pick_cool_then_place_in_recep",
+      "success": true,
+      "calls": 3,
+      "steps": 7,
+      "flags": [
+        "semantic_rejection"
+      ],
+      "trigger_counts": {
+        "initial_plan": 1,
+        "plan_exhausted": 1,
+        "fixed_interval": 1
+      },
+      "event_counts": {},
+      "validation_counts": {
+        "rejected_semantic_mismatch": 1
+      }
+    },
+    {
+      "condition": "event",
+      "index": 0,
+      "game_file": "/data/alfworld/json_2.1.1/valid_unseen/pick_heat_then_place_in_recep-Mug-None-Cabinet-10/trial_T20190909_021247_306737/game.tw-pddl",
+      "task": "put a hot mug in cabinet.",
+      "task_type": "pick_heat_then_place_in_recep",
+      "success": true,
+      "calls": 6,
+      "steps": 9,
+      "flags": [],
+      "trigger_counts": {
+        "initial_plan": 1,
+        "plan_exhausted": 3,
+        "T2_target_discovered": 1,
+        "T5_not_admissible": 1
+      },
+      "event_counts": {
+        "initial_plan": 1,
+        "plan_exhausted": 4,
+        "T2_target_discovered": 1,
+        "T5_not_admissible": 1
+      },
+      "validation_counts": {}
+    },
+    {
+      "condition": "event",
+      "index": 1,
+      "game_file": "/data/alfworld/json_2.1.1/valid_unseen/pick_heat_then_place_in_recep-Apple-None-GarbageCan-10/trial_T20190908_145356_918528/game.tw-pddl",
+      "task": "heat some apple and put it in garbagecan.",
+      "task_type": "pick_heat_then_place_in_recep",
+      "success": true,
+      "calls": 33,
+      "steps": 37,
+      "flags": [],
+      "trigger_counts": {
+        "initial_plan": 1,
+        "T5_not_admissible": 3,
+        "plan_exhausted": 27,
+        "T6_plan_contract": 1,
+        "T2_target_discovered": 1
+      },
+      "event_counts": {
+        "initial_plan": 1,
+        "T5_not_admissible": 3,
+        "plan_exhausted": 28,
+        "T6_plan_contract": 1,
+        "T2_target_discovered": 1
+      },
+      "validation_counts": {}
+    },
+    {
+      "condition": "event",
+      "index": 2,
+      "game_file": "/data/alfworld/json_2.1.1/valid_unseen/look_at_obj_in_light-Mug-None-DeskLamp-308/trial_T20190908_201444_037645/game.tw-pddl",
+      "task": "examine the mug with the desklamp.",
+      "task_type": "look_at_obj_in_light",
+      "success": true,
+      "calls": 6,
+      "steps": 7,
+      "flags": [],
+      "trigger_counts": {
+        "initial_plan": 1,
+        "plan_exhausted": 4,
+        "T2_target_discovered": 1
+      },
+      "event_counts": {
+        "initial_plan": 1,
+        "plan_exhausted": 5,
+        "T2_target_discovered": 1
+      },
+      "validation_counts": {}
+    },
+    {
+      "condition": "event",
+      "index": 3,
+      "game_file": "/data/alfworld/json_2.1.1/valid_unseen/pick_cool_then_place_in_recep-Mug-None-CoffeeMachine-10/trial_T20190907_183715_299073/game.tw-pddl",
+      "task": "cool some mug and put it in coffeemachine.",
+      "task_type": "pick_cool_then_place_in_recep",
+      "success": true,
+      "calls": 2,
+      "steps": 7,
+      "flags": [],
+      "trigger_counts": {
+        "initial_plan": 1,
+        "T2_target_discovered": 1
+      },
+      "event_counts": {
+        "initial_plan": 1,
+        "T2_target_discovered": 1,
+        "plan_exhausted": 1
+      },
+      "validation_counts": {}
+    },
+    {
+      "condition": "event",
+      "index": 4,
+      "game_file": "/data/alfworld/json_2.1.1/valid_unseen/pick_heat_then_place_in_recep-Mug-None-Cabinet-10/trial_T20190909_021100_341887/game.tw-pddl",
+      "task": "put a hot mug in cabinet.",
+      "task_type": "pick_heat_then_place_in_recep",
+      "success": true,
+      "calls": 6,
+      "steps": 9,
+      "flags": [],
+      "trigger_counts": {
+        "initial_plan": 1,
+        "plan_exhausted": 3,
+        "T2_target_discovered": 1,
+        "T5_not_admissible": 1
+      },
+      "event_counts": {
+        "initial_plan": 1,
+        "plan_exhausted": 4,
+        "T2_target_discovered": 1,
+        "T5_not_admissible": 1
+      },
+      "validation_counts": {}
+    },
+    {
+      "condition": "event",
+      "index": 5,
+      "game_file": "/data/alfworld/json_2.1.1/valid_unseen/pick_cool_then_place_in_recep-Lettuce-None-CounterTop-10/trial_T20190909_174840_771703/game.tw-pddl",
+      "task": "cool some lettuce and put it in countertop.",
+      "task_type": "pick_cool_then_place_in_recep",
+      "success": true,
+      "calls": 5,
+      "steps": 10,
+      "flags": [],
+      "trigger_counts": {
+        "initial_plan": 1,
+        "plan_exhausted": 3,
+        "T2_target_discovered": 1
+      },
+      "event_counts": {
+        "initial_plan": 1,
+        "plan_exhausted": 4,
+        "T2_target_discovered": 1
+      },
+      "validation_counts": {}
+    },
+    {
+      "condition": "event",
+      "index": 6,
+      "game_file": "/data/alfworld/json_2.1.1/valid_unseen/pick_and_place_simple-PepperShaker-None-Drawer-10/trial_T20190918_154424_844749/game.tw-pddl",
+      "task": "put some peppershaker on drawer.",
+      "task_type": "pick_and_place_simple",
+      "success": true,
+      "calls": 4,
+      "steps": 6,
+      "flags": [],
+      "trigger_counts": {
+        "initial_plan": 1,
+        "plan_exhausted": 1,
+        "T2_target_discovered": 1,
+        "T5_not_admissible": 1
+      },
+      "event_counts": {
+        "initial_plan": 1,
+        "plan_exhausted": 2,
+        "T2_target_discovered": 1,
+        "T5_not_admissible": 1
+      },
+      "validation_counts": {}
+    },
+    {
+      "condition": "event",
+      "index": 7,
+      "game_file": "/data/alfworld/json_2.1.1/valid_unseen/look_at_obj_in_light-Pencil-None-DeskLamp-308/trial_T20190908_220545_153480/game.tw-pddl",
+      "task": "look at pencil under the desklamp.",
+      "task_type": "look_at_obj_in_light",
+      "success": true,
+      "calls": 4,
+      "steps": 5,
+      "flags": [],
+      "trigger_counts": {
+        "initial_plan": 1,
+        "plan_exhausted": 2,
+        "T5_not_admissible": 1
+      },
+      "event_counts": {
+        "initial_plan": 1,
+        "plan_exhausted": 2,
+        "T5_not_admissible": 1,
+        "T2_target_discovered": 1
+      },
+      "validation_counts": {}
+    },
+    {
+      "condition": "event",
+      "index": 8,
+      "game_file": "/data/alfworld/json_2.1.1/valid_unseen/pick_clean_then_place_in_recep-Cloth-None-CounterTop-424/trial_T20190908_114340_674467/game.tw-pddl",
+      "task": "clean some cloth and put it in countertop.",
+      "task_type": "pick_clean_then_place_in_recep",
+      "success": true,
+      "calls": 3,
+      "steps": 7,
+      "flags": [],
+      "trigger_counts": {
+        "initial_plan": 1,
+        "plan_exhausted": 1,
+        "T5_not_admissible": 1
+      },
+      "event_counts": {
+        "initial_plan": 1,
+        "plan_exhausted": 1,
+        "T5_not_admissible": 1,
+        "T2_target_discovered": 1
+      },
+      "validation_counts": {}
+    },
+    {
+      "condition": "event",
+      "index": 9,
+      "game_file": "/data/alfworld/json_2.1.1/valid_unseen/pick_and_place_simple-Pencil-None-Shelf-308/trial_T20190908_121952_610012/game.tw-pddl",
+      "task": "put a pencil in shelf.",
+      "task_type": "pick_and_place_simple",
+      "success": true,
+      "calls": 2,
+      "steps": 4,
+      "flags": [],
+      "trigger_counts": {
+        "initial_plan": 1,
+        "T2_target_discovered": 1
+      },
+      "event_counts": {
+        "initial_plan": 1,
+        "T2_target_discovered": 1,
+        "plan_exhausted": 1
+      },
+      "validation_counts": {}
+    },
+    {
+      "condition": "event",
+      "index": 10,
+      "game_file": "/data/alfworld/json_2.1.1/valid_unseen/pick_cool_then_place_in_recep-Mug-None-Cabinet-10/trial_T20190909_121710_650938/game.tw-pddl",
+      "task": "cool some mug and put it in cabinet.",
+      "task_type": "pick_cool_then_place_in_recep",
+      "success": true,
+      "calls": 3,
+      "steps": 7,
+      "flags": [],
+      "trigger_counts": {
+        "initial_plan": 1,
+        "T2_target_discovered": 1,
+        "T5_not_admissible": 1
+      },
+      "event_counts": {
+        "initial_plan": 1,
+        "T2_target_discovered": 1,
+        "plan_exhausted": 1,
+        "T5_not_admissible": 1
+      },
+      "validation_counts": {}
+    },
+    {
+      "condition": "event",
+      "index": 11,
+      "game_file": "/data/alfworld/json_2.1.1/valid_unseen/pick_heat_then_place_in_recep-Mug-None-CoffeeMachine-10/trial_T20190907_171806_406231/game.tw-pddl",
+      "task": "heat some mug and put it in coffeemachine.",
+      "task_type": "pick_heat_then_place_in_recep",
+      "success": true,
+      "calls": 2,
+      "steps": 4,
+      "flags": [],
+      "trigger_counts": {
+        "initial_plan": 1,
+        "T2_target_discovered": 1
+      },
+      "event_counts": {
+        "initial_plan": 1,
+        "T2_target_discovered": 1,
+        "plan_exhausted": 1
+      },
+      "validation_counts": {}
+    },
+    {
+      "condition": "event",
+      "index": 12,
+      "game_file": "/data/alfworld/json_2.1.1/valid_unseen/look_at_obj_in_light-Bowl-None-DeskLamp-308/trial_T20190907_133953_562557/game.tw-pddl",
+      "task": "examine the bowl with the desklamp.",
+      "task_type": "look_at_obj_in_light",
+      "success": true,
+      "calls": 6,
+      "steps": 8,
+      "flags": [],
+      "trigger_counts": {
+        "initial_plan": 1,
+        "plan_exhausted": 3,
+        "T5_not_admissible": 1,
+        "T2_target_discovered": 1
+      },
+      "event_counts": {
+        "initial_plan": 1,
+        "plan_exhausted": 4,
+        "T5_not_admissible": 1,
+        "T2_target_discovered": 1
+      },
+      "validation_counts": {}
+    },
+    {
+      "condition": "event",
+      "index": 13,
+      "game_file": "/data/alfworld/json_2.1.1/valid_unseen/pick_clean_then_place_in_recep-Pan-None-CounterTop-10/trial_T20190908_032434_013084/game.tw-pddl",
+      "task": "clean some pan and put it in countertop.",
+      "task_type": "pick_clean_then_place_in_recep",
+      "success": true,
+      "calls": 27,
+      "steps": 33,
+      "flags": [],
+      "trigger_counts": {
+        "initial_plan": 1,
+        "plan_exhausted": 14,
+        "T5_not_admissible": 12
+      },
+      "event_counts": {
+        "initial_plan": 1,
+        "plan_exhausted": 14,
+        "T5_not_admissible": 12,
+        "T2_target_discovered": 1
+      },
+      "validation_counts": {}
+    },
+    {
+      "condition": "event",
+      "index": 14,
+      "game_file": "/data/alfworld/json_2.1.1/valid_unseen/pick_cool_then_place_in_recep-Potato-None-Microwave-10/trial_T20190907_033157_424297/game.tw-pddl",
+      "task": "cool some potato and put it in microwave.",
+      "task_type": "pick_cool_then_place_in_recep",
+      "success": true,
+      "calls": 11,
+      "steps": 16,
+      "flags": [],
+      "trigger_counts": {
+        "initial_plan": 1,
+        "T2_target_discovered": 1,
+        "T5_not_admissible": 8,
+        "T4_no_progress": 1
+      },
+      "event_counts": {
+        "initial_plan": 1,
+        "T2_target_discovered": 1,
+        "plan_exhausted": 1,
+        "T5_not_admissible": 9,
+        "T4_no_progress": 1
+      },
+      "validation_counts": {}
+    },
+    {
+      "condition": "event",
+      "index": 15,
+      "game_file": "/data/alfworld/json_2.1.1/valid_unseen/pick_clean_then_place_in_recep-Mug-None-CoffeeMachine-10/trial_T20190907_221355_558505/game.tw-pddl",
+      "task": "put a clean mug in coffeemachine.",
+      "task_type": "pick_clean_then_place_in_recep",
+      "success": true,
+      "calls": 4,
+      "steps": 8,
+      "flags": [],
+      "trigger_counts": {
+        "initial_plan": 1,
+        "plan_exhausted": 2,
+        "T2_target_discovered": 1
+      },
+      "event_counts": {
+        "initial_plan": 1,
+        "plan_exhausted": 3,
+        "T2_target_discovered": 1
+      },
+      "validation_counts": {}
+    },
+    {
+      "condition": "event",
+      "index": 16,
+      "game_file": "/data/alfworld/json_2.1.1/valid_unseen/look_at_obj_in_light-Book-None-DeskLamp-308/trial_T20190908_020048_814402/game.tw-pddl",
+      "task": "examine the book with the desklamp.",
+      "task_type": "look_at_obj_in_light",
+      "success": true,
+      "calls": 11,
+      "steps": 12,
+      "flags": [],
+      "trigger_counts": {
+        "initial_plan": 1,
+        "plan_exhausted": 7,
+        "T5_not_admissible": 2,
+        "T2_target_discovered": 1
+      },
+      "event_counts": {
+        "initial_plan": 1,
+        "plan_exhausted": 8,
+        "T5_not_admissible": 2,
+        "T2_target_discovered": 1
+      },
+      "validation_counts": {}
+    },
+    {
+      "condition": "event",
+      "index": 17,
+      "game_file": "/data/alfworld/json_2.1.1/valid_unseen/look_at_obj_in_light-CD-None-DeskLamp-308/trial_T20190908_141958_463362/game.tw-pddl",
+      "task": "examine the cd with the desklamp.",
+      "task_type": "look_at_obj_in_light",
+      "success": true,
+      "calls": 5,
+      "steps": 7,
+      "flags": [],
+      "trigger_counts": {
+        "initial_plan": 1,
+        "plan_exhausted": 3,
+        "T2_target_discovered": 1
+      },
+      "event_counts": {
+        "initial_plan": 1,
+        "plan_exhausted": 4,
+        "T2_target_discovered": 1
+      },
+      "validation_counts": {}
+    },
+    {
+      "condition": "event",
+      "index": 18,
+      "game_file": "/data/alfworld/json_2.1.1/valid_unseen/pick_clean_then_place_in_recep-Knife-None-CounterTop-10/trial_T20190909_110445_675754/game.tw-pddl",
+      "task": "put a clean knife in countertop.",
+      "task_type": "pick_clean_then_place_in_recep",
+      "success": true,
+      "calls": 16,
+      "steps": 19,
+      "flags": [],
+      "trigger_counts": {
+        "initial_plan": 1,
+        "plan_exhausted": 12,
+        "T5_not_admissible": 2,
+        "T2_target_discovered": 1
+      },
+      "event_counts": {
+        "initial_plan": 1,
+        "plan_exhausted": 13,
+        "T5_not_admissible": 2,
+        "T2_target_discovered": 1
+      },
+      "validation_counts": {}
+    },
+    {
+      "condition": "event",
+      "index": 19,
+      "game_file": "/data/alfworld/json_2.1.1/valid_unseen/pick_two_obj_and_place-KeyChain-None-Safe-219/trial_T20190909_011803_423115/game.tw-pddl",
+      "task": "put two keychain in safe.",
+      "task_type": "pick_two_obj_and_place",
+      "success": true,
+      "calls": 36,
+      "steps": 41,
+      "flags": [],
+      "trigger_counts": {
+        "initial_plan": 1,
+        "plan_exhausted": 30,
+        "T5_not_admissible": 4,
+        "T2_target_discovered": 1
+      },
+      "event_counts": {
+        "initial_plan": 1,
+        "plan_exhausted": 31,
+        "T5_not_admissible": 4,
+        "T2_target_discovered": 1
+      },
+      "validation_counts": {}
+    },
+    {
+      "condition": "event",
+      "index": 20,
+      "game_file": "/data/alfworld/json_2.1.1/valid_unseen/pick_two_obj_and_place-PepperShaker-None-Drawer-10/trial_T20190912_221016_460197/game.tw-pddl",
+      "task": "put two peppershaker in drawer.",
+      "task_type": "pick_two_obj_and_place",
+      "success": false,
+      "calls": 49,
+      "steps": 50,
+      "flags": [
+        "budget_exhausted",
+        "repeated_two_cycle"
+      ],
+      "trigger_counts": {
+        "initial_plan": 1,
+        "plan_exhausted": 2,
+        "T2_target_discovered": 1,
+        "T5_not_admissible": 5,
+        "T4_no_progress": 40
+      },
+      "event_counts": {
+        "initial_plan": 1,
+        "plan_exhausted": 15,
+        "T2_target_discovered": 1,
+        "T5_not_admissible": 33,
+        "T4_no_progress": 40
+      },
+      "validation_counts": {}
+    },
+    {
+      "condition": "event",
+      "index": 21,
+      "game_file": "/data/alfworld/json_2.1.1/valid_unseen/pick_and_place_simple-SoapBottle-None-Toilet-424/trial_T20190907_004351_281384/game.tw-pddl",
+      "task": "put a soapbottle in toilet.",
+      "task_type": "pick_and_place_simple",
+      "success": true,
+      "calls": 2,
+      "steps": 4,
+      "flags": [],
+      "trigger_counts": {
+        "initial_plan": 1,
+        "T2_target_discovered": 1
+      },
+      "event_counts": {
+        "initial_plan": 1,
+        "T2_target_discovered": 1,
+        "plan_exhausted": 1
+      },
+      "validation_counts": {}
+    },
+    {
+      "condition": "event",
+      "index": 22,
+      "game_file": "/data/alfworld/json_2.1.1/valid_unseen/pick_two_obj_and_place-Pillow-None-Sofa-219/trial_T20190907_163327_486300/game.tw-pddl",
+      "task": "put two pillow in sofa.",
+      "task_type": "pick_two_obj_and_place",
+      "success": true,
+      "calls": 20,
+      "steps": 24,
+      "flags": [],
+      "trigger_counts": {
+        "initial_plan": 1,
+        "plan_exhausted": 17,
+        "T5_not_admissible": 1,
+        "T2_target_discovered": 1
+      },
+      "event_counts": {
+        "initial_plan": 1,
+        "plan_exhausted": 18,
+        "T5_not_admissible": 1,
+        "T2_target_discovered": 1
+      },
+      "validation_counts": {}
+    },
+    {
+      "condition": "event",
+      "index": 23,
+      "game_file": "/data/alfworld/json_2.1.1/valid_unseen/pick_two_obj_and_place-ToiletPaper-None-Cabinet-424/trial_T20190906_202926_527010/game.tw-pddl",
+      "task": "find two toiletpaper and put them in cabinet.",
+      "task_type": "pick_two_obj_and_place",
+      "success": true,
+      "calls": 5,
+      "steps": 9,
+      "flags": [],
+      "trigger_counts": {
+        "initial_plan": 1,
+        "T2_target_discovered": 2,
+        "plan_exhausted": 1,
+        "T5_not_admissible": 1
+      },
+      "event_counts": {
+        "initial_plan": 1,
+        "T2_target_discovered": 2,
+        "plan_exhausted": 3,
+        "T5_not_admissible": 1
+      },
+      "validation_counts": {}
+    },
+    {
+      "condition": "event",
+      "index": 24,
+      "game_file": "/data/alfworld/json_2.1.1/valid_unseen/pick_heat_then_place_in_recep-Egg-None-GarbageCan-10/trial_T20190908_113523_123938/game.tw-pddl",
+      "task": "heat some egg and put it in garbagecan.",
+      "task_type": "pick_heat_then_place_in_recep",
+      "success": true,
+      "calls": 34,
+      "steps": 38,
+      "flags": [],
+      "trigger_counts": {
+        "initial_plan": 1,
+        "plan_exhausted": 23,
+        "T5_not_admissible": 9,
+        "T2_target_discovered": 1
+      },
+      "event_counts": {
+        "initial_plan": 1,
+        "plan_exhausted": 24,
+        "T5_not_admissible": 9,
+        "T2_target_discovered": 1
+      },
+      "validation_counts": {}
+    },
+    {
+      "condition": "event",
+      "index": 25,
+      "game_file": "/data/alfworld/json_2.1.1/valid_unseen/pick_two_obj_and_place-PepperShaker-None-Drawer-10/trial_T20190912_221141_608117/game.tw-pddl",
+      "task": "find two peppershaker and put them in drawer.",
+      "task_type": "pick_two_obj_and_place",
+      "success": false,
+      "calls": 49,
+      "steps": 50,
+      "flags": [
+        "budget_exhausted"
+      ],
+      "trigger_counts": {
+        "initial_plan": 1,
+        "T2_target_discovered": 1,
+        "T5_not_admissible": 6,
+        "plan_exhausted": 9,
+        "T4_no_progress": 32
+      },
+      "event_counts": {
+        "initial_plan": 1,
+        "T2_target_discovered": 1,
+        "plan_exhausted": 24,
+        "T5_not_admissible": 24,
+        "T4_no_progress": 32
+      },
+      "validation_counts": {}
+    },
+    {
+      "condition": "event",
+      "index": 26,
+      "game_file": "/data/alfworld/json_2.1.1/valid_unseen/pick_clean_then_place_in_recep-SoapBar-None-CounterTop-424/trial_T20190907_074045_109439/game.tw-pddl",
+      "task": "put a clean soapbar in countertop.",
+      "task_type": "pick_clean_then_place_in_recep",
+      "success": true,
+      "calls": 2,
+      "steps": 6,
+      "flags": [],
+      "trigger_counts": {
+        "initial_plan": 1,
+        "T2_target_discovered": 1
+      },
+      "event_counts": {
+        "initial_plan": 1,
+        "T2_target_discovered": 1,
+        "plan_exhausted": 1
+      },
+      "validation_counts": {}
+    },
+    {
+      "condition": "event",
+      "index": 27,
+      "game_file": "/data/alfworld/json_2.1.1/valid_unseen/pick_and_place_simple-Vase-None-Safe-219/trial_T20190908_205221_748352/game.tw-pddl",
+      "task": "put some vase on safe.",
+      "task_type": "pick_and_place_simple",
+      "success": true,
+      "calls": 33,
+      "steps": 36,
+      "flags": [],
+      "trigger_counts": {
+        "initial_plan": 1,
+        "plan_exhausted": 29,
+        "T5_not_admissible": 2,
+        "T2_target_discovered": 1
+      },
+      "event_counts": {
+        "initial_plan": 1,
+        "plan_exhausted": 30,
+        "T5_not_admissible": 2,
+        "T2_target_discovered": 1
+      },
+      "validation_counts": {}
+    },
+    {
+      "condition": "event",
+      "index": 28,
+      "game_file": "/data/alfworld/json_2.1.1/valid_unseen/pick_and_place_simple-PepperShaker-None-Drawer-10/trial_T20190918_154326_823501/game.tw-pddl",
+      "task": "put a peppershaker in drawer.",
+      "task_type": "pick_and_place_simple",
+      "success": true,
+      "calls": 3,
+      "steps": 6,
+      "flags": [],
+      "trigger_counts": {
+        "initial_plan": 1,
+        "T2_target_discovered": 1,
+        "T5_not_admissible": 1
+      },
+      "event_counts": {
+        "initial_plan": 1,
+        "T2_target_discovered": 1,
+        "plan_exhausted": 1,
+        "T5_not_admissible": 1
+      },
+      "validation_counts": {}
+    },
+    {
+      "condition": "event",
+      "index": 29,
+      "game_file": "/data/alfworld/json_2.1.1/valid_unseen/pick_cool_then_place_in_recep-Mug-None-Cabinet-10/trial_T20190909_121559_082363/game.tw-pddl",
+      "task": "put a cool mug in cabinet.",
+      "task_type": "pick_cool_then_place_in_recep",
+      "success": true,
+      "calls": 4,
+      "steps": 8,
+      "flags": [],
+      "trigger_counts": {
+        "initial_plan": 1,
+        "T2_target_discovered": 1,
+        "T5_not_admissible": 2
+      },
+      "event_counts": {
+        "initial_plan": 1,
+        "T2_target_discovered": 1,
+        "plan_exhausted": 1,
+        "T5_not_admissible": 2
+      },
+      "validation_counts": {}
+    }
+  ],
+  "matched_cases_ranked": [
+    {
+      "index": 23,
+      "game_file": "/data/alfworld/json_2.1.1/valid_unseen/pick_two_obj_and_place-ToiletPaper-None-Cabinet-424/trial_T20190906_202926_527010/game.tw-pddl",
+      "task": "find two toiletpaper and put them in cabinet.",
+      "task_type": "pick_two_obj_and_place",
+      "react_success": false,
+      "event_success": true,
+      "call_difference": 45,
+      "react_calls": 50,
+      "event_calls": 5,
+      "react_steps": 50,
+      "event_steps": 9
+    },
+    {
+      "index": 19,
+      "game_file": "/data/alfworld/json_2.1.1/valid_unseen/pick_two_obj_and_place-KeyChain-None-Safe-219/trial_T20190909_011803_423115/game.tw-pddl",
+      "task": "put two keychain in safe.",
+      "task_type": "pick_two_obj_and_place",
+      "react_success": false,
+      "event_success": true,
+      "call_difference": 14,
+      "react_calls": 50,
+      "event_calls": 36,
+      "react_steps": 50,
+      "event_steps": 41
+    },
+    {
+      "index": 14,
+      "game_file": "/data/alfworld/json_2.1.1/valid_unseen/pick_cool_then_place_in_recep-Potato-None-Microwave-10/trial_T20190907_033157_424297/game.tw-pddl",
+      "task": "cool some potato and put it in microwave.",
+      "task_type": "pick_cool_then_place_in_recep",
+      "react_success": true,
+      "event_success": true,
+      "call_difference": 19,
+      "react_calls": 30,
+      "event_calls": 11,
+      "react_steps": 30,
+      "event_steps": 16
+    },
+    {
+      "index": 24,
+      "game_file": "/data/alfworld/json_2.1.1/valid_unseen/pick_heat_then_place_in_recep-Egg-None-GarbageCan-10/trial_T20190908_113523_123938/game.tw-pddl",
+      "task": "heat some egg and put it in garbagecan.",
+      "task_type": "pick_heat_then_place_in_recep",
+      "react_success": true,
+      "event_success": true,
+      "call_difference": 13,
+      "react_calls": 47,
+      "event_calls": 34,
+      "react_steps": 47,
+      "event_steps": 38
+    },
+    {
+      "index": 10,
+      "game_file": "/data/alfworld/json_2.1.1/valid_unseen/pick_cool_then_place_in_recep-Mug-None-Cabinet-10/trial_T20190909_121710_650938/game.tw-pddl",
+      "task": "cool some mug and put it in cabinet.",
+      "task_type": "pick_cool_then_place_in_recep",
+      "react_success": true,
+      "event_success": true,
+      "call_difference": 10,
+      "react_calls": 13,
+      "event_calls": 3,
+      "react_steps": 13,
+      "event_steps": 7
+    },
+    {
+      "index": 13,
+      "game_file": "/data/alfworld/json_2.1.1/valid_unseen/pick_clean_then_place_in_recep-Pan-None-CounterTop-10/trial_T20190908_032434_013084/game.tw-pddl",
+      "task": "clean some pan and put it in countertop.",
+      "task_type": "pick_clean_then_place_in_recep",
+      "react_success": true,
+      "event_success": true,
+      "call_difference": 6,
+      "react_calls": 33,
+      "event_calls": 27,
+      "react_steps": 33,
+      "event_steps": 33
+    },
+    {
+      "index": 1,
+      "game_file": "/data/alfworld/json_2.1.1/valid_unseen/pick_heat_then_place_in_recep-Apple-None-GarbageCan-10/trial_T20190908_145356_918528/game.tw-pddl",
+      "task": "heat some apple and put it in garbagecan.",
+      "task_type": "pick_heat_then_place_in_recep",
+      "react_success": true,
+      "event_success": true,
+      "call_difference": 4,
+      "react_calls": 37,
+      "event_calls": 33,
+      "react_steps": 37,
+      "event_steps": 37
+    },
+    {
+      "index": 3,
+      "game_file": "/data/alfworld/json_2.1.1/valid_unseen/pick_cool_then_place_in_recep-Mug-None-CoffeeMachine-10/trial_T20190907_183715_299073/game.tw-pddl",
+      "task": "cool some mug and put it in coffeemachine.",
+      "task_type": "pick_cool_then_place_in_recep",
+      "react_success": true,
+      "event_success": true,
+      "call_difference": 4,
+      "react_calls": 6,
+      "event_calls": 2,
+      "react_steps": 6,
+      "event_steps": 7
+    },
+    {
+      "index": 5,
+      "game_file": "/data/alfworld/json_2.1.1/valid_unseen/pick_cool_then_place_in_recep-Lettuce-None-CounterTop-10/trial_T20190909_174840_771703/game.tw-pddl",
+      "task": "cool some lettuce and put it in countertop.",
+      "task_type": "pick_cool_then_place_in_recep",
+      "react_success": true,
+      "event_success": true,
+      "call_difference": 4,
+      "react_calls": 9,
+      "event_calls": 5,
+      "react_steps": 9,
+      "event_steps": 10
+    },
+    {
+      "index": 8,
+      "game_file": "/data/alfworld/json_2.1.1/valid_unseen/pick_clean_then_place_in_recep-Cloth-None-CounterTop-424/trial_T20190908_114340_674467/game.tw-pddl",
+      "task": "clean some cloth and put it in countertop.",
+      "task_type": "pick_clean_then_place_in_recep",
+      "react_success": true,
+      "event_success": true,
+      "call_difference": 4,
+      "react_calls": 7,
+      "event_calls": 3,
+      "react_steps": 7,
+      "event_steps": 7
+    },
+    {
+      "index": 15,
+      "game_file": "/data/alfworld/json_2.1.1/valid_unseen/pick_clean_then_place_in_recep-Mug-None-CoffeeMachine-10/trial_T20190907_221355_558505/game.tw-pddl",
+      "task": "put a clean mug in coffeemachine.",
+      "task_type": "pick_clean_then_place_in_recep",
+      "react_success": true,
+      "event_success": true,
+      "call_difference": 4,
+      "react_calls": 8,
+      "event_calls": 4,
+      "react_steps": 8,
+      "event_steps": 8
+    },
+    {
+      "index": 22,
+      "game_file": "/data/alfworld/json_2.1.1/valid_unseen/pick_two_obj_and_place-Pillow-None-Sofa-219/trial_T20190907_163327_486300/game.tw-pddl",
+      "task": "put two pillow in sofa.",
+      "task_type": "pick_two_obj_and_place",
+      "react_success": true,
+      "event_success": true,
+      "call_difference": 4,
+      "react_calls": 24,
+      "event_calls": 20,
+      "react_steps": 24,
+      "event_steps": 24
+    },
+    {
+      "index": 26,
+      "game_file": "/data/alfworld/json_2.1.1/valid_unseen/pick_clean_then_place_in_recep-SoapBar-None-CounterTop-424/trial_T20190907_074045_109439/game.tw-pddl",
+      "task": "put a clean soapbar in countertop.",
+      "task_type": "pick_clean_then_place_in_recep",
+      "react_success": true,
+      "event_success": true,
+      "call_difference": 4,
+      "react_calls": 6,
+      "event_calls": 2,
+      "react_steps": 6,
+      "event_steps": 6
+    },
+    {
+      "index": 29,
+      "game_file": "/data/alfworld/json_2.1.1/valid_unseen/pick_cool_then_place_in_recep-Mug-None-Cabinet-10/trial_T20190909_121559_082363/game.tw-pddl",
+      "task": "put a cool mug in cabinet.",
+      "task_type": "pick_cool_then_place_in_recep",
+      "react_success": true,
+      "event_success": true,
+      "call_difference": 4,
+      "react_calls": 8,
+      "event_calls": 4,
+      "react_steps": 8,
+      "event_steps": 8
+    },
+    {
+      "index": 4,
+      "game_file": "/data/alfworld/json_2.1.1/valid_unseen/pick_heat_then_place_in_recep-Mug-None-Cabinet-10/trial_T20190909_021100_341887/game.tw-pddl",
+      "task": "put a hot mug in cabinet.",
+      "task_type": "pick_heat_then_place_in_recep",
+      "react_success": true,
+      "event_success": true,
+      "call_difference": 3,
+      "react_calls": 9,
+      "event_calls": 6,
+      "react_steps": 9,
+      "event_steps": 9
+    },
+    {
+      "index": 18,
+      "game_file": "/data/alfworld/json_2.1.1/valid_unseen/pick_clean_then_place_in_recep-Knife-None-CounterTop-10/trial_T20190909_110445_675754/game.tw-pddl",
+      "task": "put a clean knife in countertop.",
+      "task_type": "pick_clean_then_place_in_recep",
+      "react_success": true,
+      "event_success": true,
+      "call_difference": 3,
+      "react_calls": 19,
+      "event_calls": 16,
+      "react_steps": 19,
+      "event_steps": 19
+    },
+    {
+      "index": 27,
+      "game_file": "/data/alfworld/json_2.1.1/valid_unseen/pick_and_place_simple-Vase-None-Safe-219/trial_T20190908_205221_748352/game.tw-pddl",
+      "task": "put some vase on safe.",
+      "task_type": "pick_and_place_simple",
+      "react_success": true,
+      "event_success": true,
+      "call_difference": 3,
+      "react_calls": 36,
+      "event_calls": 33,
+      "react_steps": 36,
+      "event_steps": 36
+    },
+    {
+      "index": 28,
+      "game_file": "/data/alfworld/json_2.1.1/valid_unseen/pick_and_place_simple-PepperShaker-None-Drawer-10/trial_T20190918_154326_823501/game.tw-pddl",
+      "task": "put a peppershaker in drawer.",
+      "task_type": "pick_and_place_simple",
+      "react_success": true,
+      "event_success": true,
+      "call_difference": 3,
+      "react_calls": 6,
+      "event_calls": 3,
+      "react_steps": 6,
+      "event_steps": 6
+    },
+    {
+      "index": 6,
+      "game_file": "/data/alfworld/json_2.1.1/valid_unseen/pick_and_place_simple-PepperShaker-None-Drawer-10/trial_T20190918_154424_844749/game.tw-pddl",
+      "task": "put some peppershaker on drawer.",
+      "task_type": "pick_and_place_simple",
+      "react_success": true,
+      "event_success": true,
+      "call_difference": 2,
+      "react_calls": 6,
+      "event_calls": 4,
+      "react_steps": 6,
+      "event_steps": 6
+    },
+    {
+      "index": 9,
+      "game_file": "/data/alfworld/json_2.1.1/valid_unseen/pick_and_place_simple-Pencil-None-Shelf-308/trial_T20190908_121952_610012/game.tw-pddl",
+      "task": "put a pencil in shelf.",
+      "task_type": "pick_and_place_simple",
+      "react_success": true,
+      "event_success": true,
+      "call_difference": 2,
+      "react_calls": 4,
+      "event_calls": 2,
+      "react_steps": 4,
+      "event_steps": 4
+    },
+    {
+      "index": 11,
+      "game_file": "/data/alfworld/json_2.1.1/valid_unseen/pick_heat_then_place_in_recep-Mug-None-CoffeeMachine-10/trial_T20190907_171806_406231/game.tw-pddl",
+      "task": "heat some mug and put it in coffeemachine.",
+      "task_type": "pick_heat_then_place_in_recep",
+      "react_success": true,
+      "event_success": true,
+      "call_difference": 2,
+      "react_calls": 4,
+      "event_calls": 2,
+      "react_steps": 4,
+      "event_steps": 4
+    },
+    {
+      "index": 12,
+      "game_file": "/data/alfworld/json_2.1.1/valid_unseen/look_at_obj_in_light-Bowl-None-DeskLamp-308/trial_T20190907_133953_562557/game.tw-pddl",
+      "task": "examine the bowl with the desklamp.",
+      "task_type": "look_at_obj_in_light",
+      "react_success": true,
+      "event_success": true,
+      "call_difference": 2,
+      "react_calls": 8,
+      "event_calls": 6,
+      "react_steps": 8,
+      "event_steps": 8
+    },
+    {
+      "index": 17,
+      "game_file": "/data/alfworld/json_2.1.1/valid_unseen/look_at_obj_in_light-CD-None-DeskLamp-308/trial_T20190908_141958_463362/game.tw-pddl",
+      "task": "examine the cd with the desklamp.",
+      "task_type": "look_at_obj_in_light",
+      "react_success": true,
+      "event_success": true,
+      "call_difference": 2,
+      "react_calls": 7,
+      "event_calls": 5,
+      "react_steps": 7,
+      "event_steps": 7
+    },
+    {
+      "index": 21,
+      "game_file": "/data/alfworld/json_2.1.1/valid_unseen/pick_and_place_simple-SoapBottle-None-Toilet-424/trial_T20190907_004351_281384/game.tw-pddl",
+      "task": "put a soapbottle in toilet.",
+      "task_type": "pick_and_place_simple",
+      "react_success": true,
+      "event_success": true,
+      "call_difference": 2,
+      "react_calls": 4,
+      "event_calls": 2,
+      "react_steps": 4,
+      "event_steps": 4
+    },
+    {
+      "index": 2,
+      "game_file": "/data/alfworld/json_2.1.1/valid_unseen/look_at_obj_in_light-Mug-None-DeskLamp-308/trial_T20190908_201444_037645/game.tw-pddl",
+      "task": "examine the mug with the desklamp.",
+      "task_type": "look_at_obj_in_light",
+      "react_success": true,
+      "event_success": true,
+      "call_difference": 1,
+      "react_calls": 7,
+      "event_calls": 6,
+      "react_steps": 7,
+      "event_steps": 7
+    },
+    {
+      "index": 7,
+      "game_file": "/data/alfworld/json_2.1.1/valid_unseen/look_at_obj_in_light-Pencil-None-DeskLamp-308/trial_T20190908_220545_153480/game.tw-pddl",
+      "task": "look at pencil under the desklamp.",
+      "task_type": "look_at_obj_in_light",
+      "react_success": true,
+      "event_success": true,
+      "call_difference": 1,
+      "react_calls": 5,
+      "event_calls": 4,
+      "react_steps": 5,
+      "event_steps": 5
+    },
+    {
+      "index": 16,
+      "game_file": "/data/alfworld/json_2.1.1/valid_unseen/look_at_obj_in_light-Book-None-DeskLamp-308/trial_T20190908_020048_814402/game.tw-pddl",
+      "task": "examine the book with the desklamp.",
+      "task_type": "look_at_obj_in_light",
+      "react_success": true,
+      "event_success": true,
+      "call_difference": 1,
+      "react_calls": 12,
+      "event_calls": 11,
+      "react_steps": 12,
+      "event_steps": 12
+    },
+    {
+      "index": 20,
+      "game_file": "/data/alfworld/json_2.1.1/valid_unseen/pick_two_obj_and_place-PepperShaker-None-Drawer-10/trial_T20190912_221016_460197/game.tw-pddl",
+      "task": "put two peppershaker in drawer.",
+      "task_type": "pick_two_obj_and_place",
+      "react_success": false,
+      "event_success": false,
+      "call_difference": 1,
+      "react_calls": 50,
+      "event_calls": 49,
+      "react_steps": 50,
+      "event_steps": 50
+    },
+    {
+      "index": 25,
+      "game_file": "/data/alfworld/json_2.1.1/valid_unseen/pick_two_obj_and_place-PepperShaker-None-Drawer-10/trial_T20190912_221141_608117/game.tw-pddl",
+      "task": "find two peppershaker and put them in drawer.",
+      "task_type": "pick_two_obj_and_place",
+      "react_success": false,
+      "event_success": false,
+      "call_difference": 1,
+      "react_calls": 50,
+      "event_calls": 49,
+      "react_steps": 50,
+      "event_steps": 50
+    },
+    {
+      "index": 0,
+      "game_file": "/data/alfworld/json_2.1.1/valid_unseen/pick_heat_then_place_in_recep-Mug-None-Cabinet-10/trial_T20190909_021247_306737/game.tw-pddl",
+      "task": "put a hot mug in cabinet.",
+      "task_type": "pick_heat_then_place_in_recep",
+      "react_success": true,
+      "event_success": true,
+      "call_difference": 0,
+      "react_calls": 6,
+      "event_calls": 6,
+      "react_steps": 6,
+      "event_steps": 9
+    }
+  ],
+  "metrics": {
+    "react": {
+      "episodes": 30,
+      "successes": 26,
+      "success_rate": 0.8666666666666667,
+      "success_rate_ci95": [
+        0.7031867331796424,
+        0.9469034451594514
+      ],
+      "technical_errors": 0,
+      "llm_calls_total": 561,
+      "llm_calls_avg": 18.7,
+      "steps_avg": 18.7,
+      "latency_total": 957.2737373850068,
+      "latency_avg_per_episode": 31.909124579500226,
+      "prompt_tokens_total": 915777,
+      "completion_tokens_total": 26144,
+      "trigger_counts": {},
+      "event_counts": {},
+      "validation_counts": {},
+      "rejected_action_rate": 0.0,
+      "by_task_type": {
+        "look_at_obj_in_light": {
+          "n": 5,
+          "successes": 5,
+          "success_rate": 1.0
+        },
+        "pick_and_place_simple": {
+          "n": 5,
+          "successes": 5,
+          "success_rate": 1.0
+        },
+        "pick_clean_then_place_in_recep": {
+          "n": 5,
+          "successes": 5,
+          "success_rate": 1.0
+        },
+        "pick_cool_then_place_in_recep": {
+          "n": 5,
+          "successes": 5,
+          "success_rate": 1.0
+        },
+        "pick_heat_then_place_in_recep": {
+          "n": 5,
+          "successes": 5,
+          "success_rate": 1.0
+        },
+        "pick_two_obj_and_place": {
+          "n": 5,
+          "successes": 1,
+          "success_rate": 0.2
+        }
+      }
+    },
+    "fixed_k3": {
+      "episodes": 30,
+      "successes": 27,
+      "success_rate": 0.9,
+      "success_rate_ci95": [
+        0.7437891742081646,
+        0.9654001112526649
+      ],
+      "technical_errors": 0,
+      "llm_calls_total": 343,
+      "llm_calls_avg": 11.433333333333334,
+      "steps_avg": 18.1,
+      "latency_total": 492.46773052297067,
+      "latency_avg_per_episode": 16.415591017432355,
+      "prompt_tokens_total": 533339,
+      "completion_tokens_total": 14489,
+      "trigger_counts": {
+        "initial_plan": 30,
+        "plan_exhausted": 245,
+        "fixed_interval": 68
+      },
+      "event_counts": {},
+      "validation_counts": {
+        "rejected_semantic_mismatch": 85,
+        "rejected_goal_contract": 1
+      },
+      "rejected_action_rate": 0.15837937384898712,
+      "by_task_type": {
+        "look_at_obj_in_light": {
+          "n": 5,
+          "successes": 5,
+          "success_rate": 1.0
+        },
+        "pick_and_place_simple": {
+          "n": 5,
+          "successes": 5,
+          "success_rate": 1.0
+        },
+        "pick_clean_then_place_in_recep": {
+          "n": 5,
+          "successes": 4,
+          "success_rate": 0.8
+        },
+        "pick_cool_then_place_in_recep": {
+          "n": 5,
+          "successes": 5,
+          "success_rate": 1.0
+        },
+        "pick_heat_then_place_in_recep": {
+          "n": 5,
+          "successes": 5,
+          "success_rate": 1.0
+        },
+        "pick_two_obj_and_place": {
+          "n": 5,
+          "successes": 3,
+          "success_rate": 0.6
+        }
+      }
+    },
+    "event": {
+      "episodes": 30,
+      "successes": 28,
+      "success_rate": 0.9333333333333333,
+      "success_rate_ci95": [
+        0.7867654163738362,
+        0.981522976208729
+      ],
+      "technical_errors": 0,
+      "llm_calls_total": 393,
+      "llm_calls_avg": 13.1,
+      "steps_avg": 16.233333333333334,
+      "latency_total": 601.1147478150015,
+      "latency_avg_per_episode": 20.03715826050005,
+      "prompt_tokens_total": 641124,
+      "completion_tokens_total": 17275,
+      "trigger_counts": {
+        "initial_plan": 30,
+        "plan_exhausted": 196,
+        "T2_target_discovered": 28,
+        "T5_not_admissible": 65,
+        "T6_plan_contract": 1,
+        "T4_no_progress": 73
+      },
+      "event_counts": {
+        "initial_plan": 30,
+        "plan_exhausted": 250,
+        "T2_target_discovered": 31,
+        "T5_not_admissible": 112,
+        "T6_plan_contract": 1,
+        "T4_no_progress": 73
+      },
+      "validation_counts": {},
+      "rejected_action_rate": 0.0,
+      "by_task_type": {
+        "look_at_obj_in_light": {
+          "n": 5,
+          "successes": 5,
+          "success_rate": 1.0
+        },
+        "pick_and_place_simple": {
+          "n": 5,
+          "successes": 5,
+          "success_rate": 1.0
+        },
+        "pick_clean_then_place_in_recep": {
+          "n": 5,
+          "successes": 5,
+          "success_rate": 1.0
+        },
+        "pick_cool_then_place_in_recep": {
+          "n": 5,
+          "successes": 5,
+          "success_rate": 1.0
+        },
+        "pick_heat_then_place_in_recep": {
+          "n": 5,
+          "successes": 5,
+          "success_rate": 1.0
+        },
+        "pick_two_obj_and_place": {
+          "n": 5,
+          "successes": 3,
+          "success_rate": 0.6
+        }
+      }
+    }
+  },
+  "spec": {
+    "out_dir": "results/final_unseen",
+    "manifest": "configs/manifests/unseen_test.json",
+    "model": "qwen2.5:7b-instruct",
+    "conditions": [
+      {
+        "name": "react",
+        "strategy": "react"
+      },
+      {
+        "name": "fixed_k3",
+        "strategy": "fixed",
+        "args": {
+          "k": 3
+        }
+      },
+      {
+        "name": "event",
+        "strategy": "event"
+      }
+    ]
+  },
+  "algorithm_sha256": "94500ad86db4d0c410280dd79bdfde73574b6c9f2c067958bd10fc922048415c",
+  "notes": [
+    "All conditions must pass the frozen-source/manifest audit before entering this analysis.",
+    "Flags are overlapping diagnostics, not automatically established root causes.",
+    "Ranked explanatory cases are selected for interpretation, not random or representative samples."
+  ]
+}

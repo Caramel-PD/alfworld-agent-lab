@@ -1,0 +1,33 @@
+{
+  "episodes": 1,
+  "success_rate": 0.0,
+  "llm_calls_total": 50,
+  "llm_calls_avg": 50.0,
+  "steps_avg": 50.0,
+  "latency_total": 96.96247267723083,
+  "latency_avg_per_episode": 96.96247267723083,
+  "trigger_counts": {},
+  "by_task_type": {
+    "pick_and_place_simple": {
+      "n": 1,
+      "success_rate": 0.0
+    }
+  },
+  "strategy": "react",
+  "backend": "openai",
+  "model": "qwen2.5:7b-instruct",
+  "k": null,
+  "seed": 42,
+  "split": "eval_in_distribution",
+  "requested_n_games": 1,
+  "config": "configs/base_config.yaml",
+  "max_steps": 50,
+  "game_files": [
+    "/data/alfworld/json_2.1.1/valid_seen/pick_and_place_simple-Mug-None-SideTable-329/trial_T20190909_032340_274147/game.tw-pddl"
+  ],
+  "llm_stats": {
+    "call_count": 50,
+    "total_latency": 96.96247267723083,
+    "avg_latency": 1.9392494535446168
+  }
+}

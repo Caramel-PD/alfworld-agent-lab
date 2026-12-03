@@ -1,0 +1,30 @@
+name: alfworld-course-lab
+services:
+  lab:
+    build: .
+    image: alfworld-course-lab:py311
+    working_dir: /app
+    volumes:
+      - .:/app
+      - ./data:/data/alfworld
+    environment:
+      ALFWORLD_DATA: /data/alfworld
+      LLM_BASE_URL: http://ollama:11434/v1
+      PYTHONIOENCODING: utf-8
+    init: true
+  ollama:
+    image: ollama/ollama:0.5.13@sha256:a79fc15cecf33ed3b05c09a28415db7291c85c4c9d5945f4597317ca02456532
+    ports:
+      - "127.0.0.1:11434:11434"
+    volumes:
+      - ollama_models:/root/.ollama
+    environment:
+      OLLAMA_CONTEXT_LENGTH: "4096"
+      OLLAMA_NUM_PARALLEL: "1"
+      OLLAMA_MAX_LOADED_MODELS: "1"
+      # Compatible with this laptop's NVIDIA 537.70 driver.
+      OLLAMA_LLM_LIBRARY: cuda_v11
+    gpus: all
+volumes:
+  ollama_models:
+    name: alfworld-course-lab_ollama-models
