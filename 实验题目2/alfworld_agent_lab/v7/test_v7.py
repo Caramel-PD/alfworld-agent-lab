@@ -213,6 +213,15 @@ def test_repeat_blocking_breaks_loops():
     assert "removed from the candidates" in ep["records"][3]["note"]
 
 
+def test_pingpong_blocking():
+    from v7.agent import oscillation, stuck_actions
+    h = [("go to shelf 1", ""), ("go to desk 1", ""), ("go to bed 1", ""), ("go to desk 1", ""), ("go to bed 1", "")]
+    assert oscillation(h) == 4
+    assert stuck_actions(h, steps_since_progress=4) == {"go to desk 1"}
+    assert stuck_actions(h, steps_since_progress=0) == set()
+    assert stuck_actions(h[:3], steps_since_progress=5) == set()
+
+
 def test_no_hygiene_variant_hides_reasons():
     env = ToyEnv()
     planner = ScriptPlanner()

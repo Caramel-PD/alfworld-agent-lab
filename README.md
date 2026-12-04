@@ -4,7 +4,7 @@
 
 ## 当前版本
 
-本仓库保存当前工作目录中的代码、实验记录和交付成果。`实验题目2/alfworld_agent_lab/v7/` 包含截至 2026 年 12 月 4 日的开发代码，对应根目录的 [改进方案 2.0](改进方案2.0.md)。当前目录尚无 v7 的训练模型与正式评测结果。
+本仓库保存当前工作目录中的代码、实验记录和交付成果。`实验题目2/alfworld_agent_lab/v7/` 包含 v7 代码、训练模型、正式实验轨迹、分析结果和服务器运行脚本，对应根目录的 [改进方案 2.0](改进方案2.0.md)。训练产物见 [v7/training](实验题目2/alfworld_agent_lab/v7/training)，评测汇总见 [v7/analysis/results.json](实验题目2/alfworld_agent_lab/v7/analysis/results.json)，逐局记录见 [v7/runs](实验题目2/alfworld_agent_lab/v7/runs)。
 
 `revision/` 和文件名带“新版”的报告、浏览器、提交包对应已完成的 v6。v6 已完成 630 局正式与补充实验，以及训练、开发等共 768 局的官方环境逐步重放核验。报告中的实验结论属于 v6。
 

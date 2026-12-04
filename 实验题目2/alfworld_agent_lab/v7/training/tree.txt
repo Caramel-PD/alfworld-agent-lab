@@ -1,0 +1,43 @@
+|--- phase=delivery <= 0.50
+|   |--- cand_verb=go <= 0.50
+|   |   |--- same_type_streak <= 3.50
+|   |   |   |--- since_call <= 2.50
+|   |   |   |   |--- class: 0
+|   |   |   |--- since_call >  2.50
+|   |   |   |   |--- class: 0
+|   |   |--- same_type_streak >  3.50
+|   |   |   |--- step <= 15.50
+|   |   |   |   |--- class: 0
+|   |   |   |--- step >  15.50
+|   |   |   |   |--- class: 0
+|   |--- cand_verb=go >  0.50
+|   |   |--- route_left <= 6.50
+|   |   |   |--- step <= 4.50
+|   |   |   |   |--- class: 1
+|   |   |   |--- step >  4.50
+|   |   |   |   |--- class: 0
+|   |   |--- route_left >  6.50
+|   |   |   |--- empty_streak <= 25.50
+|   |   |   |   |--- class: 0
+|   |   |   |--- empty_streak >  25.50
+|   |   |   |   |--- class: 0
+|--- phase=delivery >  0.50
+|   |--- origin=plan <= 0.50
+|   |   |--- step <= 7.50
+|   |   |   |--- step <= 4.50
+|   |   |   |   |--- class: 1
+|   |   |   |--- step >  4.50
+|   |   |   |   |--- class: 1
+|   |   |--- step >  7.50
+|   |   |   |--- step <= 19.50
+|   |   |   |   |--- class: 1
+|   |   |   |--- step >  19.50
+|   |   |   |   |--- class: 1
+|   |--- origin=plan >  0.50
+|   |   |--- empty_streak <= 7.50
+|   |   |   |--- step <= 32.50
+|   |   |   |   |--- class: 0
+|   |   |   |--- step >  32.50
+|   |   |   |   |--- class: 0
+|   |   |--- empty_streak >  7.50
+|   |   |   |--- class: 0

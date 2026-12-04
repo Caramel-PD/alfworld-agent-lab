@@ -1,0 +1,8 @@
+{
+ "name": "smoke",
+ "split": "eval_in_distribution",
+ "seed": 20261203,
+ "game_files": [
+  "$ALFWORLD_DATA/json_2.1.1/valid_seen/pick_two_obj_and_place-Book-None-Desk-302/trial_T20190906_181233_363875/game.tw-pddl"
+ ]
+}

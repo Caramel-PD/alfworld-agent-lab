@@ -1,0 +1,1373 @@
+{
+ "seen": {
+  "react": {
+   "n": 128,
+   "wins": 116,
+   "success": 0.90625,
+   "ci": [
+    0.8432686438028733,
+    0.945556734529914
+   ],
+   "calls": 22.5234375,
+   "steps": 22.5234375,
+   "latency": 48.69860051206706,
+   "tokens_in": 32432.328125,
+   "tokens_out": 1550.421875,
+   "by_type": {
+    "look_at_obj_in_light": [
+     11,
+     11
+    ],
+    "pick_and_place_simple": [
+     33,
+     33
+    ],
+    "pick_clean_then_place_in_recep": [
+     20,
+     25
+    ],
+    "pick_cool_then_place_in_recep": [
+     19,
+     23
+    ],
+    "pick_heat_then_place_in_recep": [
+     13,
+     14
+    ],
+    "pick_two_obj_and_place": [
+     20,
+     22
+    ]
+   }
+  },
+  "fixed3": {
+   "n": 128,
+   "wins": 105,
+   "success": 0.8203125,
+   "ci": [
+    0.7447821997086049,
+    0.8771762716691697
+   ],
+   "calls": 10.421875,
+   "steps": 23.796875,
+   "latency": 21.05693206608339,
+   "tokens_in": 14439.0390625,
+   "tokens_out": 668.515625,
+   "by_type": {
+    "look_at_obj_in_light": [
+     11,
+     11
+    ],
+    "pick_and_place_simple": [
+     30,
+     33
+    ],
+    "pick_clean_then_place_in_recep": [
+     20,
+     25
+    ],
+    "pick_cool_then_place_in_recep": [
+     14,
+     23
+    ],
+    "pick_heat_then_place_in_recep": [
+     12,
+     14
+    ],
+    "pick_two_obj_and_place": [
+     18,
+     22
+    ]
+   }
+  },
+  "fixed5": {
+   "n": 128,
+   "wins": 102,
+   "success": 0.796875,
+   "ci": [
+    0.7190057513712909,
+    0.8574435635642075
+   ],
+   "calls": 7.3359375,
+   "steps": 23.6796875,
+   "latency": 14.40135325952724,
+   "tokens_in": 10231.96875,
+   "tokens_out": 455.0703125,
+   "by_type": {
+    "look_at_obj_in_light": [
+     11,
+     11
+    ],
+    "pick_and_place_simple": [
+     30,
+     33
+    ],
+    "pick_clean_then_place_in_recep": [
+     20,
+     25
+    ],
+    "pick_cool_then_place_in_recep": [
+     15,
+     23
+    ],
+    "pick_heat_then_place_in_recep": [
+     10,
+     14
+    ],
+    "pick_two_obj_and_place": [
+     16,
+     22
+    ]
+   }
+  },
+  "fixedx2": {
+   "n": 128,
+   "wins": 112,
+   "success": 0.875,
+   "ci": [
+    0.8065722764742785,
+    0.9215742266021404
+   ],
+   "calls": 13.2578125,
+   "steps": 22.7578125,
+   "latency": 27.246916686854092,
+   "tokens_in": 19120.796875,
+   "tokens_out": 863.4296875,
+   "by_type": {
+    "look_at_obj_in_light": [
+     11,
+     11
+    ],
+    "pick_and_place_simple": [
+     30,
+     33
+    ],
+    "pick_clean_then_place_in_recep": [
+     22,
+     25
+    ],
+    "pick_cool_then_place_in_recep": [
+     18,
+     23
+    ],
+    "pick_heat_then_place_in_recep": [
+     12,
+     14
+    ],
+    "pick_two_obj_and_place": [
+     19,
+     22
+    ]
+   }
+  },
+  "fixedx3": {
+   "n": 128,
+   "wins": 110,
+   "success": 0.859375,
+   "ci": [
+    0.7886460265596023,
+    0.9091610388886326
+   ],
+   "calls": 9.9140625,
+   "steps": 22.3515625,
+   "latency": 19.797708059937577,
+   "tokens_in": 14291.859375,
+   "tokens_out": 627.5390625,
+   "by_type": {
+    "look_at_obj_in_light": [
+     11,
+     11
+    ],
+    "pick_and_place_simple": [
+     31,
+     33
+    ],
+    "pick_clean_then_place_in_recep": [
+     22,
+     25
+    ],
+    "pick_cool_then_place_in_recep": [
+     15,
+     23
+    ],
+    "pick_heat_then_place_in_recep": [
+     12,
+     14
+    ],
+    "pick_two_obj_and_place": [
+     19,
+     22
+    ]
+   }
+  },
+  "fixedx5": {
+   "n": 128,
+   "wins": 115,
+   "success": 0.8984375,
+   "ci": [
+    0.8339737340702361,
+    0.9396819254484591
+   ],
+   "calls": 7.1171875,
+   "steps": 21.46875,
+   "latency": 13.661034684970218,
+   "tokens_in": 10131.390625,
+   "tokens_out": 429.5390625,
+   "by_type": {
+    "look_at_obj_in_light": [
+     11,
+     11
+    ],
+    "pick_and_place_simple": [
+     31,
+     33
+    ],
+    "pick_clean_then_place_in_recep": [
+     22,
+     25
+    ],
+    "pick_cool_then_place_in_recep": [
+     20,
+     23
+    ],
+    "pick_heat_then_place_in_recep": [
+     12,
+     14
+    ],
+    "pick_two_obj_and_place": [
+     19,
+     22
+    ]
+   }
+  },
+  "fixedx8": {
+   "n": 128,
+   "wins": 108,
+   "success": 0.84375,
+   "ci": [
+    0.7709503846480996,
+    0.896517243171951
+   ],
+   "calls": 6.7265625,
+   "steps": 23.6953125,
+   "latency": 12.261481346533401,
+   "tokens_in": 9782.2265625,
+   "tokens_out": 385.15625,
+   "by_type": {
+    "look_at_obj_in_light": [
+     11,
+     11
+    ],
+    "pick_and_place_simple": [
+     31,
+     33
+    ],
+    "pick_clean_then_place_in_recep": [
+     21,
+     25
+    ],
+    "pick_cool_then_place_in_recep": [
+     16,
+     23
+    ],
+    "pick_heat_then_place_in_recep": [
+     12,
+     14
+    ],
+    "pick_two_obj_and_place": [
+     17,
+     22
+    ]
+   }
+  },
+  "rule": {
+   "n": 128,
+   "wins": 115,
+   "success": 0.8984375,
+   "ci": [
+    0.8339737340702361,
+    0.9396819254484591
+   ],
+   "calls": 6.6171875,
+   "steps": 18.984375,
+   "latency": 11.762269185452169,
+   "tokens_in": 9346.40625,
+   "tokens_out": 369.0078125,
+   "by_type": {
+    "look_at_obj_in_light": [
+     11,
+     11
+    ],
+    "pick_and_place_simple": [
+     32,
+     33
+    ],
+    "pick_clean_then_place_in_recep": [
+     22,
+     25
+    ],
+    "pick_cool_then_place_in_recep": [
+     18,
+     23
+    ],
+    "pick_heat_then_place_in_recep": [
+     13,
+     14
+    ],
+    "pick_two_obj_and_place": [
+     19,
+     22
+    ]
+   }
+  },
+  "random_economy": {
+   "n": 128,
+   "wins": 115,
+   "success": 0.8984375,
+   "ci": [
+    0.8339737340702361,
+    0.9396819254484591
+   ],
+   "calls": 7.421875,
+   "steps": 22.5859375,
+   "latency": 14.15739407754154,
+   "tokens_in": 10663.203125,
+   "tokens_out": 445.7890625,
+   "by_type": {
+    "look_at_obj_in_light": [
+     11,
+     11
+    ],
+    "pick_and_place_simple": [
+     31,
+     33
+    ],
+    "pick_clean_then_place_in_recep": [
+     23,
+     25
+    ],
+    "pick_cool_then_place_in_recep": [
+     19,
+     23
+    ],
+    "pick_heat_then_place_in_recep": [
+     13,
+     14
+    ],
+    "pick_two_obj_and_place": [
+     18,
+     22
+    ]
+   }
+  },
+  "random_balanced": {
+   "n": 128,
+   "wins": 112,
+   "success": 0.875,
+   "ci": [
+    0.8065722764742785,
+    0.9215742266021404
+   ],
+   "calls": 9.4140625,
+   "steps": 22.1484375,
+   "latency": 18.900996696283983,
+   "tokens_in": 13393.6015625,
+   "tokens_out": 596.546875,
+   "by_type": {
+    "look_at_obj_in_light": [
+     11,
+     11
+    ],
+    "pick_and_place_simple": [
+     31,
+     33
+    ],
+    "pick_clean_then_place_in_recep": [
+     22,
+     25
+    ],
+    "pick_cool_then_place_in_recep": [
+     17,
+     23
+    ],
+    "pick_heat_then_place_in_recep": [
+     12,
+     14
+    ],
+    "pick_two_obj_and_place": [
+     19,
+     22
+    ]
+   }
+  },
+  "random_safe": {
+   "n": 128,
+   "wins": 112,
+   "success": 0.875,
+   "ci": [
+    0.8065722764742785,
+    0.9215742266021404
+   ],
+   "calls": 12.2421875,
+   "steps": 22.046875,
+   "latency": 24.94152862142073,
+   "tokens_in": 17497.4453125,
+   "tokens_out": 790.796875,
+   "by_type": {
+    "look_at_obj_in_light": [
+     11,
+     11
+    ],
+    "pick_and_place_simple": [
+     31,
+     33
+    ],
+    "pick_clean_then_place_in_recep": [
+     22,
+     25
+    ],
+    "pick_cool_then_place_in_recep": [
+     18,
+     23
+    ],
+    "pick_heat_then_place_in_recep": [
+     12,
+     14
+    ],
+    "pick_two_obj_and_place": [
+     18,
+     22
+    ]
+   }
+  },
+  "learn_economy": {
+   "n": 128,
+   "wins": 115,
+   "success": 0.8984375,
+   "ci": [
+    0.8339737340702361,
+    0.9396819254484591
+   ],
+   "calls": 5.015625,
+   "steps": 18.7265625,
+   "latency": 9.382178455372923,
+   "tokens_in": 6832.109375,
+   "tokens_out": 296.65625,
+   "by_type": {
+    "look_at_obj_in_light": [
+     11,
+     11
+    ],
+    "pick_and_place_simple": [
+     32,
+     33
+    ],
+    "pick_clean_then_place_in_recep": [
+     21,
+     25
+    ],
+    "pick_cool_then_place_in_recep": [
+     19,
+     23
+    ],
+    "pick_heat_then_place_in_recep": [
+     13,
+     14
+    ],
+    "pick_two_obj_and_place": [
+     19,
+     22
+    ]
+   }
+  },
+  "learn_balanced": {
+   "n": 128,
+   "wins": 111,
+   "success": 0.8671875,
+   "ci": [
+    0.7975783657084263,
+    0.9153984185539006
+   ],
+   "calls": 6.90625,
+   "steps": 20.6171875,
+   "latency": 13.40319853704932,
+   "tokens_in": 9709.078125,
+   "tokens_out": 423.921875,
+   "by_type": {
+    "look_at_obj_in_light": [
+     11,
+     11
+    ],
+    "pick_and_place_simple": [
+     32,
+     33
+    ],
+    "pick_clean_then_place_in_recep": [
+     20,
+     25
+    ],
+    "pick_cool_then_place_in_recep": [
+     17,
+     23
+    ],
+    "pick_heat_then_place_in_recep": [
+     12,
+     14
+    ],
+    "pick_two_obj_and_place": [
+     19,
+     22
+    ]
+   }
+  },
+  "learn_safe": {
+   "n": 128,
+   "wins": 118,
+   "success": 0.921875,
+   "ci": [
+    0.8621517266143844,
+    0.957013089346587
+   ],
+   "calls": 10.640625,
+   "steps": 21.5234375,
+   "latency": 22.37719611878856,
+   "tokens_in": 15296.7265625,
+   "tokens_out": 710.234375,
+   "by_type": {
+    "look_at_obj_in_light": [
+     11,
+     11
+    ],
+    "pick_and_place_simple": [
+     33,
+     33
+    ],
+    "pick_clean_then_place_in_recep": [
+     22,
+     25
+    ],
+    "pick_cool_then_place_in_recep": [
+     21,
+     23
+    ],
+    "pick_heat_then_place_in_recep": [
+     12,
+     14
+    ],
+    "pick_two_obj_and_place": [
+     19,
+     22
+    ]
+   }
+  }
+ },
+ "unseen": {
+  "react": {
+   "n": 134,
+   "wins": 131,
+   "success": 0.9776119402985075,
+   "ci": [
+    0.9362447060064208,
+    0.9923573995988538
+   ],
+   "calls": 14.477611940298507,
+   "steps": 14.477611940298507,
+   "latency": 27.949308355026115,
+   "tokens_in": 18802.231343283584,
+   "tokens_out": 898.2611940298508,
+   "by_type": {
+    "look_at_obj_in_light": [
+     18,
+     18
+    ],
+    "pick_and_place_simple": [
+     24,
+     24
+    ],
+    "pick_clean_then_place_in_recep": [
+     30,
+     31
+    ],
+    "pick_cool_then_place_in_recep": [
+     21,
+     21
+    ],
+    "pick_heat_then_place_in_recep": [
+     23,
+     23
+    ],
+    "pick_two_obj_and_place": [
+     15,
+     17
+    ]
+   }
+  },
+  "fixed3": {
+   "n": 134,
+   "wins": 131,
+   "success": 0.9776119402985075,
+   "ci": [
+    0.9362447060064208,
+    0.9923573995988538
+   ],
+   "calls": 8.194029850746269,
+   "steps": 16.365671641791046,
+   "latency": 14.88308737191038,
+   "tokens_in": 10798.84328358209,
+   "tokens_out": 477.6194029850746,
+   "by_type": {
+    "look_at_obj_in_light": [
+     18,
+     18
+    ],
+    "pick_and_place_simple": [
+     24,
+     24
+    ],
+    "pick_clean_then_place_in_recep": [
+     31,
+     31
+    ],
+    "pick_cool_then_place_in_recep": [
+     21,
+     21
+    ],
+    "pick_heat_then_place_in_recep": [
+     23,
+     23
+    ],
+    "pick_two_obj_and_place": [
+     14,
+     17
+    ]
+   }
+  },
+  "fixedx3": {
+   "n": 134,
+   "wins": 131,
+   "success": 0.9776119402985075,
+   "ci": [
+    0.9362447060064208,
+    0.9923573995988538
+   ],
+   "calls": 8.119402985074627,
+   "steps": 15.440298507462687,
+   "latency": 14.304405541743026,
+   "tokens_in": 10839.84328358209,
+   "tokens_out": 455.85820895522386,
+   "by_type": {
+    "look_at_obj_in_light": [
+     18,
+     18
+    ],
+    "pick_and_place_simple": [
+     24,
+     24
+    ],
+    "pick_clean_then_place_in_recep": [
+     31,
+     31
+    ],
+    "pick_cool_then_place_in_recep": [
+     21,
+     21
+    ],
+    "pick_heat_then_place_in_recep": [
+     23,
+     23
+    ],
+    "pick_two_obj_and_place": [
+     14,
+     17
+    ]
+   }
+  },
+  "rule": {
+   "n": 134,
+   "wins": 131,
+   "success": 0.9776119402985075,
+   "ci": [
+    0.9362447060064208,
+    0.9923573995988538
+   ],
+   "calls": 7.298507462686567,
+   "steps": 13.865671641791044,
+   "latency": 12.226223634799192,
+   "tokens_in": 9643.007462686568,
+   "tokens_out": 388.07462686567163,
+   "by_type": {
+    "look_at_obj_in_light": [
+     18,
+     18
+    ],
+    "pick_and_place_simple": [
+     24,
+     24
+    ],
+    "pick_clean_then_place_in_recep": [
+     30,
+     31
+    ],
+    "pick_cool_then_place_in_recep": [
+     21,
+     21
+    ],
+    "pick_heat_then_place_in_recep": [
+     23,
+     23
+    ],
+    "pick_two_obj_and_place": [
+     15,
+     17
+    ]
+   }
+  },
+  "random_balanced": {
+   "n": 134,
+   "wins": 130,
+   "success": 0.9701492537313433,
+   "ci": [
+    0.9257608435917685,
+    0.9883318541134237
+   ],
+   "calls": 8.343283582089553,
+   "steps": 16.84328358208955,
+   "latency": 14.94294620546818,
+   "tokens_in": 11244.044776119403,
+   "tokens_out": 475.34328358208955,
+   "by_type": {
+    "look_at_obj_in_light": [
+     18,
+     18
+    ],
+    "pick_and_place_simple": [
+     24,
+     24
+    ],
+    "pick_clean_then_place_in_recep": [
+     30,
+     31
+    ],
+    "pick_cool_then_place_in_recep": [
+     21,
+     21
+    ],
+    "pick_heat_then_place_in_recep": [
+     23,
+     23
+    ],
+    "pick_two_obj_and_place": [
+     14,
+     17
+    ]
+   }
+  },
+  "learn_balanced": {
+   "n": 134,
+   "wins": 132,
+   "success": 0.9850746268656716,
+   "ci": [
+    0.9472140919154924,
+    0.9958974215898645
+   ],
+   "calls": 5.597014925373134,
+   "steps": 12.276119402985074,
+   "latency": 10.501677826036518,
+   "tokens_in": 7281.261194029851,
+   "tokens_out": 336.64925373134326,
+   "by_type": {
+    "look_at_obj_in_light": [
+     18,
+     18
+    ],
+    "pick_and_place_simple": [
+     24,
+     24
+    ],
+    "pick_clean_then_place_in_recep": [
+     31,
+     31
+    ],
+    "pick_cool_then_place_in_recep": [
+     21,
+     21
+    ],
+    "pick_heat_then_place_in_recep": [
+     23,
+     23
+    ],
+    "pick_two_obj_and_place": [
+     15,
+     17
+    ]
+   }
+  }
+ },
+ "ablation": {
+  "learn_balanced_nohygiene": {
+   "n": 60,
+   "wins": 53,
+   "success": 0.8833333333333333,
+   "ci": [
+    0.7782097940014187,
+    0.9423235259654995
+   ],
+   "calls": 7.116666666666666,
+   "steps": 21.166666666666668,
+   "latency": 13.321585117474509,
+   "tokens_in": 9441.483333333334,
+   "tokens_out": 428.0,
+   "by_type": {
+    "look_at_obj_in_light": [
+     9,
+     10
+    ],
+    "pick_and_place_simple": [
+     10,
+     10
+    ],
+    "pick_clean_then_place_in_recep": [
+     9,
+     10
+    ],
+    "pick_cool_then_place_in_recep": [
+     8,
+     10
+    ],
+    "pick_heat_then_place_in_recep": [
+     8,
+     10
+    ],
+    "pick_two_obj_and_place": [
+     9,
+     10
+    ]
+   }
+  },
+  "learn_balanced_same_games": {
+   "n": 60,
+   "wins": 53,
+   "success": 0.8833333333333333,
+   "ci": [
+    0.7782097940014187,
+    0.9423235259654995
+   ],
+   "calls": 6.866666666666666,
+   "steps": 20.9,
+   "latency": 13.314531069279958,
+   "tokens_in": 9489.566666666668,
+   "tokens_out": 421.56666666666666,
+   "by_type": {
+    "look_at_obj_in_light": [
+     10,
+     10
+    ],
+    "pick_and_place_simple": [
+     10,
+     10
+    ],
+    "pick_clean_then_place_in_recep": [
+     8,
+     10
+    ],
+    "pick_cool_then_place_in_recep": [
+     8,
+     10
+    ],
+    "pick_heat_then_place_in_recep": [
+     8,
+     10
+    ],
+    "pick_two_obj_and_place": [
+     9,
+     10
+    ]
+   }
+  }
+ },
+ "ablation_paired": {
+  "success": {
+   "delta": 0.0,
+   "ci": [
+    -0.05,
+    0.05
+   ]
+  },
+  "llm_calls": {
+   "delta": -0.25,
+   "ci": [
+    -2.216666666666667,
+    1.3
+   ]
+  },
+  "steps": {
+   "delta": -0.26666666666666666,
+   "ci": [
+    -2.8666666666666667,
+    1.8166666666666667
+   ]
+  }
+ },
+ "hypotheses_seen": {
+  "H1": {
+   "success": {
+    "delta": -0.0390625,
+    "ci": [
+     -0.09375,
+     0.015625
+    ]
+   },
+   "calls": {
+    "reduction": 0.6933749566423864,
+    "ci": [
+     0.6346406913111458,
+     0.7386776051255085
+    ]
+   },
+   "latency": {
+    "reduction": 0.7247724083215055,
+    "ci": [
+     0.6830960835758108,
+     0.757771818175156
+    ]
+   },
+   "holds": false
+  },
+  "H2": {
+   "fixed3": {
+    "delta": 0.046875,
+    "ci": [
+     0.0,
+     0.1015625
+    ]
+   },
+   "fixed5": {
+    "delta": 0.0703125,
+    "ci": [
+     0.0078125,
+     0.140625
+    ]
+   },
+   "holds": false
+  },
+  "H4": {
+   "delta": 0.013020833333333334,
+   "ci": [
+    -0.020833333333333332,
+    0.046875
+   ],
+   "calls_learn_vs_random": {
+    "economy": [
+     5.015625,
+     7.421875
+    ],
+    "balanced": [
+     6.90625,
+     9.4140625
+    ],
+    "safe": [
+     10.640625,
+     12.2421875
+    ]
+   },
+   "holds": false
+  },
+  "H5": {
+   "nearest_fixed": "fixedx8",
+   "success": {
+    "delta": 0.0234375,
+    "ci": [
+     -0.015625,
+     0.0625
+    ]
+   },
+   "calls": {
+    "delta": 0.1796875,
+    "ci": [
+     -0.9296875,
+     1.1953125
+    ]
+   },
+   "holds": false
+  },
+  "rule_as_event": {
+   "H1": {
+    "success": {
+     "delta": -0.0078125,
+     "ci": [
+      -0.0546875,
+      0.0390625
+     ]
+    },
+    "calls": {
+     "reduction": 0.7062088102670829,
+     "ci": [
+      0.6673981474574017,
+      0.7392642943215226
+     ]
+    },
+    "latency": {
+     "reduction": 0.7584680245064211,
+     "ci": [
+      0.7251838941865957,
+      0.7862540547734908
+     ]
+    },
+    "holds": false
+   },
+   "H2": {
+    "fixed3": {
+     "delta": 0.078125,
+     "ci": [
+      0.03125,
+      0.1328125
+     ]
+    },
+    "fixed5": {
+     "delta": 0.1015625,
+     "ci": [
+      0.046875,
+      0.1640625
+     ]
+    },
+    "holds": true
+   }
+  }
+ },
+ "hypotheses_unseen": {
+  "H1": {
+   "success": {
+    "delta": 0.007462686567164179,
+    "ci": [
+     -0.014925373134328358,
+     0.03731343283582089
+    ]
+   },
+   "calls": {
+    "reduction": 0.6134020618556701,
+    "ci": [
+     0.5567165169561582,
+     0.6625120609561439
+    ]
+   },
+   "latency": {
+    "reduction": 0.6242598316695731,
+    "ci": [
+     0.5798697139034205,
+     0.6627603101273093
+    ]
+   },
+   "holds": true
+  },
+  "H2": {
+   "fixed3": {
+    "delta": 0.007462686567164179,
+    "ci": [
+     0.0,
+     0.022388059701492536
+    ]
+   },
+   "holds": false
+  },
+  "rule_as_event": {
+   "H1": {
+    "success": {
+     "delta": 0.0,
+     "ci": [
+      -0.029850746268656716,
+      0.029850746268656716
+     ]
+    },
+    "calls": {
+     "reduction": 0.49587628865979383,
+     "ci": [
+      0.39803899797579506,
+      0.573951007011877
+     ]
+    },
+    "latency": {
+     "reduction": 0.5625572025076409,
+     "ci": [
+      0.49253801744664677,
+      0.6197103128931412
+     ]
+    },
+    "holds": false
+   },
+   "H2": {
+    "fixed3": {
+     "delta": 0.0,
+     "ci": [
+      -0.029850746268656716,
+      0.029850746268656716
+     ]
+    },
+    "holds": false
+   }
+  }
+ },
+ "H3": {
+  "economy": {
+   "rate": 0.15,
+   "gain_over_random": 0.6635220907080546,
+   "ci95": [
+    0.6062934368657048,
+    0.7128208521773381
+   ],
+   "holds": true,
+   "realized_rate_on_test": 0.13821138211382114
+  },
+  "balanced": {
+   "rate": 0.3,
+   "gain_over_random": 0.44343173907988476,
+   "ci95": [
+    0.3585265195619599,
+    0.5472356877214922
+   ],
+   "holds": true,
+   "realized_rate_on_test": 0.3075880758807588
+  },
+  "safe": {
+   "rate": 0.45,
+   "gain_over_random": 0.2673881170049239,
+   "ci95": [
+    0.21598748109884172,
+    0.3241716829901526
+   ],
+   "holds": true,
+   "realized_rate_on_test": 0.453929539295393
+  }
+ },
+ "H6": {
+  "points": 240,
+  "replay_consistent": 240,
+  "dropped": 0,
+  "bands": {
+   "low": {
+    "n": 80,
+    "mean_voc": 0.0,
+    "saved_rescued": 2,
+    "lost": 2,
+    "mean_steps_saved_when_both_win": 0.19402985074626866
+   },
+   "mid": {
+    "n": 80,
+    "mean_voc": -0.05,
+    "saved_rescued": 0,
+    "lost": 4,
+    "mean_steps_saved_when_both_win": -0.6029411764705882
+   },
+   "high": {
+    "n": 80,
+    "mean_voc": -0.0125,
+    "saved_rescued": 2,
+    "lost": 3,
+    "mean_steps_saved_when_both_win": 0.5555555555555556
+   }
+  },
+  "H6_holds": false
+ },
+ "triggers_seen": {
+  "random_economy": {
+   "call_reasons": {
+    "plan_exhausted": 393,
+    "scheduled": 341,
+    "initial": 128,
+    "invalid_next": 88
+   },
+   "soft_events": {
+    "subgoal_done": 205,
+    "discovery": 164,
+    "no_progress": 10
+   },
+   "calls_per_100_steps": 32.86060186786579
+  },
+  "react": {
+   "call_reasons": {
+    "each_step": 2755,
+    "initial": 128
+   },
+   "soft_events": {
+    "subgoal_done": 206,
+    "discovery": 138,
+    "no_progress": 59
+   },
+   "calls_per_100_steps": 100.0
+  },
+  "fixedx5": {
+   "call_reasons": {
+    "scheduled": 372,
+    "plan_exhausted": 312,
+    "initial": 128,
+    "invalid_next": 99
+   },
+   "soft_events": {
+    "subgoal_done": 204,
+    "discovery": 171,
+    "no_progress": 33,
+    "contract": 1
+   },
+   "calls_per_100_steps": 33.151382823871906
+  },
+  "random_safe": {
+   "call_reasons": {
+    "scheduled": 1018,
+    "plan_exhausted": 343,
+    "initial": 128,
+    "invalid_next": 78
+   },
+   "soft_events": {
+    "subgoal_done": 199,
+    "discovery": 143,
+    "no_progress": 30
+   },
+   "calls_per_100_steps": 55.527994330262224
+  },
+  "learn_economy": {
+   "call_reasons": {
+    "plan_exhausted": 314,
+    "initial": 128,
+    "scheduled": 123,
+    "invalid_next": 77
+   },
+   "soft_events": {
+    "subgoal_done": 208,
+    "discovery": 136,
+    "no_progress": 47
+   },
+   "calls_per_100_steps": 26.783479349186482
+  },
+  "random_balanced": {
+   "call_reasons": {
+    "scheduled": 698,
+    "plan_exhausted": 296,
+    "initial": 128,
+    "invalid_next": 83
+   },
+   "soft_events": {
+    "subgoal_done": 198,
+    "discovery": 157,
+    "no_progress": 1
+   },
+   "calls_per_100_steps": 42.504409171075835
+  },
+  "fixedx8": {
+   "call_reasons": {
+    "plan_exhausted": 434,
+    "scheduled": 199,
+    "initial": 128,
+    "invalid_next": 100
+   },
+   "soft_events": {
+    "subgoal_done": 190,
+    "discovery": 172,
+    "no_progress": 58,
+    "contract": 1
+   },
+   "calls_per_100_steps": 28.387734915924828
+  },
+  "rule": {
+   "call_reasons": {
+    "plan_exhausted": 409,
+    "subgoal_done": 130,
+    "initial": 128,
+    "discovery": 123,
+    "invalid_next": 57
+   },
+   "soft_events": {
+    "subgoal_done": 208,
+    "discovery": 136,
+    "no_progress": 7
+   },
+   "calls_per_100_steps": 34.8559670781893
+  },
+  "fixedx3": {
+   "call_reasons": {
+    "scheduled": 742,
+    "plan_exhausted": 316,
+    "initial": 128,
+    "invalid_next": 83
+   },
+   "soft_events": {
+    "subgoal_done": 200,
+    "discovery": 154,
+    "no_progress": 3,
+    "contract": 1
+   },
+   "calls_per_100_steps": 44.35512058720727
+  },
+  "learn_safe": {
+   "call_reasons": {
+    "scheduled": 957,
+    "plan_exhausted": 186,
+    "initial": 128,
+    "invalid_next": 91
+   },
+   "soft_events": {
+    "subgoal_done": 213,
+    "discovery": 140,
+    "no_progress": 26
+   },
+   "calls_per_100_steps": 49.437386569872956
+  },
+  "learn_balanced": {
+   "call_reasons": {
+    "scheduled": 446,
+    "plan_exhausted": 223,
+    "initial": 128,
+    "invalid_next": 87
+   },
+   "soft_events": {
+    "subgoal_done": 202,
+    "discovery": 138,
+    "no_progress": 52
+   },
+   "calls_per_100_steps": 33.49753694581281
+  },
+  "fixed3": {
+   "call_reasons": {
+    "scheduled": 795,
+    "plan_exhausted": 327,
+    "initial": 128,
+    "invalid_next": 84
+   },
+   "soft_events": {
+    "contract": 1144,
+    "subgoal_done": 183,
+    "discovery": 139,
+    "no_progress": 27
+   },
+   "calls_per_100_steps": 43.79514116874589
+  },
+  "fixed5": {
+   "call_reasons": {
+    "scheduled": 426,
+    "plan_exhausted": 292,
+    "initial": 128,
+    "invalid_next": 93
+   },
+   "soft_events": {
+    "contract": 1281,
+    "subgoal_done": 183,
+    "discovery": 151,
+    "no_progress": 37
+   },
+   "calls_per_100_steps": 30.97987462883537
+  },
+  "fixedx2": {
+   "call_reasons": {
+    "scheduled": 1146,
+    "plan_exhausted": 339,
+    "initial": 128,
+    "invalid_next": 84
+   },
+   "soft_events": {
+    "subgoal_done": 202,
+    "discovery": 146,
+    "no_progress": 15,
+    "contract": 1
+   },
+   "calls_per_100_steps": 58.25609337452798
+  }
+ }
+}

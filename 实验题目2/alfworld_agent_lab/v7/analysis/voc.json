@@ -1,0 +1,29 @@
+{
+ "points": 240,
+ "replay_consistent": 240,
+ "dropped": 0,
+ "bands": {
+  "low": {
+   "n": 80,
+   "mean_voc": 0.0,
+   "saved_rescued": 2,
+   "lost": 2,
+   "mean_steps_saved_when_both_win": 0.19402985074626866
+  },
+  "mid": {
+   "n": 80,
+   "mean_voc": -0.05,
+   "saved_rescued": 0,
+   "lost": 4,
+   "mean_steps_saved_when_both_win": -0.6029411764705882
+  },
+  "high": {
+   "n": 80,
+   "mean_voc": -0.0125,
+   "saved_rescued": 2,
+   "lost": 3,
+   "mean_steps_saved_when_both_win": 0.5555555555555556
+  }
+ },
+ "H6_holds": false
+}

@@ -1,0 +1,33 @@
+{
+  "identity": {
+    "policy": "fixed5",
+    "variant": "B",
+    "hashes": {
+      "agent_base.py": "2fd86b7a8d7145c8116d83a051b667deaf97f2dcce4d238fe16ec71b5bd8160a",
+      "agent_loop.py": "b419411871b31684040fd292f33c7a938f8d76905ac1715f42ee5c2b69975c7b",
+      "action_parser.py": "8de5bb84bf302c8ffffbb99e8727b15620abbcfafb4d142d488ef41ac9e5d455",
+      "memory.py": "ad62ce1d4aa29bc2ad8918b51316ff44e9908aa82bfa20503e26e727d759f82e",
+      "llm.py": "a69d356d68d1d076c1e077dff2a0d57cbf41453bef3ca96b3e2d3b0f99bdb2b4",
+      "strategies/base.py": "0bd44a939287af72336424715272f843c9439af1e3bbd58a59379c7b934650b2",
+      "strategies/event_triggered.py": "7250e22545e5d76cb2743ce3edab16ac9b7f114ae5087b2104da8cbb86188388",
+      "revision/model.py": "877d34dbe12d09e1758610d7c3528d0ce18b2555fb0d10b52ee76bc240fc1823",
+      "v7/agent.py": "b74e05d60f654de177528a129a22ac324bde57f2ea8dc9a05835f98340928a14",
+      "v7/prompting.py": "f73824c12556af39d519cee5ec40453f618b478a86368728e9dfcfc12c8c5bf2",
+      "v7/prompt.txt": "b549956cccd6eb68b7fc139a909d7fe488af0d5d1412c5fcea5797f64fa19c9e",
+      "v7/examples.py": "eb7c0b9be2047c382070c94bd7ac126bb2574eacab1f79a0957be99f0a48df78",
+      "v7/run.py": "218e20b39783cd9c18140a89e7393f7a3cb5e752be53a6a1c6eec986ee44d938",
+      "revision/environment.yaml": "e144e27b747fdefc4db5f27300556199c9319ffe2e2b10239690d87b55d89a42",
+      "v7/manifests/seen_s3.json": "f9a2321b13b64f74e1d70393349c0f0e99b52075d9ff9e01cb8e6a4456d433e1"
+    },
+    "model": "qwen2.5-7b-instruct",
+    "weights_sha256": "5050c883f682b21ecd374a1dec8e04d52b8c7d89da230a5ce147c6ab3ea0ba54",
+    "temperature": 0.0,
+    "max_tokens": 256,
+    "max_steps": 50,
+    "seed": 42
+  },
+  "started": "2026-12-03T20:11:57.730640+00:00",
+  "host": "bupt",
+  "gpu": "",
+  "port": 18704
+}

@@ -64,7 +64,7 @@ def completed_games(trace):
 def run(manifest, policy, label, port, variant, trigger_path, verbose, root="v7/runs"):
     spec = json.loads(Path(manifest).read_text(encoding="utf-8"))
     spec["game_files"] = [os.path.expandvars(g) for g in spec["game_files"]]
-    out = Path(root) / label / spec["name"] / (policy if variant == "C" else f"{policy}@{variant}")
+    out = Path(root) / label / spec["name"] / (policy if variant == "B" else f"{policy}@{variant}")
     out.mkdir(parents=True, exist_ok=True)
     needs_trigger = policy.startswith("learn_")
     files = [*RUNTIME, manifest] + ([trigger_path] if needs_trigger else [])
@@ -120,7 +120,7 @@ def main():
     p.add_argument("--policy", nargs="+", choices=POLICIES, required=True)
     p.add_argument("--label", required=True)
     p.add_argument("--port", type=int, default=8000)
-    p.add_argument("--variant", choices=["A", "B", "C"], default="C")
+    p.add_argument("--variant", choices=["A", "B", "C"], default="B")
     p.add_argument("--trigger", default="v7/trigger.json")
     p.add_argument("--verbose", action="store_true")
     a = p.parse_args()

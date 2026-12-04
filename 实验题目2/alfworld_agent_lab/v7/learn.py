@@ -36,9 +36,10 @@ def intent_label(cached, origin, fresh, route_before, searched):
     return 1
 
 
-def rows_from(trace):
+def rows_from(traces):
     rows = []
-    for line in Path(trace).read_text(encoding="utf-8").splitlines():
+    lines = [l for t in traces for l in Path(t).read_text(encoding="utf-8").splitlines()]
+    for line in lines:
         ep = json.loads(line)
         searched = set()
         for r in ep["records"]:
@@ -87,7 +88,7 @@ def bootstrap_gain(score, y, groups, rate, n=2000, seed=42):
 
 def main():
     ap = argparse.ArgumentParser()
-    ap.add_argument("--trace", required=True)
+    ap.add_argument("--trace", nargs="+", required=True)
     a = ap.parse_args()
     OUT.mkdir(parents=True, exist_ok=True)
     rows = rows_from(a.trace)
@@ -140,7 +141,7 @@ def main():
     names = list(vec.feature_names_)
     trigger = dict(kind="logistic", names=names, mean=mean.tolist(), scale=scale.tolist(),
                    coef=logit.coef_[0].tolist(), intercept=float(logit.intercept_[0]), gates=gates,
-                   sklearn=sklearn.__version__, trace=str(a.trace))
+                   sklearn=sklearn.__version__, traces=list(a.trace))
     Path("v7/trigger.json").write_text(json.dumps(trigger, indent=1) + "\n", encoding="utf-8")
     (OUT / "metrics.json").write_text(json.dumps(report, indent=1) + "\n", encoding="utf-8")
     (OUT / "partitions.json").write_text(json.dumps(role, indent=1) + "\n", encoding="utf-8")

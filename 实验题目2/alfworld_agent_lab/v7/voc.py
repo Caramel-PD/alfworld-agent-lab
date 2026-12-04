@@ -59,7 +59,7 @@ def run_branch(game, prefix, t, call_now, port):
     env.reset_next()
     recorded = [json.loads(r["raw_output"]) for r in prefix if r["llm_called"]]
     planner = ReplayThenLive(Planner(f"http://127.0.0.1:{port}/v1"), recorded)
-    agent = V7Agent(env, planner, variant="C")
+    agent = V7Agent(env, planner, variant="B")
     agent.branch = dict(step=t, call=call_now, calls=[r["llm_called"] for r in prefix],
                         obs=[r["observation"] for r in prefix])
     try:
@@ -74,12 +74,16 @@ def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--port", type=int, required=True)
     ap.add_argument("--points", type=int, default=240)
-    ap.add_argument("--trace", default="v7/runs/collect/train/collect/trace.jsonl")
+    ap.add_argument("--trace", nargs="+", default=[f"v7/runs/collect/train_s{i}/collect/trace.jsonl" for i in range(4)])
     a = ap.parse_args()
     OUT.mkdir(parents=True, exist_ok=True)
     examples = [json.loads(l) for l in Path("v7/training/examples.jsonl").read_text().splitlines()]
     partitions = json.loads(Path("v7/training/partitions.json").read_text())
-    episodes = {json.loads(l)["game_file"]: json.loads(l) for l in Path(a.trace).read_text().splitlines()}
+    episodes = {}
+    for t in a.trace:
+        for l in Path(t).read_text().splitlines():
+            e = json.loads(l)
+            episodes[e["game_file"]] = e
     points = sample_points(examples, partitions, a.points)
     done_path = OUT / "voc_points.jsonl"
     done = {(d["game"], d["step"]) for d in map(json.loads, done_path.read_text().splitlines())} if done_path.exists() else set()
@@ -91,9 +95,13 @@ def main():
             prefix = ep["records"][:p["step"] - 1]
             res = {}
             for call_now in (True, False):
-                b = run_branch(p["game"], prefix, p["step"], call_now, a.port)
-                res["A" if call_now else "B"] = dict(success=b["success"], steps=b["steps"],
-                                                     live_calls=b["live_calls"], replay_ok=b["replay_ok"])
+                try:
+                    b = run_branch(p["game"], prefix, p["step"], call_now, a.port)
+                    res["A" if call_now else "B"] = dict(success=b["success"], steps=b["steps"],
+                                                         live_calls=b["live_calls"], replay_ok=b["replay_ok"])
+                except Exception as exc:  # e.g. a token-capped recorded output that is not valid JSON
+                    res["A" if call_now else "B"] = dict(success=False, steps=0, live_calls=0,
+                                                         replay_ok=False, error=repr(exc)[:200])
             f.write(json.dumps(dict(game=p["game"], step=p["step"], band=p["band"], score=p["score"],
                                     label=p["label"], **res)) + "\n")
             f.flush()

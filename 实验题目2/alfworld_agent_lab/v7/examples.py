@@ -3,7 +3,7 @@
 All examples are hand-written in the observation style of the official train split.
 None is copied from a valid_seen or valid_unseen game.
 
-Prompt variants compared in workflow step 1 (plan section 4.1):
+Prompt variants compared in workflow step 1 (plan section 4.1). B won (36/36 vs A 33/36, C 29/36) and is frozen as the shared prompt:
   A: the three v6 examples, unchanged
   B: A plus three short textual rules aimed at the observed failure types
   C: the search example plus one complete example of the current task type

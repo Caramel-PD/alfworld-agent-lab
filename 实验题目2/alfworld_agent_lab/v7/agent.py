@@ -135,6 +135,35 @@ def repeat_run(history):
     return n
 
 
+def oscillation(history):
+    """Number of trailing steps that alternate between the same two actions (A,B,A,B,...)."""
+    acts = [a for a, _ in history]
+    if len(acts) < 4 or acts[-1] == acts[-2]:
+        return 0
+    a, b, n = acts[-2], acts[-1], 0
+    for i, x in enumerate(reversed(acts)):
+        if x != (b if i % 2 == 0 else a):
+            break
+        n += 1
+    return n
+
+
+def stuck_actions(history, steps_since_progress):
+    """Repeat blocking (plan 4.1): actions that keep being executed without any task progress.
+
+    Either the same action 3+ times in a row, or a two-action ping-pong over 4+ steps.
+    Returns the set of actions to remove from the candidates, or an empty set.
+    """
+    run = repeat_run(history)
+    if run >= 3 and steps_since_progress >= run - 1:
+        return {history[-1][0]}
+    osc = oscillation(history)
+    if osc >= 4 and steps_since_progress >= osc - 1:
+        # Remove the place we would go back to; going on to anything else breaks the loop.
+        return {history[-2][0]}
+    return set()
+
+
 def features(state, buffer, candidate, origin, searching, tracker, soft, step):
     last = state.history[-1][0] if state.history else ""
     hist = [a for a, _ in state.history]
@@ -184,7 +213,7 @@ NOTES = {
 
 
 class V7Agent(Agent):
-    def __init__(self, env, planner, variant="C", hygiene=True):
+    def __init__(self, env, planner, variant="B", hygiene=True):
         self.env = env
         self.llm = planner
         self.variant = variant
@@ -210,8 +239,13 @@ class V7Agent(Agent):
         candidates = [c for c in state.allowed_actions if c not in blocked] or state.allowed_actions
         note = self._note(reasons, candidate, state) if self.hygiene else NOTES["scheduled"]
         if blocked and self.hygiene:
-            run = repeat_run(state.history)
-            note += f" Your last {run} actions were all '{state.history[-1][0]}' and made no progress, so it is removed from the candidates."
+            run, osc = repeat_run(state.history), oscillation(state.history)
+            if run >= 3:
+                note += f" Your last {run} actions were all '{state.history[-1][0]}' and made no progress, so it is removed from the candidates."
+            else:
+                a, b = state.history[-2][0], state.history[-1][0]
+                note += (f" Your last {osc} actions alternated between '{a}' and '{b}' with no progress,"
+                         f" so '{a}' is removed from the candidates. Try a place you have not checked.")
         prompt = self._prompt(state, searching, locations, note, candidates)
         output, usage = self.llm.propose(prompt, candidates, locations)
         return output, usage, locations, note
@@ -299,10 +333,8 @@ class V7Agent(Agent):
             else:
                 raise AssertionError(base_policy)
 
-            # Repeat blocking: the same action executed 3+ times in a row, and the repeats made no progress.
-            run = repeat_run(state.history)
-            blocked = ({state.history[-1][0]} if (self.hygiene and run >= 3 and state.steps_since_progress >= run - 1)
-                       else set())
+            # Repeat blocking: a repeated or ping-pong action that made no progress is removed (plan 4.1).
+            blocked = stuck_actions(state.history, state.steps_since_progress) if self.hygiene else set()
             info = dict(raw_output="", attempts=0, latency=0., prompt_tokens=0, completion_tokens=0, note="")
             route_before, plan_before = list(buffer.route), list(buffer.plan)
             output = None
