@@ -1,5 +1,5 @@
 ﻿param(
-    [ValidateSet('Menu','Viewer','Plan','Refit','Stats','Tests','Demo','Play','Setup','Stop','Legacy')]
+    [ValidateSet('Menu','Viewer','Plan','Refit','Stats','Tests','Demo','Play','Setup','Stop')]
     [string]$Action = 'Menu'
 )
 $ErrorActionPreference = 'Stop'
@@ -122,27 +122,13 @@ function Open-File([string]$Path) {
     Start-Process -FilePath $Path
 }
 
-function Show-Legacy {
-    Write-Host ''
-    Write-Host '旧版材料（v6 及更早，仅供追溯；当前结论以 v7 为准）'
-    Write-Host '  1  v6 实验报告 PDF'
-    Write-Host '  2  v6 结果浏览器'
-    Write-Host '  3  首版结果浏览器'
-    Write-Host '  0  返回'
-    switch (Read-Host '输入编号') {
-        '1' { Open-File (Join-Path $PSScriptRoot 'delivery/新版实验报告.pdf') }
-        '2' { Open-File (Join-Path $PSScriptRoot 'delivery/新版结果浏览器.html') }
-        '3' { Open-File (Join-Path $PSScriptRoot 'delivery/结果浏览器.html') }
-    }
-}
-
 function Run-Action([string]$Selected) {
     switch ($Selected) {
         'Viewer' { Open-File (Join-Path $PSScriptRoot 'delivery/v7_结果浏览器.html') }
         'Plan'   { Open-File (Join-Path $RepoRoot '改进方案2.0.md') }
         'Refit'  { Invoke-Offline @('-m', 'v7.verify', 'refit') }
         'Stats'  { Invoke-Offline @('-m', 'v7.verify', 'stats') }
-        'Tests'  { Invoke-Offline @('-m', 'pytest', 'v7/test_v7.py', '-q', '-p', 'no:cacheprovider') }
+        'Tests'  { Invoke-Offline @('-m', 'pytest', 'tests/', 'v7/test_v7.py', '-q', '-p', 'no:cacheprovider') }
         'Demo'   { Invoke-Demo }
         'Play'   {
             Ensure-Docker
@@ -161,7 +147,6 @@ function Run-Action([string]$Selected) {
             Write-Host '首次安装完成。' -ForegroundColor Green
         }
         'Stop'   { Ensure-Docker; Invoke-Compose stop ollama; Write-Host '模型已停止，显存已释放。' }
-        'Legacy' { Show-Legacy }
     }
 }
 
@@ -176,20 +161,19 @@ function Show-Menu {
     Write-Host ' 自己核对（离线，CPU，各约 10 秒）'
     Write-Host '   3  用保存的 240 局数据重新训练学习触发器，核对与正式实验所用的一致'
     Write-Host '   4  用保存的全部轨迹重新计算结果表和假设检验，核对与报告一致'
-    Write-Host '   5  运行单元测试'
+    Write-Host '   5  运行全部单元测试（课程实验包 73 个 + v7 15 个）'
     Write-Host ' 现场演示（需要 Docker Desktop 和 NVIDIA 显卡）'
     Write-Host '   6  同一任务对比三种策略：每步问 / 固定间隔 / 学习触发'
     Write-Host '   7  自己动手玩一局文字家居'
     Write-Host ' 其他'
     Write-Host '   8  首次安装（演示环境、场景数据、本机模型，约 7 GB）'
     Write-Host '   9  停止本机模型，释放显存'
-    Write-Host '  10  旧版材料（v6 报告与浏览器）'
     Write-Host '   0  退出'
 }
 
 try {
     if ($Action -ne 'Menu') { Run-Action $Action; exit 0 }
-    $actions = @{'1'='Viewer';'2'='Plan';'3'='Refit';'4'='Stats';'5'='Tests';'6'='Demo';'7'='Play';'8'='Setup';'9'='Stop';'10'='Legacy'}
+    $actions = @{'1'='Viewer';'2'='Plan';'3'='Refit';'4'='Stats';'5'='Tests';'6'='Demo';'7'='Play';'8'='Setup';'9'='Stop'}
     do {
         Show-Menu
         $choice = (Read-Host '输入编号').Trim()
